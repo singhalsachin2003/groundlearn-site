@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Put–call parity</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Put–call parity</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -61,6 +62,33 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Rearranging it constructs synthetic positions, and a violation is a textbook arbitrage. European options only.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A share trades at 100. A one-year European call and put both have a strike of 105 and the risk-free rate is 3% continuously compounded, so the present value of the strike is 105 × e<sup>−0.03</sup> = 101.8968.</p>
+<div class="eq">c + K e<sup>−rT</sup> = p + S</div>
+<p>Suppose the market call is 7.50 and the market put is 8.50. Parity says the put should be c + PV(K) − S = 7.50 + 101.8968 − 100 = 9.3968, so the put at 8.50 is cheap by 0.8968. The arbitrage is to buy the cheap side and sell the dear side:</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Action today</th><th>Cash flow</th></tr></thead>
+<tbody><tr><td>Sell the call</td><td>+7.50</td></tr><tr><td>Buy the put</td><td>−8.50</td></tr><tr><td>Buy the share</td><td>−100.00</td></tr><tr><td>Borrow 101.8968 (repay 105 at expiry)</td><td>+101.8968</td></tr><tr><td><strong>Net today</strong></td><td><strong>+0.8968</strong></td></tr></tbody></table></div>
+<p>At expiry the position is worth S<sub>T</sub> + max(105 − S<sub>T</sub>, 0) − max(S<sub>T</sub> − 105, 0) − 105. If S<sub>T</sub> is above 105 that is S<sub>T</sub> − (S<sub>T</sub> − 105) − 105 = 0; if below, S<sub>T</sub> + (105 − S<sub>T</sub>) − 105 = 0. The payoff is zero in every state, so the 0.90 received today is a riskless profit. Trading like this pushes the prices back into line.</p>
+</section>
+<section class="blk">
+<h2>Synthetic positions</h2>
+<p>Rearranging the equation builds one instrument from the others.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>To replicate</th><th>Combine</th></tr></thead>
+<tbody><tr><td>Long call</td><td>Long put + long share + borrow PV(K)</td></tr><tr><td>Long put</td><td>Long call + short share + lend PV(K)</td></tr><tr><td>Long share</td><td>Long call + short put + lend PV(K)</td></tr><tr><td>Risk-free bond</td><td>Long share + long put + short call</td></tr></tbody></table></div>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Parity holds for European options on the same underlying with the same strike and expiry. For American options it is only an inequality.</li>
+<li>With a dividend, replace S by S minus the present value of the dividends.</li>
+<li>Parity does not depend on any model of the share price. It is pure no-arbitrage, so it holds whatever the volatility.</li>
+<li>The bond leg is the present value of the strike, K e<sup>−rT</sup>, not K.</li>
+</ul>
+<p>The model prices that satisfy it are in <a href="/glossary/black-scholes/">Black–Scholes</a>; for the instruments see <a href="/glossary/call-option/">call options</a> and <a href="/glossary/put-option/">put options</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

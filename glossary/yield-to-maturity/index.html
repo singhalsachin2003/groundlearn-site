@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Yield to maturity</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Yield to maturity (YTM)</h1>
 <p class="lede">Also called YTM, redemption yield. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,33 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Assumes every coupon is reinvested at the YTM and the bond is held to maturity. Both assumptions usually fail, which is why realised return differs from YTM.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A four-year bond pays a 5% annual coupon and is priced at 96.50 per 100 of face value. The yield to maturity is the single rate y that solves:</p>
+<div class="eq">96.50 = 5 ÷ (1+y) + 5 ÷ (1+y)<sup>2</sup> + 5 ÷ (1+y)<sup>3</sup> + 105 ÷ (1+y)<sup>4</sup></div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Trial yield</th><th>Price at that yield</th></tr></thead>
+<tbody><tr><td>5.00%</td><td>100.0000</td></tr><tr><td>5.50%</td><td>98.2474</td></tr><tr><td>6.00%</td><td>96.5349</td></tr><tr><td>6.01%</td><td>96.5000</td></tr></tbody></table></div>
+<p>There is no formula, so it is found by trial, with a calculator or a spreadsheet. The yield that gives a price of 96.50 is 6.010%. It is higher than the 5% coupon because the bond sells at a discount: the investor receives the coupons and also gains 3.50 as the price is pulled up to par. The current yield, coupon ÷ price = 5.18%, ignores that gain.</p>
+</section>
+<section class="blk">
+<h2>Realised return depends on reinvestment</h2>
+<p>YTM is only the return actually earned if the bond is held to maturity and every coupon is reinvested at the YTM. If coupons are reinvested at 3% instead, the four coupons grow to 20.92 and the investor ends with 120.92 for an outlay of 96.50, a realised annual return of 5.80%, below the 6.01% YTM.</p>
+</section>
+<section class="blk">
+<h2>Quoting conventions</h2>
+<p>A semi-annual bond’s quoted yield is a bond-equivalent yield: twice the six-monthly rate. A quoted 6.00% on a semi-annual bond is an effective annual yield of (1 + 0.06 ÷ 2)<sup>2</sup> − 1 = 6.09%. Always compare yields on the same compounding basis.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Price and yield move in opposite directions. A discount bond has YTM above the coupon rate; a premium bond has YTM below it.</li>
+<li>YTM assumes the bond is held to maturity and coupons are reinvested at the YTM. It is not the expected return of a bond that could be sold early or may default.</li>
+<li>For callable bonds, use yield to worst, the lowest of the yields to each call date and to maturity.</li>
+<li>Do not mix a bond-equivalent yield with an effective annual yield.</li>
+</ul>
+<p>See <a href="/glossary/current-yield/">current yield</a>, <a href="/glossary/spot-rate/">spot rates</a> and <a href="/glossary/duration/">duration</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

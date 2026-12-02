@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Black–Scholes–Merton model</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Black–Scholes–Merton model (BSM)</h1>
 <p class="lede">Also called BSM, Black-Scholes. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,33 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Its assumptions are known to be wrong — constant volatility most obviously, which is why the implied volatility smile exists at all.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Price a one-year European call and put on a non-dividend-paying share. The share is at 100, the strike is 105, the risk-free rate is 3% (continuously compounded) and volatility is 20% a year.</p>
+<div class="eq">d<sub>1</sub> = [ ln(S ÷ K) + (r + σ²/2) T ] ÷ (σ√T) &nbsp;&nbsp; d<sub>2</sub> = d<sub>1</sub> − σ√T</div>
+<div class="eq">c = S N(d<sub>1</sub>) − K e<sup>−rT</sup> N(d<sub>2</sub>) &nbsp;&nbsp; p = K e<sup>−rT</sup> N(−d<sub>2</sub>) − S N(−d<sub>1</sub>)</div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Step</th><th>Value</th></tr></thead>
+<tbody><tr><td>ln(100 ÷ 105)</td><td>−0.0488</td></tr><tr><td>(r + σ²/2) T</td><td>0.0500</td></tr><tr><td>d<sub>1</sub></td><td>0.0060</td></tr><tr><td>d<sub>2</sub> = d<sub>1</sub> − 0.20</td><td>−0.1940</td></tr><tr><td>N(d<sub>1</sub>), N(d<sub>2</sub>)</td><td>0.5024, 0.4231</td></tr><tr><td>PV of strike, 105 × e<sup>−0.03</sup></td><td>101.8968</td></tr><tr><td><strong>Call price</strong></td><td><strong>7.128</strong></td></tr><tr><td><strong>Put price</strong></td><td><strong>9.025</strong></td></tr></tbody></table></div>
+<p>The call is worth 7.128: 100 × 0.5024 − 101.90 × 0.4231. N(d<sub>2</sub>) = 0.4231 is the risk-neutral probability that the call finishes in the money; N(d<sub>1</sub>) is the option’s <a href="/glossary/delta/">delta</a>. The put follows from <a href="/glossary/put-call-parity/">put–call parity</a>.</p>
+</section>
+<section class="blk">
+<h2>Inputs and what each does to the price</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Input</th><th>Call</th><th>Put</th></tr></thead>
+<tbody><tr><td>Share price up</td><td>Up</td><td>Down</td></tr><tr><td>Strike up</td><td>Down</td><td>Up</td></tr><tr><td>Volatility up</td><td>Up</td><td>Up</td></tr><tr><td>Time to expiry up</td><td>Usually up</td><td>Usually up (not always, for deep in-the-money European puts)</td></tr><tr><td>Interest rate up</td><td>Up</td><td>Down</td></tr><tr><td>Dividends up</td><td>Down</td><td>Up</td></tr></tbody></table></div>
+<p>Volatility is the only input you cannot observe. The model is usually run backwards: take the market price and solve for the volatility it implies (see <a href="/glossary/implied-volatility/">implied volatility</a>).</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>The formula is for European options. American options need a lattice or numerical method, except American calls on non-dividend-paying shares, which are never exercised early.</li>
+<li>N(d<sub>2</sub>) is the risk-neutral probability of exercise, not the real-world one. The share’s expected return does not appear in the formula.</li>
+<li>Volatility is constant in the model, but implied volatility varies with strike and expiry in practice.</li>
+<li>Dividends are handled by subtracting their present value from S, or using a dividend yield q.</li>
+<li>Use continuously compounded rates and volatility and time in years.</li>
+</ul>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

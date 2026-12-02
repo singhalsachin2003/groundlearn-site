@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Implied volatility</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Implied volatility</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,28 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>A price quoted in volatility units rather than a forecast. Plotting it against strike gives the smile or skew.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A one-year call with strike 105 on a share at 100 trades at 9.00, with the risk-free rate at 3%. There is no formula for volatility in terms of price, so solve numerically. Newton’s method starts from a guess of 20% and corrects it by (model price − market price) ÷ vega, where vega is the price change per 1.00 change in volatility.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Step</th><th>Volatility guess</th><th>Model price</th><th>Vega</th></tr></thead>
+<tbody><tr><td>1</td><td>20.00%</td><td>7.1281</td><td>39.89</td></tr><tr><td>2</td><td>24.69%</td><td>8.9992</td><td>39.85</td></tr><tr><td>3</td><td>24.69%</td><td>9.0000</td><td>39.85</td></tr></tbody></table></div>
+<p>The guess converges to 24.69% within a few steps. That is the implied volatility: the number you must put into <a href="/glossary/black-scholes/">Black–Scholes</a> to reproduce the market price of 9.00. Traders quote options in this unit because it is comparable across strikes, expiries and underlyings, while prices are not.</p>
+</section>
+<section class="blk">
+<h2>Smile and skew</h2>
+<p>If Black–Scholes were right, every option on one share and expiry would have the same implied volatility. In practice it varies with strike. Equity index options show a skew, with low strikes (protection against a crash) priced at higher volatility than high strikes. Currency options often show a smile, with both wings higher than the middle. Implied volatility also varies with maturity, giving a term structure; together the three dimensions form the volatility surface.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Implied volatility is a forward-looking market price expressed as a volatility. It is not a forecast, and it usually exceeds later realised volatility because of the risk premium for selling insurance.</li>
+<li>It is model-dependent. Change the model and you change the number backing out the same price.</li>
+<li>Vega is highest for at-the-money options with long maturities and falls towards zero deep in or out of the money.</li>
+<li>The VIX is a model-free index built from index option prices across strikes, not the implied volatility of one at-the-money option.</li>
+</ul>
+<p>See also <a href="/glossary/moneyness/">moneyness</a> and <a href="/glossary/vega/">vega</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

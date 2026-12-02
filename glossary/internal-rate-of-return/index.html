@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Internal rate of return</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Internal rate of return (IRR)</h1>
 <p class="lede">Also called IRR. A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,28 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>A cash flow stream that changes sign more than once can have more than one IRR, or none. That is the whole reason NPV is the preferred rule.</p>
+</section>
+<section class="blk">
+<h2>A worked example: IRR can mislead</h2>
+<p>Two mutually exclusive projects each cost 10,000 today. Project A pays 12,000 after one year. Project B pays 16,000 after three years. The cost of capital is 8%.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th></th><th>Project A</th><th>Project B</th></tr></thead>
+<tbody><tr><td>Cash flows (years 0 to 3)</td><td>−10,000, 12,000, 0, 0</td><td>−10,000, 0, 0, 16,000</td></tr><tr><td>IRR</td><td>20.0%</td><td>17.0%</td></tr><tr><td>NPV at 8%</td><td>$1,111</td><td>$2,701</td></tr></tbody></table></div>
+<p>IRR ranks A first (20.0% against 17.0%); NPV ranks B first ($2,701 against $1,111). The two rules disagree because B keeps the money working for longer at a return still above the 8% cost of capital. The NPV profiles cross at a discount rate of about 15.5%: below it B is worth more, above it A. When the rules conflict on mutually exclusive projects, follow NPV, since it measures the value added in currency.</p>
+</section>
+<section class="blk">
+<h2>A second trap: multiple IRRs</h2>
+<p>Cash flows that change sign more than once can give more than one IRR. For −100 now, +230 after one year and −132 after two years, NPV = 0 at both 10% and 20%. With two answers, the IRR rule gives no decision. Unconventional cash flows like this arise with projects that need a large clean-up cost at the end, such as mines or nuclear plants.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>IRR assumes interim cash flows are reinvested at the IRR itself. NPV assumes they are reinvested at the cost of capital, which is more realistic.</li>
+<li>For independent projects with conventional cash flows, IRR and NPV give the same accept or reject decision. They differ when ranking mutually exclusive projects.</li>
+<li>Use the modified IRR, which reinvests at the cost of capital, to fix the reinvestment problem.</li>
+<li>In private equity and for portfolios with contributions and withdrawals, the IRR is the money-weighted return, which depends on the timing of cash flows the manager does not control.</li>
+</ul>
+<p>Compare <a href="/glossary/net-present-value/">net present value</a>, <a href="/glossary/money-weighted-return/">money-weighted return</a> and <a href="/glossary/hurdle-rate/">hurdle rate</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

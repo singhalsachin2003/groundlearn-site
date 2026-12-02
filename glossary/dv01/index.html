@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / DV01</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>DV01 (PV01)</h1>
 <p class="lede">Also called PV01, basis point value, BPV. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,30 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>The practitioner’s hedging unit: hedge ratios are DV01 of the exposure divided by DV01 of the hedge. FRM uses it far more than duration.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A portfolio holds £20m face of a 7-year bond with a 3.5% annual coupon, priced at a yield of 4.20%. Its price per 100 is 95.8294. Bump the yield down and up by one basis point (0.01%) and reprice:</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Yield</th><th>Price per 100</th></tr></thead>
+<tbody><tr><td>4.19%</td><td>95.8875</td></tr><tr><td>4.20%</td><td>95.8294</td></tr><tr><td>4.21%</td><td>95.7714</td></tr></tbody></table></div>
+<p>DV01 per 100 face = (95.8875 − 95.7714) ÷ 2 = 0.05804. For £20m face that is 0.05804 × 200,000 = £11,609 per basis point. A 25 bp rise in yield costs about 25 × 11,609 = £290,221.</p>
+</section>
+<section class="blk">
+<h2>Hedging with DV01</h2>
+<p>To hedge, sell a bond of a different maturity with the opposite DV01. Take a 10-year 4% bond at a 4.30% yield, whose DV01 is 0.07873 per 100 face. The face amount to sell is the position’s DV01 divided by the hedge’s DV01 per unit of face:</p>
+<div class="eq">Face to sell = £11,609 ÷ (0.07873 ÷ 100) = £14,745,790</div>
+<p>The hedge protects against a small parallel shift in yields. It does not protect against a change in the shape of the curve: the 7-year and 10-year yields can move by different amounts. That residual is what <a href="/glossary/key-rate-duration/">key rate durations</a> are for.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>DV01 is in currency per basis point, while duration is a percentage per 1% change. Related by DV01 ≈ modified duration × price × 0.0001.</li>
+<li>A positive DV01 here means the loss on a one-basis-point rise; sign conventions differ, so check the question.</li>
+<li>DV01 changes with yield (that is convexity), so recompute after a large move.</li>
+<li>Hedge by the ratio of DV01s, not the ratio of face values or market values.</li>
+</ul>
+<p>Compare <a href="/glossary/modified-duration/">modified duration</a> and <a href="/glossary/duration/">duration</a>, and see the <a href="/learn/duration-and-convexity/">duration and convexity guide</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

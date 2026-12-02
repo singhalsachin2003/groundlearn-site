@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Gamma</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Gamma</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,32 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Highest at the money and near expiry. High gamma means a delta hedge goes stale quickly and must be rebalanced more often.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take the one-year call with strike 105 on a share at 100. Gamma = φ(d<sub>1</sub>) ÷ (S σ √T) = 0.3989 ÷ (100 × 0.20 × 1) = 0.01995 per unit of share price. Delta is 0.5024, so a one-point rise adds about 0.0199 to delta. The table shows how much of a move the delta alone explains.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Change in share price</th><th>Actual change in call</th><th>Delta only</th><th>Delta + gamma</th></tr></thead>
+<tbody><tr><td>+10</td><td>+5.971</td><td>+5.024</td><td>+6.021</td></tr><tr><td>+5</td><td>+2.756</td><td>+2.512</td><td>+2.761</td></tr><tr><td>−5</td><td>−2.260</td><td>−2.512</td><td>−2.263</td></tr><tr><td>−10</td><td>−4.014</td><td>−5.024</td><td>−4.027</td></tr></tbody></table></div>
+<p>The change in option value is approximately Δ × ΔS + ½ Γ × (ΔS)². Delta alone misses the curvature, so it understates the gain when the price rises and overstates the loss when it falls; adding the gamma term closes most of the gap. A long option position has positive gamma and so benefits from large moves in either direction.</p>
+</section>
+<section class="blk">
+<h2>Gamma rises as expiry nears</h2>
+<p>Gamma is largest for at-the-money options and grows as expiry approaches. For a call with the strike at the share price (100), a 20% volatility and a 3% rate:</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Time to expiry</th><th>Gamma</th></tr></thead>
+<tbody><tr><td>1 year</td><td>0.0193</td></tr><tr><td>3 months</td><td>0.0396</td></tr><tr><td>1 week</td><td>0.1438</td></tr></tbody></table></div>
+<p>The same one-point move changes delta far more for the week-old option, so a short-dated at-the-money position needs hedging constantly. That is why traders talk about the gamma risk of options near expiry.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Gamma is the same for a call and a put with the same strike and expiry, since their deltas differ by a constant.</li>
+<li>Long options have positive gamma; short options have negative gamma. Being short gamma means large moves cost you.</li>
+<li>A delta-neutral portfolio is not gamma-neutral. Only other options, not the underlying, can offset gamma.</li>
+<li>The gain from gamma is paid for through theta, the time decay: positive gamma generally comes with negative theta.</li>
+</ul>
+<p>See <a href="/glossary/delta/">delta</a>, <a href="/glossary/theta/">theta</a> and <a href="/glossary/delta-hedging/">delta hedging</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>
