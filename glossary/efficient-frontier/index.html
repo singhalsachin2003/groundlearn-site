@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Efficient frontier</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Efficient frontier</h1>
 <p class="lede">A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,30 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Estimated from expected returns, variances and covariances — all of which are noisy. Small input changes produce wildly different &quot;optimal&quot; portfolios.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Asset A has an expected return of 6% and a standard deviation of 10%; asset B has 11% and 20%. Their correlation is 0.3. A portfolio with weight w in A has return w × 6% + (1 − w) × 11% and variance w²σ<sub>A</sub>² + (1 − w)²σ<sub>B</sub>² + 2w(1 − w) ρ σ<sub>A</sub> σ<sub>B</sub>.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Weight in A</th><th>Weight in B</th><th>Expected return</th><th>Standard deviation</th></tr></thead>
+<tbody><tr><td>100%</td><td>0%</td><td>6.00%</td><td>10.00%</td></tr><tr><td>90%</td><td>10%</td><td>6.50%</td><td>9.79%</td></tr><tr><td>89.5%</td><td>10.5%</td><td>6.53%</td><td>9.79%</td></tr><tr><td>70%</td><td>30%</td><td>7.50%</td><td>10.50%</td></tr><tr><td>50%</td><td>50%</td><td>8.50%</td><td>12.45%</td></tr><tr><td>30%</td><td>70%</td><td>9.50%</td><td>15.17%</td></tr><tr><td>0%</td><td>100%</td><td>11.00%</td><td>20.00%</td></tr></tbody></table></div>
+<p>Because the correlation is below 1, mixing the assets cuts risk. The minimum-variance portfolio holds 89.5% in A and has a standard deviation of 9.79%, lower than A’s 10% even though A is the safer asset on its own, with an expected return of 6.53%. The formula for its weight in A is (σ<sub>B</sub>² − ρσ<sub>A</sub>σ<sub>B</sub>) ÷ (σ<sub>A</sub>² + σ<sub>B</sub>² − 2ρσ<sub>A</sub>σ<sub>B</sub>).</p>
+<p>The efficient frontier is the upper part of this curve: from the minimum-variance portfolio upwards. Every portfolio below the minimum-variance point is dominated, since another portfolio with the same risk offers a higher return.</p>
+</section>
+<section class="blk">
+<h2>Adding a risk-free asset</h2>
+<p>With a risk-free rate of 2%, the best risky portfolio is the one with the highest Sharpe ratio: the tangency portfolio. Here it holds about 62% in A, with an expected return of 7.92%, a standard deviation of 11.19% and a Sharpe ratio of 0.529. Mixing it with cash then gives portfolios along the capital allocation line, which lies on or above the curved frontier, touching it only at the tangency portfolio.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>The efficient frontier is plotted with standard deviation on the horizontal axis and expected return on the vertical axis.</li>
+<li>Only the upper portion, above the global minimum-variance portfolio, is efficient.</li>
+<li>Lower correlation moves the curve to the left, giving more diversification benefit. Correlation of +1 gives a straight line.</li>
+<li>Results are very sensitive to the return and correlation inputs; small estimation errors cause large swings in weights.</li>
+<li>Which efficient portfolio an investor chooses depends on risk tolerance, not on the frontier itself.</li>
+</ul>
+<p>See <a href="/glossary/minimum-variance-portfolio/">minimum-variance portfolio</a>, <a href="/glossary/capital-allocation-line/">capital allocation line</a> and <a href="/glossary/diversification/">diversification</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

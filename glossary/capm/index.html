@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Capital asset pricing model</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Capital asset pricing model (CAPM)</h1>
 <p class="lede">Also called CAPM. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -61,6 +62,39 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Prices systematic risk only. Its empirical record is poor, which is why multifactor models exist — but it remains the exam’s default.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>The risk-free rate is 3% and the expected market return is 8%, so the market risk premium is 5%. CAPM says the required return on any asset is the risk-free rate plus beta times that premium:</p>
+<div class="eq">E(R<sub>i</sub>) = R<sub>f</sub> + β<sub>i</sub> × [ E(R<sub>m</sub>) − R<sub>f</sub> ]</div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Beta</th><th>Required return</th></tr></thead>
+<tbody><tr><td>0.0</td><td>3.00%</td></tr><tr><td>0.8</td><td>7.00%</td></tr><tr><td>1.0</td><td>8.00%</td></tr><tr><td>1.4</td><td>10.00%</td></tr></tbody></table></div>
+<p>Only beta, the exposure to market risk, is paid for. A stock’s own volatility does not enter, because the part of it that is specific to the company can be diversified away at no cost.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Stock</th><th>Beta</th><th>Required return</th><th>Analyst forecast</th><th>Alpha</th><th>Verdict</th></tr></thead>
+<tbody><tr><td>Stock X</td><td>1.3</td><td>9.50%</td><td>11.00%</td><td>+1.50%</td><td>Undervalued: above the line</td></tr><tr><td>Stock Y</td><td>0.7</td><td>6.50%</td><td>5.50%</td><td>−1.00%</td><td>Overvalued: below the line</td></tr></tbody></table></div>
+<p>Alpha is the forecast return minus the required return. Plotted on the security market line, a positive alpha sits above the line (the stock offers more than its risk requires) and a negative alpha sits below it.</p>
+</section>
+<section class="blk">
+<h2>Assumptions behind the model</h2>
+<ul class="tick">
+<li>Investors are mean–variance optimisers who hold diversified portfolios.</li>
+<li>Everyone has the same expectations and can borrow and lend at the risk-free rate.</li>
+<li>Markets are frictionless: no taxes or transaction costs.</li>
+<li>Beta, the single risk factor, is measured against the market portfolio of all risky assets.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>CAPM prices systematic risk only. Total standard deviation is irrelevant to the required return.</li>
+<li>The security market line has beta on the horizontal axis. The capital market line has standard deviation, and applies only to efficient portfolios.</li>
+<li>The market risk premium is E(R<sub>m</sub>) − R<sub>f</sub>, not E(R<sub>m</sub>).</li>
+<li>A beta of zero earns the risk-free rate, not zero.</li>
+<li>In practice the market portfolio is replaced by a broad index, so beta is only an estimate.</li>
+</ul>
+<p>See <a href="/glossary/beta/">beta</a>, <a href="/glossary/alpha/">alpha</a>, <a href="/glossary/capital-market-line/">capital market line</a> and <a href="/glossary/cost-of-equity/">cost of equity</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

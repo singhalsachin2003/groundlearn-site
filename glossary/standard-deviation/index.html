@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Standard deviation</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Standard deviation</h1>
 <p class="lede">Also called volatility, vol, sigma. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,29 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Penalises upside and downside equally, which is its main criticism and the motivation for downside measures like semi-deviation and VaR.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A fund returned 12%, −5%, 8%, 20% and −3% over five years. Mean return is the sum, 32, divided by 5, giving 6.4%.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Year</th><th>Return</th><th>Deviation from mean</th><th>Squared deviation</th></tr></thead>
+<tbody><tr><td>1</td><td>12.0%</td><td>+5.6</td><td>31.36</td></tr><tr><td>2</td><td>−5.0%</td><td>−11.4</td><td>129.96</td></tr><tr><td>3</td><td>8.0%</td><td>+1.6</td><td>2.56</td></tr><tr><td>4</td><td>20.0%</td><td>+13.6</td><td>184.96</td></tr><tr><td>5</td><td>−3.0%</td><td>−9.4</td><td>88.36</td></tr><tr><td><strong>Sum</strong></td><td></td><td></td><td><strong>437.20</strong></td></tr></tbody></table></div>
+<p>With the sum of squared deviations at 437.20, the sample variance divides by n − 1 = 4, giving 109.30, and the sample standard deviation is its square root, 10.45%. If the five years were the entire population, divide by 5 instead: variance 87.44 and standard deviation 9.35%.</p>
+</section>
+<section class="blk">
+<h2>Annualising</h2>
+<p>Standard deviation grows with the square root of time when returns are independent. A monthly standard deviation of 4% scales to 4% × √12 = 13.86% a year, and a daily one of 1% to 1% × √252 = 15.87%. Means scale linearly: a monthly mean of 0.8% is about 9.6% a year.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Use n − 1 for a sample and n for a whole population. CFA questions usually mean the sample version.</li>
+<li>Standard deviation is in the same units as the returns. Variance is in squared units.</li>
+<li>It treats upside and downside moves alike and says nothing about skewness or fat tails.</li>
+<li>Annualise by the square root of time, not by multiplying by the number of periods.</li>
+<li>Compare funds with the Sharpe ratio, not standard deviation alone: a high-risk fund can be a poor use of risk.</li>
+</ul>
+<p>Related: <a href="/glossary/variance/">variance</a>, <a href="/glossary/standard-error/">standard error</a>, <a href="/glossary/sharpe-ratio/">Sharpe ratio</a> and <a href="/glossary/normal-distribution/">normal distribution</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

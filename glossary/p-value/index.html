@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / p-value</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>p-value</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,32 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Not the probability the null is true. Reject when p &lt; α.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>An analyst tests whether a strategy has a positive average monthly excess return. Over 36 months the sample mean is 0.9% with a standard deviation of 2.7%. The null hypothesis is that the true mean is zero.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead>
+<tbody><tr><td>Standard error</td><td>2.7 ÷ √36</td><td>0.45%</td></tr><tr><td>t-statistic</td><td>0.9 ÷ 0.45</td><td>2.00</td></tr><tr><td>Degrees of freedom</td><td>36 − 1</td><td>35</td></tr><tr><td>Critical value, two-sided 5%</td><td>t<sub>35</sub></td><td>±2.030</td></tr><tr><td><strong>Two-sided p-value</strong></td><td></td><td><strong>0.053</strong></td></tr></tbody></table></div>
+<p>The p-value of 0.053 is the probability of seeing a t-statistic at least as extreme as 2.00 in either direction if the true mean were zero. It is just above 0.05, which matches the t-statistic of 2.00 falling just short of the critical value of 2.030: at the 5% level the null is not rejected, although at the 10% level it would be. The p-value does not say that the strategy has a 5.3% chance of being a fluke.</p>
+</section>
+<section class="blk">
+<h2>How to read it</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Significance level</th><th>Reject the null if</th></tr></thead>
+<tbody><tr><td>5%</td><td>p-value &lt; 0.05</td></tr><tr><td>1%</td><td>p-value &lt; 0.01</td></tr><tr><td>10%</td><td>p-value &lt; 0.10</td></tr></tbody></table></div>
+<p>The p-value is the smallest significance level at which the null hypothesis could be rejected. For a one-sided test, halve the two-sided p-value when the sign of the statistic agrees with the alternative.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>A p-value is not the probability that the null hypothesis is true. It is the probability of data this extreme if the null is true.</li>
+<li>A small p-value shows statistical significance, not economic importance. A tiny effect in a huge sample can be highly significant.</li>
+<li>Running many tests produces false positives; at the 5% level, one in twenty true nulls will be rejected by chance.</li>
+<li>Do not compare p-values across one-sided and two-sided tests without adjusting.</li>
+<li>Failing to reject is not proof of the null; it means the data were not strong enough against it.</li>
+</ul>
+<p>See <a href="/glossary/null-hypothesis/">null hypothesis</a>, <a href="/glossary/type-i-error/">Type I error</a>, <a href="/glossary/data-mining/">data mining</a> and <a href="/glossary/standard-error/">standard error</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

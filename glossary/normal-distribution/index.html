@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Normal distribution</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Normal distribution</h1>
 <p class="lede">Also called Gaussian distribution, bell curve. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,32 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Approximately 68% of outcomes fall within one standard deviation, 95% within two and 99% within 2.58. Those three numbers appear constantly in VaR and confidence-interval questions.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A portfolio’s monthly return is assumed to be normally distributed with a mean of 0.8% and a standard deviation of 4.0%. The z-score converts any return into standard deviations from the mean: z = (x − μ) ÷ σ.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Question</th><th>z-score(s)</th><th>Probability</th></tr></thead>
+<tbody><tr><td>Return below −5%</td><td>(−5 − 0.8) ÷ 4 = −1.45</td><td>7.35%</td></tr><tr><td>Return between 0% and 5%</td><td>−0.20 to 1.05</td><td>43.24%</td></tr><tr><td>Return above 10%</td><td>2.30</td><td>1.07%</td></tr><tr><td>Worst 5% of months: below</td><td>μ − 1.645σ = 0.8 − 1.645 × 4</td><td>−5.78%</td></tr></tbody></table></div>
+<p>So a monthly loss worse than 5% has a probability of about 7.4%, roughly one month in fourteen. The last row is the 5% one-month <a href="/glossary/value-at-risk/">value at risk</a> under the normal assumption: you should expect to lose more than 5.78% in one month out of twenty.</p>
+</section>
+<section class="blk">
+<h2>Facts to know</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Range around the mean</th><th>Share of observations</th></tr></thead>
+<tbody><tr><td>±1 standard deviation</td><td>About 68%</td></tr><tr><td>±1.645 standard deviations</td><td>90% (5% in each tail)</td></tr><tr><td>±1.96 standard deviations</td><td>95%</td></tr><tr><td>±2.58 standard deviations</td><td>99%</td></tr><tr><td>±3 standard deviations</td><td>About 99.7%</td></tr></tbody></table></div>
+<p>The normal distribution is symmetric, fully described by its mean and standard deviation, and has skewness of 0 and kurtosis of 3. A sum of independent normals is normal; the weighted sum of normally distributed asset returns has a mean equal to the weighted mean and a variance that depends on the covariances.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Real returns have fatter tails and often negative skew, so the normal distribution understates the probability of large losses. See <a href="/glossary/kurtosis/">kurtosis</a> and <a href="/glossary/skewness/">skewness</a>.</li>
+<li>Prices cannot fall below zero, which is why asset prices are modelled as lognormal and continuously compounded returns as normal.</li>
+<li>Be careful to use z-tables correctly: tables usually give the area to the left of z, and N(−z) = 1 − N(z).</li>
+<li>The probability at any single exact value is zero; only ranges have probabilities.</li>
+<li>The central limit theorem makes averages approximately normal even when the underlying data are not.</li>
+</ul>
+<p>See <a href="/glossary/lognormal-distribution/">lognormal distribution</a>, <a href="/glossary/central-limit-theorem/">central limit theorem</a> and <a href="/glossary/standard-deviation/">standard deviation</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Beta</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Beta</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -61,6 +62,33 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>A beta above one amplifies market moves in both directions. Estimated betas are unstable and are often adjusted toward one.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Six months of returns (in %) for the market and for one stock:</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Month</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
+<tbody><tr><td>Market</td><td>+2.0</td><td>−1.5</td><td>+3.0</td><td>+0.5</td><td>−2.5</td><td>+1.0</td></tr><tr><td>Stock</td><td>+3.5</td><td>−2.0</td><td>+4.0</td><td>+0.0</td><td>−4.0</td><td>+2.5</td></tr></tbody></table></div>
+<p>Beta is the covariance of the stock with the market divided by the variance of the market, which is the slope of a regression of stock returns on market returns.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Quantity</th><th>Value</th></tr></thead>
+<tbody><tr><td>Sample covariance</td><td>6.567</td></tr><tr><td>Market variance</td><td>4.342</td></tr><tr><td><strong>Beta = covariance ÷ variance</strong></td><td><strong>1.51</strong></td></tr><tr><td>Correlation with the market</td><td>0.979</td></tr><tr><td>R² (share of variance explained by the market)</td><td>0.958</td></tr><tr><td>Check: ρ × σ<sub>stock</sub> ÷ σ<sub>market</sub></td><td>1.51</td></tr></tbody></table></div>
+<p>A beta of 1.51 means the stock tends to move 1.51% for each 1% move in the market. With only six observations the estimate is very uncertain; practitioners use two to five years of data and often adjust the raw figure towards 1.</p>
+</section>
+<section class="blk">
+<h2>Levering and unlevering</h2>
+<p>A company’s equity beta reflects both its business risk and its debt. To compare firms with different leverage, remove the effect of debt: β<sub>asset</sub> = β<sub>equity</sub> ÷ [ 1 + (1 − t) D/E ]. For an equity beta of 1.4 with D/E of 0.5 and a 25% tax rate, β<sub>asset</sub> = 1.4 ÷ 1.375 = 1.02. Re-lever that asset beta at the target company’s own debt ratio to get its equity beta.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Beta measures systematic risk only; two stocks with the same beta can differ greatly in total volatility.</li>
+<li>The market portfolio has a beta of 1 and the risk-free asset has a beta of 0.</li>
+<li>Beta is estimated from history and changes over time. Adjusted beta is 2/3 × raw beta + 1/3 × 1 in the common convention.</li>
+<li>A portfolio’s beta is the weighted average of its holdings’ betas.</li>
+<li>Higher leverage raises equity beta even if business risk is unchanged.</li>
+</ul>
+<p>Beta is the input to <a href="/glossary/capm/">CAPM</a>. See also <a href="/glossary/systematic-risk/">systematic risk</a>, <a href="/glossary/r-squared/">R-squared</a> and <a href="/glossary/covariance/">covariance</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Confidence interval</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Confidence interval</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,33 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>It is a statement about the procedure, not about this one interval. &quot;95% probability the mean is in this range&quot; is the classic misreading.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Over 25 years a fund’s average return was 7.2% with a sample standard deviation of 12.0%. Build a 95% confidence interval for the true mean return. The population standard deviation is unknown, so use the t-distribution with 24 degrees of freedom.</p>
+<div class="eq">Interval = sample mean ± (critical value) × (s ÷ √n)</div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Quantity</th><th>Value</th></tr></thead>
+<tbody><tr><td>Standard error, 12 ÷ √25</td><td>2.40%</td></tr><tr><td>t critical value, 95% two-sided, 24 df</td><td>2.0639</td></tr><tr><td>Margin of error</td><td>4.95%</td></tr><tr><td><strong>95% confidence interval</strong></td><td><strong>2.25% to 12.15%</strong></td></tr></tbody></table></div>
+<p>With the normal critical value of 1.96 instead, the interval would be 2.50% to 11.90%, slightly narrower. The t-value is larger because estimating the standard deviation from only 25 points adds uncertainty.</p>
+</section>
+<section class="blk">
+<h2>What controls the width</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Change</th><th>Effect on width</th></tr></thead>
+<tbody><tr><td>Raise confidence from 95% to 99%</td><td>Wider: the critical value increases</td></tr><tr><td>Quadruple the sample size</td><td>Half as wide: width scales with 1 ÷ √n</td></tr><tr><td>More volatile data (larger s)</td><td>Wider</td></tr><tr><td>Use z rather than t with a small sample</td><td>Too narrow</td></tr></tbody></table></div>
+<p>With 100 years of data instead of 25, the standard error would be 1.2% rather than 2.4%, so the 95% interval would be about 7.2% ± 2.38%.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>A 95% confidence interval does not mean there is a 95% probability that the true mean lies in this particular interval. It means that 95% of intervals built this way would contain it.</li>
+<li>Use the t-distribution when the population standard deviation is unknown, and especially for small samples. Use z only if σ is known or the sample is large.</li>
+<li>The interval is about the mean, not about where 95% of individual returns will fall.</li>
+<li>The standard error uses √n; a bigger sample narrows the interval only slowly.</li>
+<li>If the interval for a difference or a return premium contains zero, the effect is not significant at that level.</li>
+</ul>
+<p>See <a href="/glossary/standard-error/">standard error</a>, <a href="/glossary/p-value/">p-value</a> and <a href="/glossary/central-limit-theorem/">central limit theorem</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>
