@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Netting</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Netting</h1>
 <p class="lede">A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,33 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Only reduces exposure where the netting agreement is legally enforceable in the counterparty’s jurisdiction. That enforceability is the whole point.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A bank has four trades with one counterparty, valued at +£8m, +£3m, −£5m and −£4m. All four sit under a single master agreement.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Basis</th><th>Calculation</th><th>Exposure</th></tr></thead>
+<tbody><tr><td>Gross (no netting)</td><td>8 + 3 (positive values only)</td><td>£11m</td></tr><tr><td>Net (close-out netting)</td><td>max(8 + 3 − 5 − 4, 0)</td><td>£2m</td></tr></tbody></table></div>
+<p>Under netting the bank’s claim on default is the single net amount of £2m, not £11m. The net-to-gross ratio is 2 ÷ 11 = 0.18, so netting removes 82% of the exposure. With a 60% loss given default and a 2% default probability, the one-period expected loss falls from £132,000 to £24,000.</p>
+</section>
+<section class="blk">
+<h2>What makes netting work</h2>
+<ul class="tick">
+<li><strong>A master agreement,</strong> typically an ISDA Master Agreement, under which all covered trades are treated as one single agreement.</li>
+<li><strong>Close-out netting.</strong> On default, all trades are terminated, valued, and combined into one amount payable by one side. This is the form that cuts exposure.</li>
+<li><strong>Legal enforceability.</strong> Netting only counts if courts in the counterparty’s jurisdiction will enforce it in insolvency. Regulators require legal opinions before giving capital relief.</li>
+<li><strong>Netting sets.</strong> Netting applies within a set of trades under one agreement, not across different counterparties or across agreements.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Payment netting, which offsets payments due on the same day, is different from close-out netting, which offsets exposures on default.</li>
+<li>Netting reduces exposure but never increases it: net exposure is never above gross.</li>
+<li>Netting does not remove market risk. Positions still move; only the credit exposure falls.</li>
+<li>Netting is not the same as <a href="/glossary/collateral-margin/">collateral</a>, though both are used together to reduce exposure.</li>
+</ul>
+<p>Related: <a href="/glossary/counterparty-credit-risk/">counterparty credit risk</a> and <a href="/glossary/cva/">CVA</a>, where netting lowers the expected exposure that is priced.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Backtesting</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Backtesting</h1>
 <p class="lede">A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,32 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Basel’s traffic light approach escalates the capital multiplier as exceptions accumulate. Too few breaches signals an over-conservative model, not a good one.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A bank reports a one-day 99% VaR every day. Over the last 250 trading days its actual daily loss exceeded that day’s VaR on 7 occasions. At a 99% level the model should produce about 250 × 1% = 2.5 exceptions a year.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Check</th><th>Result</th></tr></thead>
+<tbody><tr><td>Expected exceptions</td><td>2.5</td></tr><tr><td>Observed exceptions</td><td>7</td></tr><tr><td>Basel traffic-light zone (99% VaR, 250 days)</td><td>Yellow (5 to 9 exceptions)</td></tr><tr><td>Basel capital multiplier add-on for 7 exceptions</td><td>0.65, taking the multiplier from 3.00 to 3.65</td></tr><tr><td>Kupiec proportion-of-failures statistic</td><td>5.50 against a 95% critical value of 3.84</td></tr></tbody></table></div>
+<p>The Kupiec test asks whether 7 exceptions in 250 days is consistent with a true exception rate of 1%. Its statistic is −2 ln[ L(p) ÷ L(x/N) ], where L is the binomial likelihood. Here it is 5.50, above the 3.84 cutoff for one degree of freedom at 95%, so the model is rejected: it is understating risk. In the yellow zone the regulator adds 0.65 to the multiplier applied to the bank’s VaR-based market-risk capital, which raises that capital charge by about 22%.</p>
+</section>
+<section class="blk">
+<h2>What a backtest looks at</h2>
+<ul class="tick">
+<li><strong>Frequency.</strong> Are exceptions as common as the confidence level implies? Too many means the model is too low; too few can mean it is too conservative.</li>
+<li><strong>Independence.</strong> Exceptions should not cluster. Several in one week suggests the model reacts too slowly to a change in volatility, even if the yearly total looks fine. Christoffersen’s test checks this.</li>
+<li><strong>Which P&amp;L.</strong> Regulators look at both actual P&amp;L, which includes fees and intraday trading, and hypothetical P&amp;L, which holds the portfolio fixed. Hypothetical figures isolate the model; actual ones show what really happened.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>A breach is a loss greater than the VaR. A day on which the portfolio simply made less than expected is not an exception.</li>
+<li>The traffic-light zones are defined for 99% VaR over 250 days. Do not apply them to other settings.</li>
+<li>Passing a backtest does not prove the model is right. With only a few exceptions expected, the test has low power.</li>
+<li>Rejecting a model on the Kupiec test is a statement about the frequency of exceptions only.</li>
+</ul>
+<p>The measure being tested is explained in <a href="/glossary/value-at-risk/">value at risk</a>; for what happens beyond the threshold see <a href="/glossary/expected-shortfall/">expected shortfall</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

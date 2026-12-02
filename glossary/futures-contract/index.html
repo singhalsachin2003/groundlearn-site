@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Futures contract</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Futures contract</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,31 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Daily settlement is the whole difference: it strips out counterparty risk and it makes the cash flow timing different from an otherwise identical forward.</p>
+</section>
+<section class="blk">
+<h2>A worked example of daily settlement</h2>
+<p>An investor buys 10 index futures at 7,500. Each contract is worth £10 per index point, so the position moves £100 for every point. The initial margin is £5,000 a contract, £50,000 in all. The exchange settles gains and losses every day.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Day</th><th>Settlement price</th><th>Change in points</th><th>Cash flow (£)</th><th>Margin account (£)</th></tr></thead>
+<tbody><tr><td>Start</td><td>7,500</td><td></td><td></td><td>50,000</td></tr><tr><td>1</td><td>7,520</td><td>+20</td><td>+2,000</td><td>52,000</td></tr><tr><td>2</td><td>7,490</td><td>−30</td><td>−3,000</td><td>49,000</td></tr><tr><td>3</td><td>7,540</td><td>+50</td><td>+5,000</td><td>54,000</td></tr></tbody></table></div>
+<p>After three days the investor has gained 4,000, the same as (7,540 − 7,500) × £10 × 10. Nothing is carried forward as an unrealised gain: profits are paid in and losses paid out each day. If the price instead fell to 7,380, the account would drop to £38,000. If the maintenance margin were £40,000, the investor would receive a margin call to restore the account to £50,000.</p>
+</section>
+<section class="blk">
+<h2>Futures versus forwards</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th></th><th>Futures</th><th>Forwards</th></tr></thead>
+<tbody><tr><td>Where traded</td><td>Exchange</td><td>Over the counter</td></tr><tr><td>Terms</td><td>Standardised</td><td>Tailored</td></tr><tr><td>Settlement</td><td>Daily mark-to-market</td><td>At maturity</td></tr><tr><td>Credit risk</td><td>Clearing house, backed by margin</td><td>Bilateral counterparty</td></tr><tr><td>Closing out</td><td>Easy: take an offsetting position</td><td>Usually needs agreement with the counterparty</td></tr></tbody></table></div>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Futures gain and loss is realised daily. A forward’s is realised at the end.</li>
+<li>Margin is a performance bond, not a down payment: it is posted by both buyer and seller.</li>
+<li>Futures prices converge to the spot price at expiry. The difference before then is the basis.</li>
+<li>Daily settlement creates a small difference between futures and forward prices when interest rates are correlated with the price.</li>
+<li>A hedge using futures leaves basis risk, and the hedge ratio need not be one.</li>
+</ul>
+<p>See <a href="/glossary/forward-contract/">forward contracts</a> and <a href="/glossary/collateral-margin/">collateral and margin</a>; the margin systems at clearing houses are the same idea at scale.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

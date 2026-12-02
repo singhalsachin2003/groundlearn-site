@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Collateral</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Collateral</h1>
 <p class="lede">A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,30 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Converts credit risk into liquidity and operational risk — the obligation to post more collateral at short notice is itself a failure mode.</p>
+</section>
+<section class="blk">
+<h2>A worked example of variation margin</h2>
+<p>Two parties have a swap portfolio under a margin agreement with zero threshold and a £250,000 minimum transfer amount (MTA). Variation margin is called when the exposure moves by more than the MTA.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Day</th><th>Mark-to-market to the receiver (£)</th><th>Change (£)</th><th>Margin called (£)</th></tr></thead>
+<tbody><tr><td>1</td><td>2,000,000</td><td></td><td>Collateral already held</td></tr><tr><td>2</td><td>3,100,000</td><td>+1,100,000</td><td>1,100,000</td></tr><tr><td>3</td><td>3,300,000</td><td>+200,000</td><td>0 (below the 250,000 MTA)</td></tr><tr><td>4</td><td>2,700,000</td><td>−400,000 from day 2</td><td>Return 400,000</td></tr></tbody></table></div>
+<p>The cumulative change from the last margin movement is what counts against the MTA. On day 3 the change of £200,000 is below it, so no call is made; the move builds up until it passes the threshold. Collateral should track the exposure closely, so variation margin is usually exchanged daily.</p>
+</section>
+<section class="blk">
+<h2>Initial margin and haircuts</h2>
+<p><strong>Initial margin</strong> covers the gap that can open between a default and the closing out of the position, the margin period of risk. If the daily standard deviation of the portfolio’s value is £400,000 and the period is 10 days, a normal 99% estimate of the move is 400,000 × √10 × 2.326 = £2,942,623.</p>
+<p><strong>Haircuts</strong> reduce what non-cash collateral is worth, to allow for its price falling before it can be sold. £10m of government bonds with a 4% haircut counts as £9,600,000.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Variation margin follows the current mark-to-market. Initial margin covers future moves, on top of it.</li>
+<li>Margin reduces credit exposure but creates liquidity risk: calls must be met, often in cash, in a stressed market.</li>
+<li>A threshold or minimum transfer amount leaves a small unsecured exposure.</li>
+<li>Haircuts are applied to the collateral’s value, so the receiver gets less credit than the face amount.</li>
+<li>Cleared trades are margined by the clearing house; uncleared ones by bilateral rules.</li>
+</ul>
+<p>The uncleared rules are explained in our <a href="/learn/initial-margin-umr/">initial margin guide</a>. Margin and <a href="/glossary/netting/">netting</a> together drive down <a href="/glossary/cva/">CVA</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

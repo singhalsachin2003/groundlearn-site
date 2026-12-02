@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Counterparty credit risk</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Counterparty credit risk</h1>
 <p class="lede">A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,32 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Two-sided and stochastic, unlike a loan: exposure moves with the market, so it must be modelled over time rather than measured once.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A bank has two trades with one counterparty under a netting agreement. Trade A is worth +£5m to the bank and trade B is worth −£3m. The bank also holds £1.5m of collateral against the position.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Measure</th><th>Calculation</th><th>Exposure</th></tr></thead>
+<tbody><tr><td>Without netting</td><td>max(5, 0) + max(−3, 0)</td><td>£5.0m</td></tr><tr><td>With netting</td><td>max(5 − 3, 0)</td><td>£2.0m</td></tr><tr><td>With netting and £1.5m collateral held</td><td>max(2.0 − 1.5, 0)</td><td>£0.5m</td></tr></tbody></table></div>
+<p>Only positive values count: if the counterparty defaults, the bank has to pay its £3m on trade B but is owed £5m on trade A. Without a legally enforceable netting agreement it would owe the £3m in full and share in the £5m as an unsecured creditor. Netting and collateral cut the exposure from £5.0m to £0.5m.</p>
+</section>
+<section class="blk">
+<h2>Measuring exposure over time</h2>
+<p>Exposure changes as markets move, so it is measured as a profile. Suppose the value of a netted portfolio in one year is normally distributed with mean zero and standard deviation £1.2m. The exposure is its positive part, so the expected exposure is σ × φ(0) = 1.2 × 0.3989 = £0.48m, and the 95% potential future exposure (PFE) is 1.645 × σ = £1.97m.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+<tbody><tr><td>Current exposure</td><td>max(current value, 0): what you would lose if the counterparty defaulted today</td></tr><tr><td>Expected exposure (EE)</td><td>The average of the positive exposure at a future date</td></tr><tr><td>Expected positive exposure (EPE)</td><td>The time-average of EE over the life of the trade</td></tr><tr><td>Potential future exposure (PFE)</td><td>A high percentile, for example 95%, of the exposure at a future date</td></tr></tbody></table></div>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Exposure is the positive part of the value. A negative mark-to-market is not an exposure.</li>
+<li>Counterparty risk is a two-way street: the market value can flip sign, unlike a loan, which only has one direction of exposure.</li>
+<li>Netting only works where it is legally enforceable in the relevant jurisdiction.</li>
+<li>Pricing the risk gives <a href="/glossary/cva/">CVA</a>; managing it uses collateral, clearing, limits and hedges.</li>
+<li>Exposure and default probability are normally treated as independent, which fails in the case of <a href="/glossary/wrong-way-risk/">wrong-way risk</a>.</li>
+</ul>
+<p>See also <a href="/glossary/netting/">netting</a> and <a href="/glossary/collateral-margin/">collateral and margin</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

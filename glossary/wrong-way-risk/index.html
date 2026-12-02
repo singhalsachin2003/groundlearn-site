@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Wrong-way risk</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Wrong-way risk</h1>
 <p class="lede">A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,32 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Buying protection on a bank from that same bank is the canonical example. Right-way risk is the benign opposite.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A bank is exposed to a counterparty. In a crisis, which has a 10% probability, the bank’s exposure is £10m. Otherwise it is £2m. The counterparty’s overall default probability is 2%, and loss given default is 60%. The question is whether the exposure and the default are independent.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Case</th><th>Default probability in crisis</th><th>Default probability otherwise</th><th>Expected loss</th></tr></thead>
+<tbody><tr><td>Independent</td><td>2.00%</td><td>2.00%</td><td>£33,600</td></tr><tr><td>Wrong-way</td><td>10.00%</td><td>1.11%</td><td>£72,000</td></tr></tbody></table></div>
+<p>In both cases the overall default probability is 2%. If default is unrelated to the crisis, the expected loss is 2% × (10% × £10m + 90% × £2m) × 60% = £33,600. If most defaults happen in the crisis, when the exposure is largest, the expected loss is 10% × 10% × £10m × 60% + 90% × 1.11% × £2m × 60% = £72,000, about 2.1 times as large. Treating exposure and default as independent understates the loss.</p>
+</section>
+<section class="blk">
+<h2>Two kinds</h2>
+<ul class="tick">
+<li><strong>General wrong-way risk</strong> arises from broad macroeconomic links, such as a counterparty whose credit quality falls when interest rates rise, while the trade gains value for you when rates rise.</li>
+<li><strong>Specific wrong-way risk</strong> arises from a direct link in the transaction, such as buying protection from a bank on the sovereign that owns it, or taking a counterparty’s own shares or bonds as collateral. Regulators treat it more harshly.</li>
+<li><strong>Right-way risk</strong> is the opposite case, where exposure falls when the counterparty weakens. It reduces expected loss but is rarer and harder to rely on.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Wrong-way risk is about dependence between exposure and default, not about the size of either alone.</li>
+<li>Standard <a href="/glossary/cva/">CVA</a> formulas assume independence, so they understate wrong-way risk.</li>
+<li>Collateral posted in the counterparty’s own securities is a textbook specific case: it loses value exactly when it is needed.</li>
+<li>Regulators usually handle the specific case by requiring an exposure assumed at full loss, or a capital add-on.</li>
+</ul>
+<p>See <a href="/glossary/counterparty-credit-risk/">counterparty credit risk</a> for how exposure is measured, and <a href="/glossary/credit-default-swap/">credit default swaps</a> for a common source of the specific kind.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

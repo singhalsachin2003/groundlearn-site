@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Forward contract</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Forward contract</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,28 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Carries counterparty risk that builds over the life of the contract, because nothing is exchanged until the end.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A share pays no dividends and trades at £50. The risk-free rate is 4% a year, continuously compounded. The fair six-month forward price comes from buying the share now, financing it at the risk-free rate and delivering it at expiry.</p>
+<div class="eq">F = S × e<sup>rT</sup></div>
+<p>F = 50 × e<sup>0.04 × 0.5</sup> = £51.01. A forward at any other price allows riskless profit: if it were higher, you would sell the forward and buy the share with borrowed money; if lower, you would do the reverse.</p>
+<p>Three months later the share is at £53. The contract is still struck at £51.01, and three months remain, so its value to the long is S − K × e<sup>−rT</sup> = 53 − 51.01 × e<sup>−0.04 × 0.25</sup> = £2.50. The forward <em>price</em> for a new contract has moved, but the <em>value</em> of the existing contract is the difference between the spot price and the discounted delivery price.</p>
+</section>
+<section class="blk">
+<h2>Currency forwards</h2>
+<p>For currencies the forward price follows interest rate parity. With spot at 1.10 dollars per euro, a US rate of 5% and a euro rate of 3%, the one-year forward is 1.10 × 1.05 ÷ 1.03 = 1.1214. The euro trades at a forward premium because its interest rate is lower. This is a no-arbitrage relationship, not a forecast of the future exchange rate. See <a href="/glossary/interest-rate-parity/">interest rate parity</a>.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Forward price and forward value are different. The price is set so the value is zero at inception; the value changes afterwards.</li>
+<li>Income on the asset, such as dividends, lowers the forward price; storage costs raise it.</li>
+<li>A forward is a bilateral over-the-counter contract with <a href="/glossary/counterparty-credit-risk/">counterparty risk</a> and settles at the end. A futures contract is exchange-traded and settled daily.</li>
+<li>The forward rate does not predict the future spot rate; it reflects the carry between two currencies.</li>
+<li>Using simple interest where the question gives continuous compounding, or the reverse.</li>
+</ul>
+<p>Compare with <a href="/glossary/futures-contract/">futures contracts</a> and <a href="/glossary/swap/">swaps</a>, which are strips of forwards.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

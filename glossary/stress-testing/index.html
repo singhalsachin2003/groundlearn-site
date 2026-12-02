@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Stress testing</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Stress testing</h1>
 <p class="lede">A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,31 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Complements VaR instead of competing with it: VaR describes the usual, stress testing the unusual. Reverse stress testing starts from the failure and asks what would cause it.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A £75m portfolio holds £20m of equities, £30m of corporate bonds with a spread duration of 4.5 years, and £25m of government bonds with a modified duration of 6 years. The risk team applies a hypothetical scenario: equities fall 30%, credit spreads widen by 200 basis points and government yields rise by 100 basis points.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Position</th><th>Value</th><th>Shock</th><th>Estimated loss</th></tr></thead>
+<tbody><tr><td>Equities</td><td>£20,000,000</td><td>−30%</td><td>−£6,000,000</td></tr><tr><td>Corporate bonds</td><td>£30,000,000</td><td>Spreads +200 bp, spread duration 4.5</td><td>−£2,700,000</td></tr><tr><td>Government bonds</td><td>£25,000,000</td><td>Yields +100 bp, duration 6.0</td><td>−£1,500,000</td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td><strong>−£10,200,000</strong></td></tr></tbody></table></div>
+<p>The scenario costs about £10,200,000. Against £60m of capital that is 17% of the buffer. The result is not a probability: a stress test says what would happen if the scenario occurred, not how likely it is. The management question is whether the firm can absorb the loss, and what it would do about it.</p>
+</section>
+<section class="blk">
+<h2>Kinds of stress test</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Type</th><th>What it does</th><th>Example</th></tr></thead>
+<tbody><tr><td>Sensitivity</td><td>Moves one risk factor by a fixed amount</td><td>Rates +100 bp</td></tr><tr><td>Historical scenario</td><td>Replays a past episode on today’s portfolio</td><td>The 2008 credit crisis</td></tr><tr><td>Hypothetical scenario</td><td>Builds a plausible but unprecedented event</td><td>A sovereign default plus a sharp equity fall</td></tr><tr><td>Reverse stress test</td><td>Starts from a loss that would threaten the firm and finds what would cause it</td><td>What combination of moves wipes out the capital buffer?</td></tr></tbody></table></div>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>A stress test is not a VaR at a higher confidence level. It is built from specific, named scenarios, not a statistical quantile.</li>
+<li>Correlations tend to rise in a crisis, so a stress test should not simply reuse normal-times correlations.</li>
+<li>Historical scenarios only cover what has happened. Hypothetical ones are needed for new risks.</li>
+<li>Reverse stress testing starts from the failure outcome and works backwards.</li>
+<li>Stress results feed management action and capital planning; they are not just a reporting exercise.</li>
+</ul>
+<p>Stress tests complement <a href="/glossary/value-at-risk/">VaR</a> and <a href="/glossary/expected-shortfall/">expected shortfall</a>, which describe normal and tail behaviour inside a model. The risk of the model itself is covered under <a href="/glossary/model-risk/">model risk</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

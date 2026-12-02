@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Historical simulation</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Historical simulation</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,42 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Assumes no distribution and captures real fat tails, but can only produce losses that have already happened. A quiet lookback window understates risk.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A trading desk holds the same portfolio today that it holds in the data. It takes the last 250 days of market moves, applies each day’s moves to today’s positions, and records the resulting profit or loss. The 250 outcomes are sorted from worst to best. Suppose the eight worst losses are (£m):</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Rank</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr></thead>
+<tbody><tr><td>Loss (£m)</td><td>4.1</td><td>3.6</td><td>3.2</td><td>2.9</td><td>2.8</td><td>2.6</td><td>2.5</td><td>2.4</td></tr></tbody></table></div>
+<p>At 99% confidence, 1% of 250 days is 2.5 days, so the VaR sits between the second and third worst outcomes. Taking the third-worst, which is the more conservative reading, gives a one-day 99% VaR of £3.2m; interpolating between the second and third gives £3.4m. Averaging the worst six (roughly the worst 2.5%), the 97.5% expected shortfall is £3.20m. Conventions differ, so follow the one the question gives.</p>
+</section>
+<section class="blk">
+<h2>The method in four steps</h2>
+<ul class="tick">
+<li>Choose the window: commonly 250 to 500 days of market data.</li>
+<li>For each historical day, compute the percentage change in each risk factor (prices, rates, spreads).</li>
+<li>Apply those changes to today’s positions and reprice them, including options, to get a hypothetical profit or loss for each day.</li>
+<li>Sort the results and read the percentile that matches the confidence level.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Strengths and weaknesses</h2>
+<ul class="tick">
+<li><strong>No distribution assumed.</strong> Fat tails and the correlations seen in the data are built in, and options can be fully repriced.</li>
+<li><strong>Window dependent.</strong> A calm window gives a low VaR going into a crisis. When one extreme day leaves the window, VaR falls sharply, the so-called ghost effect.</li>
+<li><strong>Few tail observations.</strong> At 99% over 250 days, the answer rests on two or three data points.</li>
+<li><strong>Backward-looking.</strong> It cannot show a scenario that did not occur in the window. Weighting recent days more heavily helps it adapt, at the cost of a shorter effective sample.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Historical simulation applies past changes to today’s portfolio, not today’s changes to the past portfolio.</li>
+<li>It uses actual returns, so it does not require normality. Parametric VaR does.</li>
+<li>Scaling a one-day historical VaR by √10 assumes independence; a ten-day overlapping window changes the sample.</li>
+<li>Equal weighting treats a day 249 days ago the same as yesterday.</li>
+</ul>
+<p>Compare with the other two approaches in <a href="/glossary/value-at-risk/">value at risk</a> and <a href="/glossary/monte-carlo-simulation/">Monte Carlo simulation</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>
