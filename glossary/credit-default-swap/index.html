@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Credit default swap</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Credit default swap (CDS)</h1>
 <p class="lede">Also called CDS. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,39 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Buying protection is economically like shorting the credit. The spread is a market-implied view of default probability and recovery together, not of default alone.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>An investor buys five-year protection on £10,000,000 of a company’s bonds. The CDS spread is 150 basis points a year, paid quarterly, and the assumed recovery rate is 35%.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Item</th><th>Calculation</th><th>Amount</th></tr></thead>
+<tbody><tr><td>Annual premium</td><td>£10,000,000 × 1.50%</td><td>£150,000</td></tr><tr><td>Quarterly premium</td><td>Annual premium ÷ 4</td><td>£37,500</td></tr><tr><td>Payout if the company defaults</td><td>£10,000,000 × (1 − 35%)</td><td>£6,500,000</td></tr></tbody></table></div>
+<p>If there is no credit event, the buyer pays £150,000 a year for five years and receives nothing, like insurance that was not needed. If there is one, premium payments stop, accrued premium is settled, and the seller pays the loss, which is the face value minus the recovery value of the bonds: £6,500,000.</p>
+</section>
+<section class="blk">
+<h2>Reading the spread</h2>
+<p>A rough link between the spread and the market’s view of default: spread ≈ default intensity × loss given default. A 150 bp spread with 65% loss given default implies an annual default intensity of about 1.50% ÷ 0.65 = 2.31%, or a cumulative five-year default probability of about 10.9%. These are risk-neutral figures, built to price the contract, and are not forecasts of how often such companies will actually default.</p>
+<p>Standardised contracts trade with a fixed coupon of 100 or 500 basis points, and the difference from the quoted spread is settled up front. With a 100 bp coupon and a 150 bp spread, the buyer pays roughly 50 bp × a risky annuity of about 4.4, which is about 2.2% of face or about £220,000. This is a simplified calculation, and the market’s standard model gives a slightly different figure.</p>
+</section>
+<section class="blk">
+<h2>What changes the number</h2>
+<ul class="tick">
+<li><strong>Credit quality.</strong> Deteriorating credit raises the spread; the buyer’s contract gains value.</li>
+<li><strong>Recovery.</strong> A lower recovery assumption lowers the default intensity implied by a given spread.</li>
+<li><strong>Maturity.</strong> Longer contracts normally carry higher spreads for the same name, as the credit curve usually slopes upwards.</li>
+<li><strong>Counterparty risk.</strong> The protection is only as good as the seller. This is where <a href="/glossary/wrong-way-risk/">wrong-way risk</a> and <a href="/glossary/cva/">CVA</a> come in.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>The buyer of protection is short credit: it gains when spreads widen.</li>
+<li>The payout is face value less recovery, not the full face value.</li>
+<li>The spread is paid on the notional, so premiums fall away after default.</li>
+<li>Quoted spreads and risk-neutral default probabilities are not real-world default frequencies.</li>
+<li>A CDS references a company’s debt but the buyer need not own the bonds.</li>
+</ul>
+<p>Credit default swaps are a typical example of an uncleared or cleared over-the-counter product; the margin rules that apply to them are explained in our <a href="/learn/initial-margin-umr/">initial margin guide</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Net present value</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Net present value (NPV)</h1>
 <p class="lede">Also called NPV. A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,35 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>NPV and IRR agree on accept/reject for a conventional independent project, and can disagree on ranking mutually exclusive ones. Where they disagree, NPV wins.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A project costs $120,000 today and is expected to return $35,000, $45,000, $50,000 and $40,000 at the end of years one to four. The required return is 9%.</p>
+<div class="eq">NPV = Σ CF<sub>t</sub> ÷ (1 + r)<sup>t</sup></div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Year</th><th>Cash flow ($)</th><th>Discount factor at 9%</th><th>Present value ($)</th></tr></thead>
+<tbody><tr><td>0</td><td>−120,000</td><td>1.0000</td><td>−120,000</td></tr><tr><td>1</td><td>35,000</td><td>0.9174</td><td>32,110</td></tr><tr><td>2</td><td>45,000</td><td>0.8417</td><td>37,876</td></tr><tr><td>3</td><td>50,000</td><td>0.7722</td><td>38,609</td></tr><tr><td>4</td><td>40,000</td><td>0.7084</td><td>28,337</td></tr><tr><td><strong>NPV</strong></td><td></td><td></td><td><strong>16,932</strong></td></tr></tbody></table></div>
+<p>The NPV is $16,932, which is positive, so the project is expected to add value after paying investors their required 9%. The internal rate of return, the rate that makes NPV zero, is about 15.1%, comfortably above the hurdle rate. At 12% the NPV falls to $8,133, and at 15% to $207, so the decision is sensitive to the discount rate but still positive at all three.</p>
+</section>
+<section class="blk">
+<h2>How to use it</h2>
+<ul class="tick">
+<li><strong>Accept if NPV is positive.</strong> A positive NPV means the project earns more than the cost of capital. A negative NPV destroys value.</li>
+<li><strong>Rank mutually exclusive projects by NPV.</strong> IRR can give the wrong ranking when projects differ in scale or timing, so NPV is the more reliable guide.</li>
+<li><strong>Use incremental, after-tax cash flows.</strong> Leave out sunk costs, include opportunity costs and changes in working capital, and do not deduct financing costs: the discount rate already allows for them.</li>
+<li><strong>The discount rate reflects risk.</strong> A riskier project needs a higher rate. See <a href="/glossary/wacc/">WACC</a> and <a href="/glossary/internal-rate-of-return/">internal rate of return</a>.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Discounting the initial outlay, which is already in today’s money at time zero.</li>
+<li>Including sunk costs or interest payments in the cash flows.</li>
+<li>Choosing the project with the higher IRR when NPV points the other way.</li>
+<li>Forgetting that IRR assumes interim cash flows are reinvested at the IRR itself, which may be unrealistic.</li>
+<li>Non-conventional cash flows, with more than one sign change, can give several IRRs or none.</li>
+</ul>
+<p>The related idea in the CFA syllabus is capital budgeting; see <a href="/glossary/capital-budgeting/">capital budgeting</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

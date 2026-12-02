@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Convexity</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Convexity</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,36 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Positive convexity is good for the holder: prices rise more than duration predicts and fall less. Callable bonds and MBS exhibit negative convexity as rates fall.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take a five-year zero-coupon bond yielding 5% with annual compounding. Its price per 100 of face is 100 ÷ 1.05<sup>5</sup> = 78.35. For a zero-coupon bond the Macaulay duration is its maturity, 5 years, so the modified duration is 5 ÷ 1.05 = 4.762. Convexity is n(n + 1) ÷ (1 + y)<sup>2</sup> = 30 ÷ 1.1025 = 27.21.</p>
+<div class="eq">Δ price (%) ≈ −D<sub>mod</sub> × Δy + ½ × C × (Δy)<sup>2</sup></div>
+<p>Compare the exact price change with the two approximations for a 150 basis point move in either direction:</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Yield shock</th><th>Exact change</th><th>Duration only</th><th>Duration + convexity</th></tr></thead>
+<tbody><tr><td>+150 bp</td><td>−6.85%</td><td>−7.14%</td><td>−6.84%</td></tr><tr><td>−150 bp</td><td>+7.46%</td><td>+7.14%</td><td>+7.45%</td></tr></tbody></table></div>
+<p>For a rise of 150 bp the convexity term is ½ × 27.21 × 0.015<sup>2</sup> = +0.31%, which moves the estimate from −7.14% to −6.84%, almost exactly the true figure. Without it, duration overstates the loss when yields rise and understates the gain when they fall.</p>
+</section>
+<section class="blk">
+<h2>Why it matters</h2>
+<ul class="tick">
+<li><strong>Positive convexity is valuable.</strong> Between two bonds with the same duration, the more convex one loses less when yields rise and gains more when they fall, so it commands a higher price.</li>
+<li><strong>Convexity rises with maturity and falls with coupon.</strong> Long, low-coupon bonds are the most convex; a 30-year zero is far more convex than a 5-year one.</li>
+<li><strong>Embedded options change the sign.</strong> A callable bond can show negative convexity when yields fall, because the issuer is likely to call it and the price stops rising. Mortgage-backed securities behave the same way through prepayments.</li>
+<li><strong>It is a second-order correction.</strong> For small moves it hardly matters; for 100 bp or more it does. See <a href="/glossary/duration/">duration</a> for the first-order measure.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Leaving out the ½ in front of the convexity term.</li>
+<li>Using percent instead of decimals: 150 bp is 0.015 and its square is 0.000225.</li>
+<li>Adding the convexity term with a minus sign. It is positive for a conventional bond whatever the direction of the shock.</li>
+<li>Assuming all bonds have positive convexity. Callable and prepayable securities can have negative convexity.</li>
+<li>Mixing the convexity formulas for annual and semi-annual compounding. Use the one the question defines.</li>
+</ul>
+<p>The full set of figures for a coupon-paying bond is in our <a href="/learn/duration-and-convexity/">duration and convexity guide</a>, and you can run your own numbers in the <a href="/tools/duration-convexity-calculator/">duration and convexity calculator</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

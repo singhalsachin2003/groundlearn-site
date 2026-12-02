@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Sharpe ratio</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Sharpe ratio</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -61,6 +62,39 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Uses total risk, so it judges a portfolio held on its own. It flatters strategies with negatively skewed returns, because standard deviation does not see the tail.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Two funds are compared over the same period, with a risk-free rate of 3%. The Sharpe ratio divides each fund’s excess return by its volatility.</p>
+<div class="eq">Sharpe ratio = (R<sub>p</sub> − R<sub>f</sub>) ÷ σ<sub>p</sub></div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Fund</th><th>Return</th><th>Volatility</th><th>Excess return</th><th>Sharpe ratio</th></tr></thead>
+<tbody><tr><td>A</td><td>11.0%</td><td>15.0%</td><td>8.0%</td><td>0.533</td></tr><tr><td>B</td><td>8.0%</td><td>8.0%</td><td>5.0%</td><td>0.625</td></tr></tbody></table></div>
+<p>Fund A earns more, but it also takes more risk. Per unit of volatility Fund B pays better: 0.625 against 0.533. An investor who can lever or de-lever to a chosen risk level would prefer B, because scaling B up to A’s volatility would earn more than A.</p>
+</section>
+<section class="blk">
+<h2>Annualising</h2>
+<p>Sharpe ratios are often computed from monthly data. A fund with a mean monthly return of 0.80%, a monthly standard deviation of 3.0% and a monthly risk-free rate of 0.25% has a monthly Sharpe ratio of (0.80% − 0.25%) ÷ 3.0% = 0.183. Excess returns scale with time and volatility with its square root, so the annual figure multiplies by √12: 0.183 × 3.464 = 0.635.</p>
+</section>
+<section class="blk">
+<h2>What changes the number</h2>
+<ul class="tick">
+<li><strong>The risk-free rate.</strong> A higher rate lowers every fund’s Sharpe ratio. Use a rate that matches the period and currency.</li>
+<li><strong>The data window.</strong> A calm period flatters the ratio by shrinking the volatility.</li>
+<li><strong>Return distribution.</strong> Volatility treats gains and losses alike and ignores skew and fat tails. Strategies that sell options can show a high Sharpe ratio until a loss arrives.</li>
+<li><strong>Smoothed returns.</strong> Illiquid assets valued infrequently show artificially low volatility. See <a href="/glossary/smoothed-returns/">smoothed returns</a>.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Using total return instead of excess return in the numerator.</li>
+<li>Using the Sharpe ratio for a single asset held within a larger portfolio. The <a href="/glossary/treynor-ratio/">Treynor ratio</a>, which uses beta, or the <a href="/glossary/information-ratio/">information ratio</a> may fit better.</li>
+<li>Annualising by multiplying the monthly ratio by 12 rather than √12.</li>
+<li>Reading a negative Sharpe ratio as “less risky”. A negative excess return makes a higher volatility look better, so the ranking breaks down.</li>
+<li>Assuming a higher Sharpe ratio is always better regardless of the return distribution.</li>
+</ul>
+<p>See also <a href="/glossary/standard-deviation/">standard deviation</a> and the <a href="/glossary/capital-market-line/">capital market line</a>, whose slope is the Sharpe ratio of the market portfolio.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Value at Risk</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Value at Risk</h1>
 <p class="lede">Also called VaR. A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,45 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Says nothing about how bad the breach is when it happens, and is not subadditive, so the VaR of a combined book can exceed the sum of its parts. Both failings motivate expected shortfall.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A fund holds £25,000,000 of equities. Its daily return standard deviation is 0.9%, and returns are assumed to be normal with a mean of zero. The one-day parametric VaR at a given confidence level is portfolio value × standard deviation × the normal z-score.</p>
+<div class="eq">VaR = V × σ × z</div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Confidence</th><th>z-score</th><th>1-day VaR</th><th>Breaches expected in 250 days</th></tr></thead>
+<tbody><tr><td>95%</td><td>1.6449</td><td>£370,102</td><td>12.5</td></tr><tr><td>99%</td><td>2.3263</td><td>£523,417</td><td>2.5</td></tr><tr><td>99.9%</td><td>3.0902</td><td>£695,295</td><td>0.25</td></tr></tbody></table></div>
+<p>At 99% the answer is 25,000,000 × 0.009 × 2.3263 = £523,417. The reading is: on about 99 days in 100, the fund should lose less than £523,417; on the other day, it should lose more, and VaR says nothing about how much more. Over ten trading days the same calculation scales by √10 = 3.162 to about £1,655,191, if returns are independent and volatility is constant. Our <a href="/learn/var-square-root-of-time/">square-root-of-time guide</a> walks through that scaling and its assumptions.</p>
+</section>
+<section class="blk">
+<h2>Checking a VaR model: backtesting</h2>
+<p>A 99% one-day VaR should be breached on roughly 2.5 days in a year of 250 trading days. Counting actual breaches is the simplest test. Under the Basel Committee’s traffic-light approach to 99% VaR backtests over 250 days, zero to four breaches is the green zone, five to nine is yellow and ten or more is red, where the model is presumed to be wrong. Too few breaches is also a warning: it can mean the model is overly conservative and capital is being wasted. See <a href="/glossary/backtesting/">backtesting</a>.</p>
+</section>
+<section class="blk">
+<h2>Three ways to estimate it</h2>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Method</th><th>How it works</th><th>Main weakness</th></tr></thead>
+<tbody><tr><td>Parametric (variance-covariance)</td><td>Assumes a distribution, usually normal, and uses volatilities and correlations</td><td>Understates fat tails; poor for options</td></tr><tr><td>Historical simulation</td><td>Reprices today’s portfolio under each past day’s market moves and reads off the percentile</td><td>Only as good as the window; slow to react to a new regime</td></tr><tr><td>Monte Carlo</td><td>Simulates thousands of random scenarios from a chosen model and reads off the percentile</td><td>Model-dependent and computationally heavy</td></tr></tbody></table></div>
+</section>
+<section class="blk">
+<h2>What changes the number</h2>
+<ul class="tick">
+<li><strong>Confidence level.</strong> Moving from 95% to 99% raises VaR by about 41% here, because the z-score rises from 1.6449 to 2.3263.</li>
+<li><strong>Horizon.</strong> VaR grows with the square root of time under the usual assumptions, not in proportion to time.</li>
+<li><strong>Volatility.</strong> VaR is proportional to the standard deviation, so a calm estimation window gives a low VaR going into a turbulent period.</li>
+<li><strong>Tail shape.</strong> Real returns have fatter tails than the normal distribution, so a normal VaR at 99% tends to be too low.</li>
+<li><strong>Portfolio composition.</strong> Diversification lowers VaR, but VaR is not subadditive in every case, which is why <a href="/glossary/expected-shortfall/">expected shortfall</a> is now preferred for regulatory capital.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Reading 99% VaR as “the most we can lose”. It is a threshold, and the loss on the bad day can be far larger.</li>
+<li>Using the one-tailed z-score of 2.326 for 99%, not the two-tailed 2.576.</li>
+<li>Applying √T to the mean as well as the volatility. The mean scales with T.</li>
+<li>Forgetting that VaR is expressed in money, or as a percentage of value, and mixing the two.</li>
+<li>Treating a clean backtest as proof the model is right. It only shows that breaches were not too frequent over that window.</li>
+</ul>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

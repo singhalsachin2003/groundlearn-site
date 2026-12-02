@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Duration</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Duration</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,39 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>Macaulay duration is in years; modified duration is the percentage price change per one percent yield move. Effective duration is the one to use when cash flows are not fixed.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take a three-year bond with a 6% annual coupon, priced to yield 4%, per 100 of face value. Discount each cash flow, weight each present value by its time, and divide by the price.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Year</th><th>Cash flow</th><th>Discount factor</th><th>Present value</th><th>Year × PV</th></tr></thead>
+<tbody><tr><td>1</td><td>6.00</td><td>0.9615</td><td>5.77</td><td>5.77</td></tr><tr><td>2</td><td>6.00</td><td>0.9246</td><td>5.55</td><td>11.09</td></tr><tr><td>3</td><td>106.00</td><td>0.8890</td><td>94.23</td><td>282.70</td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td><strong>105.55</strong></td><td><strong>299.56</strong></td></tr></tbody></table></div>
+<p>Macaulay duration is 299.56 ÷ 105.55 = 2.838 years. Modified duration divides by (1 + yield): 2.838 ÷ 1.04 = 2.729.</p>
+<div class="eq">Δ price (%) ≈ − modified duration × Δ yield</div>
+<p>If the yield rises by 50 basis points, the estimate is −2.729 × 0.5% = −1.36%, a fall of about 1.44 per 100. Repricing at 4.5% gives 104.12, a fall of 1.43, so the estimate is close. The price value of one basis point (DV01) is 105.55 × 2.729 × 0.0001 = 0.0288 per 100 of face, or about £14,402 on £50,000,000 of face value.</p>
+</section>
+<section class="blk">
+<h2>What changes the number</h2>
+<ul class="tick">
+<li><strong>Coupon.</strong> A higher coupon returns cash sooner, so duration falls. A zero-coupon bond has the longest duration for its maturity, equal to its maturity.</li>
+<li><strong>Maturity.</strong> Longer bonds have longer duration, though the increase slows as maturity grows.</li>
+<li><strong>Yield.</strong> A higher yield lowers duration, because later cash flows are discounted more heavily.</li>
+<li><strong>Portfolios.</strong> The duration of a portfolio is the market-value-weighted average of the durations of its holdings, and DV01s simply add.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Where duration stops working</h2>
+<p>Duration is a first-order measure. It assumes the yield curve moves in parallel and by a small amount, and it treats price as a straight line in yield, which understates gains and overstates losses for large moves. <a href="/glossary/convexity/">Convexity</a> corrects for that curvature, and <a href="/glossary/dv01/">DV01</a> turns the same idea into a money number. Our <a href="/learn/duration-and-convexity/">duration and convexity guide</a> compares exact and estimated price changes for larger shocks. Bonds with embedded options need effective duration, found by repricing the bond in a model, because their cash flows change when yields move.</p>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Quoting Macaulay duration when the question needs modified duration, or the reverse.</li>
+<li>Leaving out the minus sign: price and yield move in opposite directions.</li>
+<li>Using a 50 bp move as 50 in the formula. It is 0.005, or 0.5%.</li>
+<li>Assuming duration measures only time. It is also a measure of price sensitivity.</li>
+<li>Applying duration to a large yield move without a convexity adjustment.</li>
+</ul>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

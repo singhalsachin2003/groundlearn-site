@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Time value of money</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Time value of money (TVM)</h1>
 <p class="lede">Also called TVM. A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -56,6 +57,39 @@
 <section class="blk">
 <h2>What it means</h2>
 <p>The principle that a sum available today is worth more than the same sum later, because today’s sum can be invested. Every discounting and compounding formula in the curriculum is an application of it.</p>
+</section>
+<section class="blk">
+<h2>Four calculations that cover most questions</h2>
+<p>Every time-value problem is built from the same relationship: money today can be invested to grow, so a pound received sooner is worth more than a pound received later.</p>
+<div class="eq">FV = PV × (1 + r)<sup>n</sup>&nbsp;&nbsp;&nbsp;&nbsp;PV = FV ÷ (1 + r)<sup>n</sup></div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Question</th><th>Setup</th><th>Answer</th></tr></thead>
+<tbody><tr><td>What is £10,000 worth in 5 years at 6% a year?</td><td>10,000 × 1.06<sup>5</sup></td><td>£13,382.26</td></tr><tr><td>The same with monthly compounding (0.5% a month, 60 months)?</td><td>10,000 × 1.005<sup>60</sup></td><td>£13,488.50</td></tr><tr><td>What is £50,000 due in 8 years worth today at 7%?</td><td>50,000 ÷ 1.07<sup>8</sup></td><td>£29,100.46</td></tr><tr><td>What does saving £500 a month for 10 years reach at 6% a year (0.5% a month)?</td><td>500 × [(1.005<sup>120</sup> − 1) ÷ 0.005]</td><td>£81,939.67</td></tr></tbody></table></div>
+<p>Monthly compounding gives £106.25 more than annual compounding on the same stated rate, because interest is earned on interest sooner. The effective annual rate of 6% compounded monthly is 6.17%. See <a href="/glossary/effective-annual-rate/">effective annual rate</a>. The last row is an ordinary annuity, with payments at the end of each month; for payments at the start, as in an annuity due, multiply by (1 + monthly rate).</p>
+</section>
+<section class="blk">
+<h2>A useful shortcut</h2>
+<p>The rule of 72 says money doubles in about 72 ÷ r years when r is the annual rate in percent. At 6% that gives 12 years, against an exact figure of ln 2 ÷ ln 1.06 = 11.90 years. It works well for rates between about 5% and 12%.</p>
+</section>
+<section class="blk">
+<h2>What changes the answer</h2>
+<ul class="tick">
+<li><strong>The rate.</strong> A higher rate raises future values and lowers present values.</li>
+<li><strong>The horizon.</strong> Compounding is exponential, so the effect of extra years grows over time.</li>
+<li><strong>Compounding frequency.</strong> More frequent compounding lifts the future value for the same stated rate.</li>
+<li><strong>Timing of payments.</strong> Whether cash flows come at the start or end of each period changes an annuity’s value.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Using the annual rate with a monthly number of periods, or the reverse. Match rate and period.</li>
+<li>Forgetting to set the calculator to the end-of-period mode, or leaving it in begin mode from the last question.</li>
+<li>Entering the present value and the payment with the same sign. Outflows and inflows need opposite signs on a financial calculator.</li>
+<li>Comparing rates with different compounding without converting them to effective annual rates first.</li>
+<li>Treating the stated rate as the effective rate.</li>
+</ul>
+<p>Keystrokes for the BA II Plus are in our <a href="/ba-ii-plus/tvm/">time value of money calculator guide</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Credit valuation adjustment</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Credit valuation adjustment (CVA)</h1>
 <p class="lede">Also called CVA. A FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,34 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>DVA is the mirror image for your own default risk, and has the uncomfortable property that your deteriorating credit produces a profit.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A bank has a two-year swap with a corporate client. The expected positive exposure is £120,000 in year one and £80,000 in year two. Discounting uses a flat 3% continuously compounded rate, the client’s default intensity is a constant 3% a year, and recovery is 40%, so loss given default is 60%.</p>
+<div class="eq">CVA ≈ LGD × Σ EE(t<sub>i</sub>) × DF(t<sub>i</sub>) × [Q(t<sub>i−1</sub>) − Q(t<sub>i</sub>)]</div>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Year</th><th>EE (£)</th><th>DF</th><th>Default probability in year</th><th>CVA contribution (£)</th></tr></thead>
+<tbody><tr><td>1</td><td>120,000</td><td>0.9704</td><td>2.955%</td><td>2,065</td></tr><tr><td>2</td><td>80,000</td><td>0.9418</td><td>2.868%</td><td>1,297</td></tr></tbody></table></div>
+<p>The two contributions add up to a CVA of about £3,362. That is the amount by which the swap’s risk-free value is reduced to allow for the chance that the client defaults while owing money. If margin cut the exposure by 70%, the CVA would fall by the same proportion to about £1,008.</p>
+</section>
+<section class="blk">
+<h2>What it is and is not</h2>
+<ul class="tick">
+<li><strong>A price, not a provision.</strong> CVA is the market price of counterparty credit risk, included in the fair value of an over-the-counter derivative. It is often hedged with credit default swaps on the counterparty.</li>
+<li><strong>Only the positive side counts.</strong> You lose only when the counterparty owes you, so the exposure used is the expected positive exposure, not the mark-to-market.</li>
+<li><strong>Its mirror image is DVA.</strong> Debit valuation adjustment reflects your own default risk and reduces the value of what you owe.</li>
+<li><strong>It sits in a family.</strong> Together with funding, margin and capital adjustments it forms XVA. See <a href="/glossary/counterparty-credit-risk/">counterparty credit risk</a>, <a href="/glossary/netting/">netting</a> and <a href="/glossary/wrong-way-risk/">wrong-way risk</a>.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Using the full notional, or the full mark-to-market including negative values, instead of the positive expected exposure.</li>
+<li>Forgetting LGD, or applying it to the wrong quantity.</li>
+<li>Confusing the probability of default in one year with the cumulative probability to that date.</li>
+<li>Treating CVA as a capital charge. It is a valuation adjustment; regulatory capital for CVA risk is a separate calculation.</li>
+</ul>
+<p>The three-year version, with the effect of collateral and credit quality, is in our <a href="/learn/credit-valuation-adjustment/">credit valuation adjustment guide</a>.</p>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>

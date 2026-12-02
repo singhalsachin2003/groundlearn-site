@@ -48,6 +48,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Swap</p>
+<p class="meta">By GroundLearn · Updated 2 December 2026</p>
 
 <h1>Swap</h1>
 <p class="lede">A CFA and FRM term, defined in plain English with the distinction examiners test.</p>
@@ -60,6 +61,37 @@
 <section class="blk">
 <h2>The exam angle</h2>
 <p>A plain vanilla interest rate swap is a series of forward rate agreements, and can also be read as being long one bond and short another.</p>
+</section>
+<section class="blk">
+<h2>A worked example of the cash flows</h2>
+<p>A company pays a fixed 3.5% a year and receives the floating rate on £5,000,000 for two years, with annual settlement. Only the difference between the two payments changes hands. The floating rate is set at the start of each year and paid at its end.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Year</th><th>Floating rate</th><th>Fixed paid</th><th>Floating received</th><th>Net to the company</th></tr></thead>
+<tbody><tr><td>1</td><td>3.0%</td><td>£175,000</td><td>£150,000</td><td>−£25,000</td></tr><tr><td>2</td><td>4.2%</td><td>£175,000</td><td>£210,000</td><td>£35,000</td></tr></tbody></table></div>
+<p>In the first year floating is below the fixed rate, so the company pays the difference; in the second it receives it. A swap is therefore a pair of bond-like cash flow streams, one fixed and one floating, and there is no exchange of the notional. At the start, the fixed rate is set so the two legs have the same present value and the swap costs nothing to enter.</p>
+</section>
+<section class="blk">
+<h2>How the value moves</h2>
+<p>After the swap is struck, its value changes with rates. Suppose the market’s two-year par swap rate rises to 4.0% with an annuity factor of about 1.89. The company still pays only 3.5%, so it is now below market, and the swap is worth about (4.0% − 3.5%) × 1.89 × £5,000,000 ≈ £47,000 to the fixed payer. The receiver of fixed has lost the same amount. Our <a href="/learn/interest-rate-swap-valuation/">interest rate swap valuation guide</a> builds the discount factors and par rate from a zero curve.</p>
+</section>
+<section class="blk">
+<h2>What changes the number</h2>
+<ul class="tick">
+<li><strong>Market swap rates.</strong> The fixed payer gains when rates rise and the fixed receiver gains when they fall.</li>
+<li><strong>Time to maturity.</strong> A longer swap has a bigger annuity factor, so the same change in rates moves its value more. This sensitivity is its <a href="/glossary/dv01/">DV01</a>.</li>
+<li><strong>Credit and margin.</strong> A swap with a positive value is an exposure to the counterparty, so <a href="/glossary/cva/">CVA</a> and collateral matter. See <a href="/glossary/collateral-margin/">collateral and margin</a>.</li>
+<li><strong>Compounding and day counts.</strong> Real swaps use day-count conventions and often a different floating rate benchmark, so figures here are simplified.</li>
+</ul>
+</section>
+<section class="blk">
+<h2>Common exam traps</h2>
+<ul class="tick">
+<li>Treating the notional as exchanged. In an interest rate swap it is only a reference amount.</li>
+<li>Mixing up who is long and short: the fixed payer is short a fixed-rate bond and long a floating-rate one.</li>
+<li>Forgetting the floating leg is worth par at each reset date.</li>
+<li>Netting the wrong way round: the payment is the fixed rate minus the floating rate for the fixed payer.</li>
+<li>Valuing at a single rate instead of discounting each payment with its own discount factor.</li>
+</ul>
 </section>
 <section class="blk">
 <h2>Where it appears in the syllabus</h2>
