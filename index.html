@@ -353,6 +353,12 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
   .a4 .shot{height:190px}
   .a4 .shot img{width:176px}
 }
+.morefree{margin-bottom:0}
+.morefree summary{cursor:pointer;list-style:none;margin-bottom:14px}
+.morefree summary::-webkit-details-marker{display:none}
+.morefree summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font:700 15px/1 var(--sans)}
+.morefree[open] summary::before{content:"\2212"}
+.morefree summary:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -366,7 +372,7 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
     <nav class="nav" aria-label="Main">
       <a href="#apps">Apps</a>
       <a href="/play/curio-island/">Play Curio free</a>
-      <a href="#free">Free study pages</a>
+      <a href="#free">Free to explore</a>
       <a href="#videos">Videos</a>
       <a href="#about">About</a>
       <a href="#apps" class="keep cta">Get the apps</a>
@@ -396,7 +402,7 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 <div class="phone b"><img src="/cs-home.webp" width="600" height="1067" alt="Cornerstone app home screen" loading="eager"></div>
 <div class="phone c"><img src="/curio/img/1-hub.webp" width="540" height="1080" alt="Curio Island hub" loading="eager"></div>
 <div class="phone d"><img src="/logicubed/home.webp" width="540" height="1146" alt="LogiCubed app home screen" loading="eager"></div>
-<span class="chip c1"><i></i>Five-question sessions</span>
+<span class="chip c1"><i></i>51 free labs for kids 4 to 10+</span>
 <span class="chip c2"><i></i>Missed it? It comes back.</span>
 </div>
 </div>
@@ -420,9 +426,9 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 </div>
 <div class="pick">
 <a href="#cornerstone"><img src="/cs-icon.png" width="44" height="44" alt=""><span><b>Preparing for CFA or FRM?</b><i>Cornerstone &rarr;</i></span></a>
+<a href="#curio-island"><img src="/curio/img/icon.png" width="44" height="44" alt=""><span><b>A curious child aged 4 to 10+?</b><i>Curio Island &rarr;</i></span></a>
 <a href="#otc-learn"><img src="/otc-icon.png" width="44" height="44" alt=""><span><b>Working with OTC derivatives?</b><i>OTC Learn &rarr;</i></span></a>
 <a href="#logicubed"><img src="/logicubed/icon.png" width="44" height="44" alt=""><span><b>Placement, bank, SSC or MBA exams?</b><i>LogiCubed &rarr;</i></span></a>
-<a href="#curio-island"><img src="/curio/img/icon.png" width="44" height="44" alt=""><span><b>A curious child aged 4 to 10+?</b><i>Curio Island &rarr;</i></span></a>
 </div>
 <div class="apps4">
 <article class="a4 cs" id="cornerstone">
@@ -435,16 +441,6 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 </div>
 <div class="shot" aria-hidden="true"><img src="/cs-home.webp" width="420" height="860" alt="Cornerstone app home screen" loading="lazy"></div>
 </article>
-<article class="a4 otc" id="otc-learn">
-<div class="in">
-<div class="id"><img src="/otc-icon.png" width="56" height="56" alt="OTC Learn app icon"><div><h3>OTC Learn</h3><p class="for">OTC derivatives, product by product</p></div></div>
-<p>Five-step lessons, worked examples and quizzes for the instruments that trade over the counter, from swaps to credit and exotics.</p>
-<ul><li>82 products and case studies, 36 of them free</li><li>A lesson, a worked example and a quiz for every product</li><li>A plain-English glossary of 441 terms</li></ul>
-<div class="get"><div class="badges"><a href="https://apps.apple.com/app/id6839031693"><img src="/badges/appstore.svg" width="120" height="40" alt="Download OTC Learn on the App Store"></a><a href="https://singhalsachin2003.github.io/OTC_Learn/get/?c=web"><img src="/badges/googleplay.png" width="150" height="58" alt="Get OTC Learn on Google Play"></a></div><a class="qr" href="/get/otc-learn/"><img src="/qr/otc-learn.svg" width="96" height="96" alt="QR code: scan to download OTC Learn" loading="lazy">Scan to download</a></div>
-<div class="links"><a class="more" href="https://otclearn.groundlearn.com/">Visit the OTC Learn site &rarr;</a></div>
-</div>
-<div class="shot" aria-hidden="true"><img src="/otc-home.webp" width="420" height="860" alt="OTC Learn app home screen" loading="lazy"></div>
-</article>
 <article class="a4 curio" id="curio-island">
 <div class="in">
 <div class="id"><img src="/curio/img/icon.png" width="56" height="56" alt="Curio Island app icon"><div><h3>Curio Island</h3><p class="for">Science and maths for kids aged 4 to 10+</p></div></div>
@@ -454,6 +450,16 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 <div class="links"><a class="more" href="/play/curio-island/">&#9654; Play free in your browser</a><a class="more" href="https://curioisland.groundlearn.com/">Visit the Curio Island site &rarr;</a></div>
 </div>
 <div class="shot" aria-hidden="true"><img src="/curio/img/1-hub.webp" width="420" height="860" alt="Curio Island hub: a 3D island of science and maths labs" loading="lazy"></div>
+</article>
+<article class="a4 otc" id="otc-learn">
+<div class="in">
+<div class="id"><img src="/otc-icon.png" width="56" height="56" alt="OTC Learn app icon"><div><h3>OTC Learn</h3><p class="for">OTC derivatives, product by product</p></div></div>
+<p>Five-step lessons, worked examples and quizzes for the instruments that trade over the counter, from swaps to credit and exotics.</p>
+<ul><li>82 products and case studies, 36 of them free</li><li>A lesson, a worked example and a quiz for every product</li><li>A plain-English glossary of 441 terms</li></ul>
+<div class="get"><div class="badges"><a href="https://apps.apple.com/app/id6839031693"><img src="/badges/appstore.svg" width="120" height="40" alt="Download OTC Learn on the App Store"></a><a href="https://singhalsachin2003.github.io/OTC_Learn/get/?c=web"><img src="/badges/googleplay.png" width="150" height="58" alt="Get OTC Learn on Google Play"></a></div><a class="qr" href="/get/otc-learn/"><img src="/qr/otc-learn.svg" width="96" height="96" alt="QR code: scan to download OTC Learn" loading="lazy">Scan to download</a></div>
+<div class="links"><a class="more" href="https://otclearn.groundlearn.com/">Visit the OTC Learn site &rarr;</a></div>
+</div>
+<div class="shot" aria-hidden="true"><img src="/otc-home.webp" width="420" height="860" alt="OTC Learn app home screen" loading="lazy"></div>
 </article>
 <article class="a4 lc" id="logicubed">
 <div class="in">
@@ -487,9 +493,15 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 <section id="free">
   <div class="wrap">
     <div class="head">
-      <p class="k">Free to read</p>
-      <h2>Study pages you can use without installing anything.</h2>
-      <p>Topic maps, glossaries and sample questions are open on the web. Use them alongside your own materials.</p>
+      <p class="k">Try before you install</p>
+      <h2>Play, explore and read, with nothing to install.</h2>
+      <p>Play Curio Island in your browser, look inside LogiCubed, or read the free finance study pages. No install and no sign-up.</p>
+    </div>
+    <h3 class="grp">Play and explore</h3>
+    <div class="free">
+      <a class="res" href="/play/curio-island/"><span class="tag">Play</span><span class="t">Play Curio Island free</span><span class="s">51 hands-on science and maths labs for ages 4 to 10+, in your browser, in English and Hindi. No sign-up.</span></a>
+      <a class="res" href="/play/curio-island/labs/"><span class="tag">For parents</span><span class="t">All 51 labs and what each teaches</span><span class="s">A page for every lab: how it works, the big idea and what children learn.</span></a>
+      <a class="res" href="https://logicubed.groundlearn.com/#worlds"><span class="tag">Reasoning</span><span class="t">See all 29 LogiCubed chapters</span><span class="s">Direction sense, seating, ranking, cubes and more, taught as scenes you can touch.</span></a>
     </div>
     <h3 class="grp">CFA and FRM exam prep</h3>
     <div class="free">
@@ -500,8 +512,8 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
       <a class="res" href="/exams/"><span class="tag">Exams</span><span class="t">2027 exam dates and topic weights</span><span class="s">CFA windows and deadlines, FRM windows and fees, and the weight of every topic.</span></a>
       <a class="res" href="/ba-ii-plus/"><span class="tag">Calculator</span><span class="t">BA II Plus keystrokes</span><span class="s">Setup, TVM, NPV and IRR, amortization, statistics and bond prices, key by key.</span></a>
     </div>
-    <h3 class="grp">Derivatives, risk and reference</h3>
-    <div class="free">
+    <details class="morefree"><summary class="grp">Derivatives, risk and reference: 6 more free pages</summary>
+        <div class="free">
       <a class="res" href="https://singhalsachin2003.github.io/OTC_Learn/#catalogue"><span class="tag">Derivatives</span><span class="t">OTC product catalogue</span><span class="s">Browse all asset classes and open any product's free overview page.</span></a>
       <a class="res" href="https://singhalsachin2003.github.io/OTC_Learn/glossary/"><span class="tag">Derivatives</span><span class="t">OTC derivatives glossary</span><span class="s">441 terms from A to Z, each linked to the lesson that teaches it.</span></a>
       <a class="res" href="/glossary/"><span class="tag">Glossary</span><span class="t">CFA and FRM glossary</span><span class="s">268 terms in plain English, each on its own page with the exam angle.</span></a>
@@ -509,12 +521,8 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
       <a class="res" href="/learn/"><span class="tag">Guides</span><span class="t">Worked guides</span><span class="s">VaR, expected shortfall, duration, swaps, CVA, FVA and initial margin, with the numbers.</span></a>
       <a class="res" href="/tools/"><span class="tag">Tools</span><span class="t">Free finance calculators</span><span class="s">VaR and expected shortfall, duration and convexity, and swap valuation, with the working shown.</span></a>
     </div>
-  <h3 class="grp" style="margin-top:36px">Kids' science and maths</h3>
-<div class="free">
-<a class="res" href="/play/curio-island/"><span class="tag">Play</span><span class="t">Play Curio Island free</span><span class="s">51 hands-on labs in your browser, in English and Hindi. No sign-up.</span></a>
-<a class="res" href="/play/curio-island/labs/"><span class="tag">For parents</span><span class="t">All 51 labs and what each teaches</span><span class="s">A page for every lab: how it works, the big idea and what children learn.</span></a>
-</div>
-</div>
+    </details>
+  </div>
 </section>
 
 <section id="videos" class="band">
