@@ -359,6 +359,12 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 .morefree summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font:700 15px/1 var(--sans)}
 .morefree[open] summary::before{content:"\2212"}
 .morefree summary:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.chip .ri{display:none}.chip .ri.on{display:inline;animation:chipin .5s ease both}
+.chip .ri b{font-weight:800}.chip .ri b::after{content:" \00B7";font-weight:400;opacity:.55}
+.chip i{transition:background .4s}
+@keyframes chipin{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.chip .ri.on{animation:none}}
+@media (max-width:480px){.chip{max-width:calc(100% - 36px);white-space:normal}.chip.c1{left:0}.chip.c2{right:6px}}
 </style>
 </head>
 <body>
@@ -402,8 +408,8 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 <div class="phone b"><img src="/cs-home.webp" width="600" height="1067" alt="Cornerstone app home screen" loading="eager"></div>
 <div class="phone c"><img src="/curio/img/1-hub.webp" width="540" height="1080" alt="Curio Island hub" loading="eager"></div>
 <div class="phone d"><img src="/logicubed/home.webp" width="540" height="1146" alt="LogiCubed app home screen" loading="eager"></div>
-<span class="chip c1"><i></i>51 free labs for kids 4 to 10+</span>
-<span class="chip c2"><i></i>Missed it? It comes back.</span>
+<span class="chip c1" data-rotate="0"><i style="background:#38B6E8"></i><span class="rs"><span class="ri on" data-c="#38B6E8"><b>Curio Island</b> 50+ free labs for kids 4 to 10+</span><span class="ri" data-c="#5B8DEF"><b>OTC Learn</b> 82 derivatives products, 36 free</span><span class="ri" data-c="#7B6CF0"><b>LogiCubed</b> 29 reasoning chapters you can see</span><span class="ri" data-c="#E0A83A"><b>Cornerstone</b> CFA and FRM in five-question sessions</span></span></span>
+<span class="chip c2" data-rotate="2000"><i style="background:#E0A83A"></i><span class="rs"><span class="ri on" data-c="#E0A83A"><b>Cornerstone</b> Missed it? It comes back.</span><span class="ri" data-c="#38B6E8"><b>Curio Island</b> English and Hindi, with Sheru</span><span class="ri" data-c="#5B8DEF"><b>OTC Learn</b> A worked example for every product</span><span class="ri" data-c="#7B6CF0"><b>LogiCubed</b> Replay your own mistakes</span></span></span>
 </div>
 </div>
 </div>
@@ -642,6 +648,7 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 </footer>
 <script defer src="/yt.js"></script>
 <script defer src="/play-cta.js"></script>
+<script defer src="/hero-rotate.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
 </body>
 </html>
