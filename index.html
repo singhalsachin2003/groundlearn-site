@@ -365,6 +365,22 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 @keyframes chipin{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.chip .ri.on{animation:none}}
 @media (max-width:480px){.chip{max-width:calc(100% - 36px);white-space:normal}.chip.c1{left:0}.chip.c2{right:6px}}
+.getpick{position:relative}
+.getpick summary{list-style:none;cursor:pointer;background:var(--ink);color:var(--bg);padding:14px 18px;border-radius:999px;font:600 15px/1 var(--sans);white-space:nowrap;user-select:none}
+.getpick summary::-webkit-details-marker{display:none}
+.getpick summary::after{content:"";display:inline-block;width:7px;height:7px;margin:0 0 3px 9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+.getpick[open] summary::after{transform:rotate(-135deg);margin-bottom:-2px}
+.getpick summary:hover,.getpick[open] summary{background:var(--clay-ink);color:#fff}
+.getpick summary:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.gp-panel{position:absolute;right:0;top:calc(100% + 10px);width:340px;max-width:calc(100vw - 24px);padding:8px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px -18px rgba(22,32,27,.45)}
+.gp-panel p{margin:0;padding:10px 12px 6px;font:700 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nav .gp-panel a{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:10px 12px;min-height:56px;border-radius:14px;color:var(--ink);font:inherit}
+.nav .gp-panel a:hover,.nav .gp-panel a:focus-visible{background:var(--bg);color:var(--ink)}
+.gp-panel img{border-radius:10px;display:block}
+.gp-panel b{display:block;font:700 16px/1.2 var(--sans)}
+.gp-panel small{display:block;margin-top:3px;font:500 13px/1.3 var(--sans);color:var(--muted)}
+.gp-panel i{font-style:normal;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.getpick summary::after{transition:none}}
 </style>
 </head>
 <body>
@@ -381,7 +397,16 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
       <a href="#free">Free to explore</a>
       <a href="#videos">Videos</a>
       <a href="#about">About</a>
-      <a href="#apps" class="keep cta">Get the apps</a>
+      <details class="getpick keep">
+        <summary class="cta">Get the apps</summary>
+        <div class="gp-panel" role="group" aria-label="Choose an app">
+        <p>Which app are you looking for?</p>
+        <a class="keep" href="https://cornerstone.groundlearn.com/"><img src="/cs-icon.png" width="40" height="40" alt=""><span><b>Cornerstone</b><small>CFA&reg; and FRM&reg; exam prep</small></span><i aria-hidden="true">&rarr;</i></a>
+        <a class="keep" href="https://curioisland.groundlearn.com/"><img src="/curio/img/icon.png" width="40" height="40" alt=""><span><b>Curio Island</b><small>Science and maths for kids 4 to 10+</small></span><i aria-hidden="true">&rarr;</i></a>
+        <a class="keep" href="https://otclearn.groundlearn.com/"><img src="/otc-icon.png" width="40" height="40" alt=""><span><b>OTC Learn</b><small>OTC derivatives, product by product</small></span><i aria-hidden="true">&rarr;</i></a>
+        <a class="keep" href="https://logicubed.groundlearn.com/"><img src="/logicubed/icon.png" width="40" height="40" alt=""><span><b>LogiCubed</b><small>Reasoning for placement and bank exams</small></span><i aria-hidden="true">&rarr;</i></a>
+        </div>
+      </details>
     </nav>
   </div>
 </header>
@@ -649,6 +674,7 @@ footer .legal p{margin:0 0 10px;max-width:62em;line-height:1.55}
 <script defer src="/yt.js"></script>
 <script defer src="/play-cta.js"></script>
 <script defer src="/hero-rotate.js"></script>
+<script defer src="/get-picker.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
 </body>
 </html>
