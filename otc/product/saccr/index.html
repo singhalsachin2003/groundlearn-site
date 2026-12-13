@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>SA-CCR and CVA Capital explained | GroundLearn</title>
+<meta name="description" content="SA-CCR and CVA Capital: the capital a bank holds against its counterparties. How it works, key terms and where it is used.">
+<link rel="canonical" href="https://groundlearn.com/otc/product/saccr/">
+<meta name="theme-color" content="#16201B">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GroundLearn">
+<meta property="og:title" content="SA-CCR and CVA Capital explained | GroundLearn">
+<meta property="og:description" content="SA-CCR and CVA Capital: the capital a bank holds against its counterparties. How it works, key terms and where it is used.">
+<meta property="og:url" content="https://groundlearn.com/otc/product/saccr/">
+<meta property="og:image" content="https://groundlearn.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "SA-CCR and CVA Capital explained", "description": "SA-CCR and CVA Capital: the capital a bank holds against its counterparties. How it works, key terms and where it is used.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://groundlearn.com/otc/product/saccr/", "author": {"@type": "Organization", "name": "GroundLearn", "url": "https://groundlearn.com/"}, "publisher": {"@type": "Organization", "name": "GroundLearn", "url": "https://groundlearn.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Risk & the Greeks", "item": "https://groundlearn.com/otc/category/risk/"}, {"@type": "ListItem", "position": 4, "name": "SA-CCR and CVA Capital", "item": "https://groundlearn.com/otc/product/saccr/"}]}]}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/learn.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GroundLearn home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="currentColor"/><rect x="6.5" y="12.5" width="19" height="7" rx="2" fill="currentColor" opacity=".72"/><rect x="10" y="4" width="12" height="7" rx="2" fill="#B04A28"/></svg>
+      GroundLearn
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="https://cornerstone.groundlearn.com/" class="keep">Cornerstone</a>
+      <a href="https://otclearn.groundlearn.com/" class="keep">OTC Learn</a>
+      <a href="https://curioisland.groundlearn.com/" class="xl">Curio Island</a>
+      <a href="https://logicubed.groundlearn.com/" class="xl">LogiCubed</a>
+      <a href="/learn/">Guides</a>
+      <a href="/glossary/">Glossary</a>
+      <a href="/case-studies/">Case studies</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+<p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/category/risk/">Risk &amp; the Greeks</a> / SA-CCR and CVA Capital</p>
+<p class="meta">By GroundLearn · Updated 13 December 2026</p>
+</div></div>
+<div class="wrap prose" style="max-width:860px">
+<h1>SA-CCR and CVA Capital</h1>
+<p><em>The capital a bank holds against its counterparties</em></p>
+<p>Every derivative a bank holds creates two capital charges for counterparty risk. The first covers the counterparty defaulting, and its exposure measure under Basel is the standardised approach for counterparty credit risk, SA-CCR. The second covers losses from the counterparty’s credit getting worse before any default — the volatility of CVA — and has its own framework. Together they turn netting, margining and hedging decisions into capital numbers, which is why a CSA negotiation is also a capital negotiation.</p>
+<p><a href="https://otclearn.groundlearn.com/">Open in the app</a> · <a href="/otc/category/risk/">Risk &amp; the Greeks</a> · advanced</p>
+<p>Risk &amp; the Greeks is part of the OTC Learn subscription. Everything the app shipped with — 36 products across six asset classes — stays free.</p>
+<h2>What the lesson covers</h2>
+<ol>
+<li>What it is</li>
+<li>How it works</li>
+<li>Why it’s used</li>
+<li>CVA capital</li>
+<li>Risks to watch</li>
+</ol>
+<h2>Key terms</h2>
+<ul>
+<li><strong>SA-CCR</strong> — The Basel standardised approach for counterparty credit risk: EAD = 1.4 × (replacement cost + potential future exposure).</li>
+<li><strong>Replacement cost</strong> — The loss if the counterparty defaulted today: the netting set’s value less collateral held, floored at zero.</li>
+<li><strong>Potential future exposure</strong> — The add-on for possible growth in exposure, scaled by a multiplier that credits excess collateral.</li>
+<li><strong>Hedging set</strong> — The group of trades within an asset class, such as interest rate trades in one currency, whose positions may offset.</li>
+<li><strong>Supervisory factor</strong> — The prescribed volatility multiplier by asset class, such as 0.5% for interest rates or 4% for FX.</li>
+<li><strong>BA-CVA and SA-CVA</strong> — The basic and standardised approaches to capital for CVA risk under final Basel III.</li>
+</ul>
+<p><a href="/otc/glossary/">Every key term, A to Z</a></p>
+<h2>In practice</h2>
+<p>Counterparty risk and capital teams compute SA-CCR and CVA capital daily, and XVA desks charge their cost to trades as KVA. Netting agreements, CSAs and the choice to clear are all assessed partly on their capital effect.</p>
+<h2>Read next</h2>
+<ul>
+<li><a href="/otc/product/xva/">XVA and Counterparty Risk</a> — Why the same swap is never quite the same price twice</li>
+<li><a href="/otc/product/isda/">The ISDA Architecture</a> — The paperwork that makes every other product possible</li>
+<li><a href="/otc/product/collateral/">Collateral and the CSA</a> — The cash and bonds that back an OTC exposure</li>
+</ul>
+<p>In the app, SA-CCR and CVA Capital carries a five-step lesson, a worked example and a bank of twelve questions drawn differently every sitting.</p>
+<p><a href="https://groundlearn.com/otc/get/?c=web">Get OTC Learn on Google Play</a></p>
+<p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "SA-CCR and CVA Capital",
+    "description": "The capital a bank holds against its counterparties",
+    "abstract": "Every derivative a bank holds creates two capital charges for counterparty risk. The first covers the counterparty defaulting, and its exposure measure under Basel is the standardised approach for counterparty credit risk, SA-CCR. The second covers losses from the counterparty’s credit getting worse before any default — the volatility of CVA — and has its own framework. Together they turn netting, margining and hedging decisions into capital numbers, which is why a CSA negotiation is also a capital negotiation.",
+    "articleSection": "Risk & the Greeks",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "mainEntityOfPage": "/otc/product/saccr/",
+    "url": "/otc/product/saccr/",
+    "author": {
+      "@type": "Organization",
+      "name": "GroundLearn",
+      "url": "https://groundlearn.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GroundLearn",
+      "url": "https://groundlearn.com/"
+    },
+    "about": {
+      "@type": "DefinedTerm",
+      "name": "SA-CCR and CVA Capital",
+      "description": "The capital a bank holds against its counterparties",
+      "inDefinedTermSet": "/otc/category/risk/"
+    },
+    "proficiencyLevel": "advanced"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "name": "SA-CCR and CVA Capital — key terms",
+    "url": "/otc/product/saccr/",
+    "inLanguage": "en",
+    "hasDefinedTerm": [
+      {
+        "@type": "DefinedTerm",
+        "name": "SA-CCR",
+        "description": "The Basel standardised approach for counterparty credit risk: EAD = 1.4 × (replacement cost + potential future exposure).",
+        "inDefinedTermSet": "/otc/category/risk/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Replacement cost",
+        "description": "The loss if the counterparty defaulted today: the netting set’s value less collateral held, floored at zero.",
+        "inDefinedTermSet": "/otc/category/risk/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Potential future exposure",
+        "description": "The add-on for possible growth in exposure, scaled by a multiplier that credits excess collateral.",
+        "inDefinedTermSet": "/otc/category/risk/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Hedging set",
+        "description": "The group of trades within an asset class, such as interest rate trades in one currency, whose positions may offset.",
+        "inDefinedTermSet": "/otc/category/risk/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Supervisory factor",
+        "description": "The prescribed volatility multiplier by asset class, such as 0.5% for interest rates or 4% for FX.",
+        "inDefinedTermSet": "/otc/category/risk/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "BA-CVA and SA-CVA",
+        "description": "The basic and standardised approaches to capital for CVA risk under final Basel III.",
+        "inDefinedTermSet": "/otc/category/risk/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "OTC Learn",
+        "item": "https://groundlearn.com/otc/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Risk & the Greeks",
+        "item": "/otc/category/risk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "SA-CCR and CVA Capital",
+        "item": "/otc/product/saccr/"
+      }
+    ]
+  }
+]
+</script>
+</div>
+</main>
+<section class="ytband" aria-label="GroundLearn on YouTube">
+  <div class="wrap"><div class="ytb">
+    <div><p class="k">GroundLearn on YouTube</p><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
+    <p class="btns"><a class="btn btn-solid" href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">Subscribe on YouTube</a><a class="btn btn-line" href="/videos/">See all videos</a></p>
+  </div></div>
+</section>
+<footer>
+  <div class="wrap">
+    <ul class="foot">
+      <li><a href="/">GroundLearn</a></li>
+      <li><a href="/learn/">Guides</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+      <li><a href="/case-studies/">Case studies</a></li>
+      <li><a href="/ba-ii-plus/">BA II Plus keystrokes</a></li>
+      <li><a href="/exams/">CFA and FRM exam dates</a></li>
+      <li><a href="/tools/">Calculators</a></li>
+      <li><a href="/practice/">Practice questions</a></li>
+      <li><a href="/videos/">Videos</a></li>
+      <li><a href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">GroundLearn on YouTube</a></li>
+      <li><a href="https://cornerstone.groundlearn.com/">Cornerstone</a></li>
+      <li><a href="https://otclearn.groundlearn.com/">OTC Learn</a></li>
+      <li><a href="https://curioisland.groundlearn.com/">Curio Island</a></li>
+      <li><a href="https://logicubed.groundlearn.com/">LogiCubed</a></li>
+      <li><a href="https://singhalsachin2003.github.io/CornerStone/PRIVACY.html">Cornerstone privacy</a></li>
+      <li><a href="https://singhalsachin2003.github.io/OTC_Learn/privacy/">OTC Learn privacy</a></li>
+      <li><a href="https://whatsapp.com/channel/0029Vb9LcPUFXUudEZ6Hm61m">Cornerstone on WhatsApp</a></li><li><a href="https://whatsapp.com/channel/0029Vb9Pn6h9hXF2IeUaPU3K">OTC Learn on WhatsApp</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="mailto:support@groundlearn.com">Contact</a></li>
+    </ul>
+    <p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
+    <p>CFA® and FRM® are registered trademarks of their respective owners. GroundLearn is not affiliated with CFA Institute or GARP.</p>
+  </div>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Variance Swap explained | GroundLearn</title>
+<meta name="description" content="Variance Swap: trade realized volatility directly. How it works, key terms and where it is used.">
+<link rel="canonical" href="https://groundlearn.com/otc/product/varswap/">
+<meta name="theme-color" content="#16201B">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GroundLearn">
+<meta property="og:title" content="Variance Swap explained | GroundLearn">
+<meta property="og:description" content="Variance Swap: trade realized volatility directly. How it works, key terms and where it is used.">
+<meta property="og:url" content="https://groundlearn.com/otc/product/varswap/">
+<meta property="og:image" content="https://groundlearn.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Variance Swap explained", "description": "Variance Swap: trade realized volatility directly. How it works, key terms and where it is used.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://groundlearn.com/otc/product/varswap/", "author": {"@type": "Organization", "name": "GroundLearn", "url": "https://groundlearn.com/"}, "publisher": {"@type": "Organization", "name": "GroundLearn", "url": "https://groundlearn.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Equity", "item": "https://groundlearn.com/otc/category/equity/"}, {"@type": "ListItem", "position": 4, "name": "Variance Swap", "item": "https://groundlearn.com/otc/product/varswap/"}]}]}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/learn.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GroundLearn home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="currentColor"/><rect x="6.5" y="12.5" width="19" height="7" rx="2" fill="currentColor" opacity=".72"/><rect x="10" y="4" width="12" height="7" rx="2" fill="#B04A28"/></svg>
+      GroundLearn
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="https://cornerstone.groundlearn.com/" class="keep">Cornerstone</a>
+      <a href="https://otclearn.groundlearn.com/" class="keep">OTC Learn</a>
+      <a href="https://curioisland.groundlearn.com/" class="xl">Curio Island</a>
+      <a href="https://logicubed.groundlearn.com/" class="xl">LogiCubed</a>
+      <a href="/learn/">Guides</a>
+      <a href="/glossary/">Glossary</a>
+      <a href="/case-studies/">Case studies</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+<p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/category/equity/">Equity</a> / Variance Swap</p>
+<p class="meta">By GroundLearn · Updated 13 December 2026</p>
+</div></div>
+<div class="wrap prose" style="max-width:860px">
+<h1>Variance Swap</h1>
+<p><em>Trade realized volatility directly</em></p>
+<p>A variance swap turns volatility itself into something you can buy and sell. It settles once, at maturity, on the difference between the variance a stock or index actually realises and a strike agreed at the outset. The strike is quoted as a volatility number — 20, say — but the contract settles on that number squared, and that squaring is what gives the payoff its distinctive shape.</p>
+<p><a href="https://otclearn.groundlearn.com/">Open in the app</a> · <a href="/otc/category/equity/">Equity</a> · advanced</p>
+<h2>The lesson</h2>
+<h3>1. What it is</h3>
+<p>A variance swap pays the difference between the variance a stock or index actually realises over the life of the contract and a variance strike agreed at the outset. It isolates volatility as something tradable in its own right. The strike is quoted in volatility points for readability — a strike of 20 means a variance strike of 400 — and despite the name nothing is exchanged along the way: there is a single cash settlement at maturity.</p>
+<h3>2. How it works</h3>
+<p>At maturity, realised variance is calculated from daily returns and compared with the variance strike. The payoff is that difference multiplied by a variance notional, so the buyer profits whenever realised volatility comes in above the strike — whether prices rose or fell. Because quoting a payoff per variance point is unintuitive, trades are sized in vega notional, the payoff per volatility point at the strike; the variance notional is the vega notional divided by twice the strike.</p>
+<blockquote>
+<p>Realised variance is normally computed from closing prices, with the mean return assumed to be zero and the daily figures annualised using 252 trading days.</p>
+</blockquote>
+<h3>3. Why it’s used</h3>
+<p>Portfolios tend to lose money precisely when markets get turbulent, so being long variance acts as a hedge against turmoil. It also lets traders express a pure view on volatility without the constant delta-hedging an option position would demand. Dispersion desks use it in pairs — selling variance on an index while buying it on the index members — which is a trade on how closely the constituents move together rather than on volatility alone.</p>
+<h3>4. Key terms</h3>
+<p>Realised variance, the variance strike, vega notional (the payoff per volatility point), the variance notional the settlement is actually multiplied by, the observation period, and the cap that most contracts apply to limit the payoff in an extreme crash.</p>
+<blockquote>
+<p>Single-stock variance swaps are typically capped at 2.5 times the strike — on a strike of 20 that caps settlement as though realised volatility stopped at 50 — while index variance is more often left uncapped.</p>
+</blockquote>
+<h3>5. Risks to watch</h3>
+<p>The payoff is linear in variance, which makes it convex in volatility: a seller’s losses grow disproportionately as volatility spikes, and sellers were badly hurt in 2008 and again in early 2020. Buyers pay for that protection through a strike typically set above expected volatility. Because returns are squared, a handful of violent days can dominate the whole observation period, and the option portfolio a dealer uses to hedge assumes prices move smoothly — a gap leaves that hedge short of the payoff it owes.</p>
+<blockquote>
+<p>One 10% daily move contributes 100 variance points to a 252-day observation period on its own — the same contribution as a full year realising 10% volatility.</p>
+</blockquote>
+<h2>Five points either side of the strike</h2>
+<ul>
+<li>A fund buys variance on an index at a strike of 20, sized at $100,000 of vega notional.</li>
+<li>The variance notional is the vega notional divided by twice the strike: $100,000 ÷ 40 = $2,500 per variance point.</li>
+<li>Realised volatility comes in at 25, so the payoff is $2,500 × (25² − 20²) = $2,500 × 225 = $562,500.</li>
+<li>Had realised volatility come in at 15, the payoff would be $2,500 × (15² − 20²) = −$437,500.</li>
+<li>Both outcomes are five volatility points from the strike, yet the gain exceeds the loss by $125,000.</li>
+</ul>
+<p><strong>The payoff is a straight line in variance and a curve in volatility. That convexity is why a buyer will accept a strike above the volatility they actually expect, and why a seller’s losses accelerate rather than scale as volatility climbs.</strong></p>
+<h2>Key terms</h2>
+<ul>
+<li><strong>Realised variance</strong> — The annualised average of squared daily returns actually observed over the contract’s life.</li>
+<li><strong>Variance strike</strong> — The level settlement is measured against — the square of the volatility number the trade is quoted at.</li>
+<li><strong>Variance notional</strong> — The cash amount paid per point of difference between realised variance and the strike.</li>
+<li><strong>Vega notional</strong> — The approximate payoff per volatility point at the strike, equal to twice the strike times the variance notional.</li>
+<li><strong>Observation period</strong> — The run of trading days whose daily returns feed the realised variance calculation.</li>
+<li><strong>Cap</strong> — A ceiling on the realised volatility used at settlement, limiting how much a seller can lose.</li>
+</ul>
+<p><a href="/otc/glossary/">Every key term, A to Z</a></p>
+<h2>In practice</h2>
+<p>Bank volatility desks, which often end up structurally short volatility from selling structured products to retail investors, buy index variance to offset that exposure. On the other side are hedge funds trading the gap between implied and realised volatility, running dispersion between an index and its constituents, or holding index variance as a hedge that pays when an equity book is losing.</p>
+<h2>Read next</h2>
+<ul>
+<li><a href="/otc/product/eqopt/">OTC Equity Option</a> — A custom, bilaterally negotiated option</li>
+<li><a href="/otc/product/swaption/">Swaption</a> — An option on an interest rate swap</li>
+<li><a href="/otc/product/fxopt/">FX Option</a> — The right to exchange currency at a strike</li>
+</ul>
+<p>The app adds a twelve-question bank for Variance Swap, drawn differently every sitting, and a review queue for whatever you miss.</p>
+<p>A subscription adds 3 further sections on Variance Swap — Why variance and not volatility, The replicating strip, and where it fails, Caps, and what they admit — and 12 more questions to its bank.</p>
+<p><a href="https://groundlearn.com/otc/get/?c=web">Get OTC Learn on Google Play</a></p>
+<p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Variance Swap",
+    "description": "Trade realized volatility directly",
+    "abstract": "A variance swap turns volatility itself into something you can buy and sell. It settles once, at maturity, on the difference between the variance a stock or index actually realises and a strike agreed at the outset. The strike is quoted as a volatility number — 20, say — but the contract settles on that number squared, and that squaring is what gives the payoff its distinctive shape.",
+    "articleSection": "Equity",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "mainEntityOfPage": "/otc/product/varswap/",
+    "url": "/otc/product/varswap/",
+    "author": {
+      "@type": "Organization",
+      "name": "GroundLearn",
+      "url": "https://groundlearn.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GroundLearn",
+      "url": "https://groundlearn.com/"
+    },
+    "about": {
+      "@type": "DefinedTerm",
+      "name": "Variance Swap",
+      "description": "Trade realized volatility directly",
+      "inDefinedTermSet": "/otc/category/equity/"
+    },
+    "proficiencyLevel": "advanced"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "name": "Variance Swap — key terms",
+    "url": "/otc/product/varswap/",
+    "inLanguage": "en",
+    "hasDefinedTerm": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Realised variance",
+        "description": "The annualised average of squared daily returns actually observed over the contract’s life.",
+        "inDefinedTermSet": "/otc/category/equity/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Variance strike",
+        "description": "The level settlement is measured against — the square of the volatility number the trade is quoted at.",
+        "inDefinedTermSet": "/otc/category/equity/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Variance notional",
+        "description": "The cash amount paid per point of difference between realised variance and the strike.",
+        "inDefinedTermSet": "/otc/category/equity/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Vega notional",
+        "description": "The approximate payoff per volatility point at the strike, equal to twice the strike times the variance notional.",
+        "inDefinedTermSet": "/otc/category/equity/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Observation period",
+        "description": "The run of trading days whose daily returns feed the realised variance calculation.",
+        "inDefinedTermSet": "/otc/category/equity/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Cap",
+        "description": "A ceiling on the realised volatility used at settlement, limiting how much a seller can lose.",
+        "inDefinedTermSet": "/otc/category/equity/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "OTC Learn",
+        "item": "https://groundlearn.com/otc/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Equity",
+        "item": "/otc/category/equity/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Variance Swap",
+        "item": "/otc/product/varswap/"
+      }
+    ]
+  }
+]
+</script>
+</div>
+</main>
+<section class="ytband" aria-label="GroundLearn on YouTube">
+  <div class="wrap"><div class="ytb">
+    <div><p class="k">GroundLearn on YouTube</p><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
+    <p class="btns"><a class="btn btn-solid" href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">Subscribe on YouTube</a><a class="btn btn-line" href="/videos/">See all videos</a></p>
+  </div></div>
+</section>
+<footer>
+  <div class="wrap">
+    <ul class="foot">
+      <li><a href="/">GroundLearn</a></li>
+      <li><a href="/learn/">Guides</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+      <li><a href="/case-studies/">Case studies</a></li>
+      <li><a href="/ba-ii-plus/">BA II Plus keystrokes</a></li>
+      <li><a href="/exams/">CFA and FRM exam dates</a></li>
+      <li><a href="/tools/">Calculators</a></li>
+      <li><a href="/practice/">Practice questions</a></li>
+      <li><a href="/videos/">Videos</a></li>
+      <li><a href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">GroundLearn on YouTube</a></li>
+      <li><a href="https://cornerstone.groundlearn.com/">Cornerstone</a></li>
+      <li><a href="https://otclearn.groundlearn.com/">OTC Learn</a></li>
+      <li><a href="https://curioisland.groundlearn.com/">Curio Island</a></li>
+      <li><a href="https://logicubed.groundlearn.com/">LogiCubed</a></li>
+      <li><a href="https://singhalsachin2003.github.io/CornerStone/PRIVACY.html">Cornerstone privacy</a></li>
+      <li><a href="https://singhalsachin2003.github.io/OTC_Learn/privacy/">OTC Learn privacy</a></li>
+      <li><a href="https://whatsapp.com/channel/0029Vb9LcPUFXUudEZ6Hm61m">Cornerstone on WhatsApp</a></li><li><a href="https://whatsapp.com/channel/0029Vb9Pn6h9hXF2IeUaPU3K">OTC Learn on WhatsApp</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="mailto:support@groundlearn.com">Contact</a></li>
+    </ul>
+    <p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
+    <p>CFA® and FRM® are registered trademarks of their respective owners. GroundLearn is not affiliated with CFA Institute or GARP.</p>
+  </div>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
+</body>
+</html>

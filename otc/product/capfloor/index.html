@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Cap and Floor explained | GroundLearn</title>
+<meta name="description" content="Cap and Floor: set a ceiling or floor on a floating rate. How it works, key terms and where it is used.">
+<link rel="canonical" href="https://groundlearn.com/otc/product/capfloor/">
+<meta name="theme-color" content="#16201B">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GroundLearn">
+<meta property="og:title" content="Cap and Floor explained | GroundLearn">
+<meta property="og:description" content="Cap and Floor: set a ceiling or floor on a floating rate. How it works, key terms and where it is used.">
+<meta property="og:url" content="https://groundlearn.com/otc/product/capfloor/">
+<meta property="og:image" content="https://groundlearn.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Cap and Floor explained", "description": "Cap and Floor: set a ceiling or floor on a floating rate. How it works, key terms and where it is used.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://groundlearn.com/otc/product/capfloor/", "author": {"@type": "Organization", "name": "GroundLearn", "url": "https://groundlearn.com/"}, "publisher": {"@type": "Organization", "name": "GroundLearn", "url": "https://groundlearn.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Interest Rate", "item": "https://groundlearn.com/otc/category/ir/"}, {"@type": "ListItem", "position": 4, "name": "Cap and Floor", "item": "https://groundlearn.com/otc/product/capfloor/"}]}]}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/learn.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GroundLearn home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="currentColor"/><rect x="6.5" y="12.5" width="19" height="7" rx="2" fill="currentColor" opacity=".72"/><rect x="10" y="4" width="12" height="7" rx="2" fill="#B04A28"/></svg>
+      GroundLearn
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="https://cornerstone.groundlearn.com/" class="keep">Cornerstone</a>
+      <a href="https://otclearn.groundlearn.com/" class="keep">OTC Learn</a>
+      <a href="https://curioisland.groundlearn.com/" class="xl">Curio Island</a>
+      <a href="https://logicubed.groundlearn.com/" class="xl">LogiCubed</a>
+      <a href="/learn/">Guides</a>
+      <a href="/glossary/">Glossary</a>
+      <a href="/case-studies/">Case studies</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+<p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/category/ir/">Interest Rate</a> / Cap and Floor</p>
+<p class="meta">By GroundLearn · Updated 13 December 2026</p>
+</div></div>
+<div class="wrap prose" style="max-width:860px">
+<h1>Cap and Floor</h1>
+<p><em>Set a ceiling or floor on a floating rate</em></p>
+<p>Insurance on a floating rate. A cap is a strip of options that pays the holder whenever the reference rate sets above an agreed strike, so the reference rate a borrower effectively pays is capped at that level, with their credit margin still payable on top; a floor does the mirror image for someone receiving floating income. Unlike a swap, which fixes the rate in both directions, the buyer pays a premium up front and keeps the benefit if rates move their way.</p>
+<p><a href="https://otclearn.groundlearn.com/">Open in the app</a> · <a href="/otc/category/ir/">Interest Rate</a> · intermediate</p>
+<h2>The lesson</h2>
+<h3>1. What it is</h3>
+<p>A cap is a series of options that pays out whenever a floating reference rate rises above a strike; a floor pays out when it falls below. Each individual option in the series is a caplet, or a floorlet, and the price of the cap is simply the sum of its caplets.</p>
+<h3>2. How it works</h3>
+<p>On every reset date the reference rate is compared with the strike. If a cap struck at 5% sees the rate set at 5.75%, the holder receives 0.75% on the notional for that period; if the rate sets below the strike, that caplet simply expires worthless.</p>
+<blockquote>
+<p>A caplet is measured against the rate for its period but paid at the end of it, like the loan interest it offsets. On SOFR and SONIA caps the rate compared with the strike is the overnight rate compounded across the period, so it is only known once the period has run.</p>
+</blockquote>
+<h3>3. Why it’s used</h3>
+<p>A borrower on floating-rate debt buys a cap to limit the worst-case interest bill while still benefiting if rates fall — something a swap cannot offer. An investor receiving floating income buys a floor to protect a minimum yield. The premium is the price of that asymmetry: a bought cap can only ever pay the holder, never cost them more than the premium.</p>
+<h3>4. Key terms</h3>
+<p>Strike, caplets and floorlets, notional, reset frequency, tenor and premium. Combining a bought cap with a sold floor creates a collar, which cuts the premium in exchange for giving up the benefit of rates falling below the floor.</p>
+<blockquote>
+<p>A bought cap and a sold floor at the same strike, on the same schedule, together pay exactly what a swap paying that fixed rate pays. That identity is how dealers cross-check cap and swap pricing.</p>
+</blockquote>
+<h3>5. Risks to watch</h3>
+<p>The premium is paid upfront and is lost entirely if the rate never breaches the strike. Sellers of caps and floors face open-ended exposure, and a collar’s sold leg reintroduces downside once the rate passes through the floor.</p>
+<blockquote>
+<p>Floating-rate loan agreements often contain a clause holding the reference rate at no less than zero. A borrower on such a loan has effectively sold a floor struck at 0% as part of the loan itself.</p>
+</blockquote>
+<h2>Capping a floating-rate loan</h2>
+<ul>
+<li>A company borrows £25m at SONIA + 1.50%, reset and paid quarterly.</li>
+<li>It buys a three-year cap on £25m struck at 4.50% for a premium of £450,000.</li>
+<li>In one 92-day quarter the reference rate sets at 5.30%, 0.80% above the strike.</li>
+<li>That caplet pays 0.80% × £25m × 92/365 = £50,411 on sterling ACT/365.</li>
+<li>Loan interest for the quarter is 6.80% × £25m × 92/365 = £428,493, so the net cost is £378,082.</li>
+</ul>
+<p><strong>That net £378,082 is exactly 6.00% for the quarter — the 4.50% strike plus the 1.50% margin. In any quarter where the rate sets below 4.50% the cap pays nothing and the loan simply costs less, but the £450,000 premium is spent either way.</strong></p>
+<h2>Key terms</h2>
+<ul>
+<li><strong>Strike</strong> — The rate above which a cap begins to pay out, or below which a floor does.</li>
+<li><strong>Caplet</strong> — One option within a cap, covering a single reset period of the underlying schedule.</li>
+<li><strong>Floorlet</strong> — One option within a floor, covering a single reset period of the underlying schedule.</li>
+<li><strong>Collar</strong> — A bought cap combined with a sold floor, which cuts the net premium in exchange for giving up gains below the floor.</li>
+<li><strong>Premium</strong> — The upfront cost of the cap or floor, paid whether or not any caplet ever pays out.</li>
+<li><strong>Reset frequency</strong> — How often the reference rate is compared with the strike, which also sets how many caplets the strip contains.</li>
+</ul>
+<p><a href="/otc/glossary/">Every key term, A to Z</a></p>
+<h2>In practice</h2>
+<p>Property developers and leveraged borrowers are frequently required by their lenders to buy a cap as a condition of a floating-rate loan, so the interest bill can be stressed to a known maximum. Funds holding floating-rate notes buy floors to defend a minimum coupon, and treasurers who find the cap premium too expensive sell a floor against it to build a cheaper collar.</p>
+<h2>Read next</h2>
+<ul>
+<li><a href="/otc/product/irs/">Interest Rate Swap</a> — Trade fixed for floating payments</li>
+<li><a href="/otc/product/swaption/">Swaption</a> — An option on an interest rate swap</li>
+<li><a href="/otc/product/eqopt/">OTC Equity Option</a> — A custom, bilaterally negotiated option</li>
+</ul>
+<p>The app adds a twelve-question bank for Cap and Floor, drawn differently every sitting, and a review queue for whatever you miss.</p>
+<p>A subscription adds 3 further sections on Cap and Floor — A cap is a strip of caplets, Flat volatility and stripped volatility, Cap minus floor is a swap — and 12 more questions to its bank.</p>
+<p><a href="https://groundlearn.com/otc/get/?c=web">Get OTC Learn on Google Play</a></p>
+<p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Cap and Floor",
+    "description": "Set a ceiling or floor on a floating rate",
+    "abstract": "Insurance on a floating rate. A cap is a strip of options that pays the holder whenever the reference rate sets above an agreed strike, so the reference rate a borrower effectively pays is capped at that level, with their credit margin still payable on top; a floor does the mirror image for someone receiving floating income. Unlike a swap, which fixes the rate in both directions, the buyer pays a premium up front and keeps the benefit if rates move their way.",
+    "articleSection": "Interest Rate",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "mainEntityOfPage": "/otc/product/capfloor/",
+    "url": "/otc/product/capfloor/",
+    "author": {
+      "@type": "Organization",
+      "name": "GroundLearn",
+      "url": "https://groundlearn.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GroundLearn",
+      "url": "https://groundlearn.com/"
+    },
+    "about": {
+      "@type": "DefinedTerm",
+      "name": "Cap and Floor",
+      "description": "Set a ceiling or floor on a floating rate",
+      "inDefinedTermSet": "/otc/category/ir/"
+    },
+    "proficiencyLevel": "intermediate"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "name": "Cap and Floor — key terms",
+    "url": "/otc/product/capfloor/",
+    "inLanguage": "en",
+    "hasDefinedTerm": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Strike",
+        "description": "The rate above which a cap begins to pay out, or below which a floor does.",
+        "inDefinedTermSet": "/otc/category/ir/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Caplet",
+        "description": "One option within a cap, covering a single reset period of the underlying schedule.",
+        "inDefinedTermSet": "/otc/category/ir/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Floorlet",
+        "description": "One option within a floor, covering a single reset period of the underlying schedule.",
+        "inDefinedTermSet": "/otc/category/ir/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Collar",
+        "description": "A bought cap combined with a sold floor, which cuts the net premium in exchange for giving up gains below the floor.",
+        "inDefinedTermSet": "/otc/category/ir/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Premium",
+        "description": "The upfront cost of the cap or floor, paid whether or not any caplet ever pays out.",
+        "inDefinedTermSet": "/otc/category/ir/"
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Reset frequency",
+        "description": "How often the reference rate is compared with the strike, which also sets how many caplets the strip contains.",
+        "inDefinedTermSet": "/otc/category/ir/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "OTC Learn",
+        "item": "https://groundlearn.com/otc/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Interest Rate",
+        "item": "/otc/category/ir/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Cap and Floor",
+        "item": "/otc/product/capfloor/"
+      }
+    ]
+  }
+]
+</script>
+</div>
+</main>
+<section class="ytband" aria-label="GroundLearn on YouTube">
+  <div class="wrap"><div class="ytb">
+    <div><p class="k">GroundLearn on YouTube</p><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
+    <p class="btns"><a class="btn btn-solid" href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">Subscribe on YouTube</a><a class="btn btn-line" href="/videos/">See all videos</a></p>
+  </div></div>
+</section>
+<footer>
+  <div class="wrap">
+    <ul class="foot">
+      <li><a href="/">GroundLearn</a></li>
+      <li><a href="/learn/">Guides</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+      <li><a href="/case-studies/">Case studies</a></li>
+      <li><a href="/ba-ii-plus/">BA II Plus keystrokes</a></li>
+      <li><a href="/exams/">CFA and FRM exam dates</a></li>
+      <li><a href="/tools/">Calculators</a></li>
+      <li><a href="/practice/">Practice questions</a></li>
+      <li><a href="/videos/">Videos</a></li>
+      <li><a href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">GroundLearn on YouTube</a></li>
+      <li><a href="https://cornerstone.groundlearn.com/">Cornerstone</a></li>
+      <li><a href="https://otclearn.groundlearn.com/">OTC Learn</a></li>
+      <li><a href="https://curioisland.groundlearn.com/">Curio Island</a></li>
+      <li><a href="https://logicubed.groundlearn.com/">LogiCubed</a></li>
+      <li><a href="https://singhalsachin2003.github.io/CornerStone/PRIVACY.html">Cornerstone privacy</a></li>
+      <li><a href="https://singhalsachin2003.github.io/OTC_Learn/privacy/">OTC Learn privacy</a></li>
+      <li><a href="https://whatsapp.com/channel/0029Vb9LcPUFXUudEZ6Hm61m">Cornerstone on WhatsApp</a></li><li><a href="https://whatsapp.com/channel/0029Vb9Pn6h9hXF2IeUaPU3K">OTC Learn on WhatsApp</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="mailto:support@groundlearn.com">Contact</a></li>
+    </ul>
+    <p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
+    <p>CFA® and FRM® are registered trademarks of their respective owners. GroundLearn is not affiliated with CFA Institute or GARP.</p>
+  </div>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
+</body>
+</html>
