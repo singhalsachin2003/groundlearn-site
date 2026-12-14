@@ -50,30 +50,30 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/category/commodity/">Commodity</a> / Swing Option</p>
-<p class="meta">By GroundLearn · Updated 13 December 2026</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 13 December 2026</span></p>
 </div></div>
 <div class="wrap prose" style="max-width:860px">
 <h1>Swing Option</h1>
 <p><em>The right to choose how much you take</em></p>
-<p>Every option so far has been a right to transact a fixed amount: the buyer chooses whether to deal, and the strike fixes the price. A swing option turns that around. The price is agreed at the outset and the quantity is what gets chosen, day by day, between a daily minimum and maximum and within overall limits for the year. Those overall limits are the whole lesson — the daily rights share one budget, so flexibility spent today is gone tomorrow, and the annual minimum is not a right at all but an obligation to pay.</p>
-<p><a href="https://otclearn.groundlearn.com/">Open in the app</a> · <a href="/otc/category/commodity/">Commodity</a> · advanced</p>
+<p>Every option so far has been a right to transact a fixed amount: the buyer chooses whether to deal, and the strike fixes the price. A swing option turns that around. The price is agreed at the outset and the quantity is what gets chosen, day by day, between a daily minimum and maximum and within overall limits for the year. Those overall limits are the whole lesson, the daily rights share one budget, so flexibility spent today is gone tomorrow, and the annual minimum is not a right at all but an obligation to pay.</p>
+<p><span class="sp"><a href="https://otclearn.groundlearn.com/">Open in the app</a></span> <span class="sp"><a href="/otc/category/commodity/">Commodity</a></span> <span class="sp">advanced</span></p>
 <h2>The lesson</h2>
 <h3>1. What it is</h3>
-<p>A swing option — the market usually says swing contract, or take-or-pay contract — gives its buyer the right to vary how much it takes each day at a price fixed in advance. Everywhere else in this catalogue an option is a right to transact a set amount, with the strike deciding the price. Here the price is settled first and the quantity is the thing being chosen, within a minimum and a maximum on each day and further totals across the contract year. It is the standard shape of long-term gas supply in Europe, and the same structure runs through power supply contracts.</p>
+<p>A swing option (the market usually says swing contract, or take-or-pay contract) gives its buyer the right to vary how much it takes each day at a price fixed in advance. Everywhere else in this catalogue an option is a right to transact a set amount, with the strike deciding the price. Here the price is settled first and the quantity is the thing being chosen, within a minimum and a maximum on each day and further totals across the contract year. It is the standard shape of long-term gas supply in Europe, and the same structure runs through power supply contracts.</p>
 <h3>2. How it works</h3>
 <p>Each day the buyer nominates a volume, by a deadline set in the contract, between a daily minimum and a daily maximum. Two more limits apply across the year: a total it must take at least, and a total it may not exceed. The annual maximum is what makes this hard. Without it the contract would be a strip of independent daily options, each exercised on its own merits; with it, the daily rights compete for one allowance, and taking the maximum on a mild November day can mean giving up a far more valuable January one. The buyer’s real question is therefore not whether today’s payoff is positive but whether it beats the continuation value of the flexibility that using it would consume.</p>
 <blockquote>
-<p>That structure has no closed-form price. A swing contract is worth at least its intrinsic value — the best schedule available on today’s forward curve — and at most the strip of independent daily options it would be if the annual limits never bound. Desks value the gap between the two by dynamic programming or least-squares Monte Carlo.</p>
+<p>That structure has no closed-form price. A swing contract is worth at least its intrinsic value (the best schedule available on today’s forward curve) and at most the strip of independent daily options it would be if the annual limits never bound. Desks value the gap between the two by dynamic programming or least-squares Monte Carlo.</p>
 </blockquote>
 <h3>3. Why it’s used</h3>
-<p>The buyer’s demand is not a choice, it is the weather. A supplier serving households cannot know in August how much gas its customers will burn on 14 January, and a fixed strip of forwards would leave it short on the coldest days and long on the mildest. The cold miss is the expensive one: demand peaks exactly when the spot price does, so the volume it has to buy in the market is the volume it buys at the worst price. A swing contract hands that flexibility to the buyer. The seller — a producer that can turn a field up and down, a storage operator, or a portfolio trader who can net one buyer’s cold day against another’s mild one — is being paid to absorb it, and that payment is usually built into the contract price rather than charged as an up-front premium.</p>
+<p>The buyer’s demand is not a choice, it is the weather. A supplier serving households cannot know in August how much gas its customers will burn on 14 January, and a fixed strip of forwards would leave it short on the coldest days and long on the mildest. The cold miss is the expensive one: demand peaks exactly when the spot price does, so the volume it has to buy in the market is the volume it buys at the worst price. A swing contract hands that flexibility to the buyer. The seller (a producer that can turn a field up and down, a storage operator, or a portfolio trader who can net one buyer’s cold day against another’s mild one) is being paid to absorb it, and that payment is usually built into the contract price rather than charged as an up-front premium.</p>
 <h3>4. Key terms</h3>
-<p>The daily contract quantity is the reference volume the daily limits are expressed against, often as percentages of it. The annual contract quantity plays the same role for the year, with a minimum — the take-or-pay level — and a maximum set around it. Nomination is the act of telling the seller tomorrow’s volume. The swing factor summarises how much flexibility has been bought: the maximum daily nomination divided by the average daily volume the annual quantity implies. Many contracts add make-up rights, letting a buyer that has paid for volume it did not take draw that gas in a later period rather than lose it outright.</p>
+<p>The daily contract quantity is the reference volume the daily limits are expressed against, often as percentages of it. The annual contract quantity plays the same role for the year, with a minimum (the take-or-pay level) and a maximum set around it. Nomination is the act of telling the seller tomorrow’s volume. The swing factor summarises how much flexibility has been bought: the maximum daily nomination divided by the average daily volume the annual quantity implies. Many contracts add make-up rights, letting a buyer that has paid for volume it did not take draw that gas in a later period rather than lose it outright.</p>
 <blockquote>
 <p>An annual quantity of 100,000 MWh over a 180-day winter averages about 556 MWh a day. A 1,000 MWh daily maximum is therefore a swing factor of roughly 1.8, and the annual limit is exhausted after 100 days at full rate.</p>
 </blockquote>
 <h3>5. Risks to watch</h3>
-<p>Take-or-pay is a liability, not an option: a buyer whose demand collapses still pays for the annual minimum, and if the market has fallen below the contract price it is paying over the odds for volume it does not want. Valuation is model-dependent in a way little else in this catalogue is — the number on the page assumes nominations are timed well, and a desk that exercises less than optimally realises less than the model promised. The seller carries the mirror image and must be able to deliver the maximum on any day it is asked, which is a physical commitment as much as a financial one. Terms run for years, so each side carries the other’s credit for a long time.</p>
+<p>Take-or-pay is a liability, not an option: a buyer whose demand collapses still pays for the annual minimum, and if the market has fallen below the contract price it is paying over the odds for volume it does not want. Valuation is model-dependent in a way little else in this catalogue is, the number on the page assumes nominations are timed well, and a desk that exercises less than optimally realises less than the model promised. The seller carries the mirror image and must be able to deliver the maximum on any day it is asked, which is a physical commitment as much as a financial one. Terms run for years, so each side carries the other’s credit for a long time.</p>
 <blockquote>
 <p>Take-or-pay was tested in Europe after 2009, when hub prices fell well below the oil-indexed prices in long-term supply contracts and buyers found themselves paying for gas they could have bought more cheaply on the market. A long run of renegotiations and arbitrations followed, and hub indexation displaced much of the oil linkage.</p>
 </blockquote>
@@ -86,27 +86,27 @@
 <li>A colder day later in the winter is expected to reach €45, where the same allowance would earn (€45 − €30) × 1,000 = €15,000.</li>
 <li>The winter turns mild and the supplier takes only 52,000 MWh, so it still pays for the 8,000 MWh shortfall: 8,000 × €30 = €240,000.</li>
 </ul>
-<p><strong>The €34 day is in the money and may still be the wrong day to use, because the allowance it consumes is worth €15,000 elsewhere — an option inside a swing contract is only worth exercising if it is the best use of a budget every other day is also bidding for. And the €240,000 is not an option expiring worthless; it is a bill for gas the supplier never received.</strong></p>
+<p><strong>The €34 day is in the money and may still be the wrong day to use, because the allowance it consumes is worth €15,000 elsewhere, an option inside a swing contract is only worth exercising if it is the best use of a budget every other day is also bidding for. And the €240,000 is not an option expiring worthless; it is a bill for gas the supplier never received.</strong></p>
 <h2>Key terms</h2>
 <ul>
-<li><strong><a href="/otc/glossary/nomination/">Nomination</a></strong> — The buyer’s notice, given by a deadline in the contract, of the volume it will take on the coming day.</li>
-<li><strong><a href="/otc/glossary/daily-contract-quantity/">Daily contract quantity</a></strong> — The reference daily volume that the minimum and maximum daily nominations are expressed against.</li>
-<li><strong><a href="/otc/glossary/annual-contract-quantity/">Annual contract quantity</a></strong> — The reference volume for the contract year, around which the overall minimum and maximum takes are set.</li>
-<li><strong><a href="/otc/glossary/take-or-pay/">Take-or-pay</a></strong> — The obligation to pay for the annual minimum volume whether or not the buyer actually takes it.</li>
-<li><strong><a href="/otc/glossary/swing-factor/">Swing factor</a></strong> — The maximum daily nomination divided by the average daily volume, measuring how much flexibility the contract carries.</li>
-<li><strong><a href="/otc/glossary/continuation-value/">Continuation value</a></strong> — What the remaining allowance is worth if today’s is left unused — the figure a nomination decision is really judged against.</li>
+<li><strong><a href="/otc/glossary/nomination/">Nomination</a></strong>: The buyer’s notice, given by a deadline in the contract, of the volume it will take on the coming day.</li>
+<li><strong><a href="/otc/glossary/daily-contract-quantity/">Daily contract quantity</a></strong>: The reference daily volume that the minimum and maximum daily nominations are expressed against.</li>
+<li><strong><a href="/otc/glossary/annual-contract-quantity/">Annual contract quantity</a></strong>: The reference volume for the contract year, around which the overall minimum and maximum takes are set.</li>
+<li><strong><a href="/otc/glossary/take-or-pay/">Take-or-pay</a></strong>: The obligation to pay for the annual minimum volume whether or not the buyer actually takes it.</li>
+<li><strong><a href="/otc/glossary/swing-factor/">Swing factor</a></strong>: The maximum daily nomination divided by the average daily volume, measuring how much flexibility the contract carries.</li>
+<li><strong><a href="/otc/glossary/continuation-value/">Continuation value</a></strong>: What the remaining allowance is worth if today’s is left unused, the figure a nomination decision is really judged against.</li>
 </ul>
 <p><a href="/otc/glossary/">Every key term, A to Z</a></p>
 <h2>In practice</h2>
 <p>The buyers are utilities, energy retailers and industrial users whose load follows the weather or a production schedule they cannot fix a year ahead. The sellers are producers, storage operators and the large portfolio traders who can net one buyer’s cold day against another’s mild one. Long-term European gas supply has been written this way for decades, and the same flexibility trades in its own right whenever a desk leases storage capacity and runs it as a swing contract against the hub price.</p>
 <h2>Read next</h2>
 <ul>
-<li><a href="/otc/product/cmopt/">Commodity Option</a> — Cap or floor a commodity price</li>
-<li><a href="/otc/product/weather/">Weather Swap</a> — A payout driven by temperature, not price</li>
-<li><a href="/otc/product/capfloor/">Cap and Floor</a> — Set a ceiling or floor on a floating rate</li>
+<li><a href="/otc/product/cmopt/">Commodity Option</a>: Cap or floor a commodity price</li>
+<li><a href="/otc/product/weather/">Weather Swap</a>: A payout driven by temperature, not price</li>
+<li><a href="/otc/product/capfloor/">Cap and Floor</a>: Set a ceiling or floor on a floating rate</li>
 </ul>
 <p>The app adds a twelve-question bank for Swing Option, drawn differently every sitting, and a review queue for whatever you miss.</p>
-<p>The one-time unlock adds 3 further sections on Swing Option — A bundle of constraints, not one option, Valuing a decision that depends on the future, Take-or-pay, and the obligation half — and 12 more questions to its bank.</p>
+<p>The one-time purchase adds 3 further sections on Swing Option, A bundle of constraints, not one option, Valuing a decision that depends on the future, Take-or-pay, and the obligation half, and 12 more questions to its bank.</p>
 <p><a href="/get/otc-learn/">Get OTC Learn on Google Play</a></p>
 <p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
 <script type="application/ld+json">
@@ -116,7 +116,7 @@
     "@type": "TechArticle",
     "headline": "Swing Option",
     "description": "The right to choose how much you take",
-    "abstract": "Every option so far has been a right to transact a fixed amount: the buyer chooses whether to deal, and the strike fixes the price. A swing option turns that around. The price is agreed at the outset and the quantity is what gets chosen, day by day, between a daily minimum and maximum and within overall limits for the year. Those overall limits are the whole lesson — the daily rights share one budget, so flexibility spent today is gone tomorrow, and the annual minimum is not a right at all but an obligation to pay.",
+    "abstract": "Every option so far has been a right to transact a fixed amount: the buyer chooses whether to deal, and the strike fixes the price. A swing option turns that around. The price is agreed at the outset and the quantity is what gets chosen, day by day, between a daily minimum and maximum and within overall limits for the year. Those overall limits are the whole lesson (the daily rights share one budget, so flexibility spent today is gone tomorrow, and the annual minimum is not a right at all but an obligation to pay.",
     "articleSection": "Commodity",
     "inLanguage": "en",
     "isAccessibleForFree": true,
@@ -143,7 +143,7 @@
   {
     "@context": "https://schema.org",
     "@type": "DefinedTermSet",
-    "name": "Swing Option — key terms",
+    "name": "Swing Option) key terms",
     "url": "/otc/product/swing/",
     "inLanguage": "en",
     "hasDefinedTerm": [
@@ -180,7 +180,7 @@
       {
         "@type": "DefinedTerm",
         "name": "Continuation value",
-        "description": "What the remaining allowance is worth if today’s is left unused — the figure a nomination decision is really judged against.",
+        "description": "What the remaining allowance is worth if today’s is left unused, the figure a nomination decision is really judged against.",
         "inDefinedTermSet": "/otc/category/commodity/"
       }
     ]
@@ -215,7 +215,7 @@
 </main>
 <section class="ytband" aria-label="GroundLearn on YouTube">
   <div class="wrap"><div class="ytb">
-    <div><p class="k">GroundLearn on YouTube</p><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
+    <div><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
     <p class="btns"><a class="btn btn-solid" href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">Subscribe on YouTube</a><a class="btn btn-line" href="/videos/">See all videos</a></p>
   </div></div>
 </section>

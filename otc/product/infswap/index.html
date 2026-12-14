@@ -50,36 +50,36 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/category/ir/">Interest Rate</a> / Inflation Swap</p>
-<p class="meta">By GroundLearn · Updated 13 December 2026</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 13 December 2026</span></p>
 </div></div>
 <div class="wrap prose" style="max-width:860px">
 <h1>Inflation Swap</h1>
 <p><em>Swap a fixed rate for realised inflation</em></p>
-<p>The one product here whose underlying is a government statistic rather than a market price. One party pays a fixed rate agreed today, the other pays whatever a published price index — UK RPI, euro HICP excluding tobacco, US CPI — actually turns out to have done. That fixed rate is therefore a price for inflation itself, and the standard version settles the whole thing in a single payment at maturity rather than netting period by period, which makes it behave quite unlike the swaps that come before it.</p>
-<p><a href="https://otclearn.groundlearn.com/">Open in the app</a> · <a href="/otc/category/ir/">Interest Rate</a> · intermediate</p>
+<p>The one product here whose underlying is a government statistic rather than a market price. One party pays a fixed rate agreed today, the other pays whatever a published price index (UK RPI, euro HICP excluding tobacco, US CPI) actually turns out to have done. That fixed rate is therefore a price for inflation itself, and the standard version settles the whole thing in a single payment at maturity rather than netting period by period, which makes it behave quite unlike the swaps that come before it.</p>
+<p><span class="sp"><a href="https://otclearn.groundlearn.com/">Open in the app</a></span> <span class="sp"><a href="/otc/category/ir/">Interest Rate</a></span> <span class="sp">intermediate</span></p>
 <h2>The lesson</h2>
 <h3>1. What it is</h3>
 <p>One party pays a fixed rate and the other pays the realised change in a published price index, on a notional that is never exchanged. The index is the underlying: UK RPI, euro HICP excluding tobacco, or US CPI. Nothing in the contract references a borrowing rate at all, so an inflation swap prices something no other swap in this catalogue touches.</p>
 <blockquote>
-<p>The index is a statistic, not a quote. The Office for National Statistics compiles UK RPI once a month and publishes it a few weeks after the month it measures, and it is that published figure — not a dealer price — that decides what the swap pays.</p>
+<p>The index is a statistic, not a quote. The Office for National Statistics compiles UK RPI once a month and publishes it a few weeks after the month it measures, and it is that published figure (not a dealer price) that decides what the swap pays.</p>
 </blockquote>
 <h3>2. How it settles</h3>
 <p>The standard form is zero-coupon: nothing changes hands until maturity, when a single netted payment is made. The inflation leg owes the notional times the index ratio less one, or I(T) ÷ I(0) − 1; the fixed leg owes the notional times (1 + r)^T − 1, the fixed rate compounded over the same years. A year-on-year inflation swap does pay on a schedule, exchanging each year’s change in the index against a fixed rate, but the zero-coupon version is the one that trades in size.</p>
 <blockquote>
-<p>The fixed leg compounds — it is not the rate multiplied by the years. Ten years at 3.20% is (1.032)^10 − 1 = 37.02% of notional, against 32.0% if the rate were simply added up.</p>
+<p>The fixed leg compounds, it is not the rate multiplied by the years. Ten years at 3.20% is (1.032)^10 − 1 = 37.02% of notional, against 32.0% if the rate were simply added up.</p>
 </blockquote>
 <h3>3. Why it’s used</h3>
-<p>A defined benefit pension scheme owes payments that rise with an inflation index, so it receives inflation and pays fixed, turning an unknown liability into a known one. That trade is the core of liability-driven investment and the reason a large share of pension flow reaches a rates desk at all. Natural payers are scarcer: utilities and infrastructure operators whose regulated revenues are index-linked, and governments issuing index-linked bonds. The fixed rate is worth reading in its own right, because it is the breakeven — the average annual inflation that would make both legs settle at the same number. Anyone who thinks inflation will beat it can receive inflation as a view rather than as a hedge.</p>
+<p>A defined benefit pension scheme owes payments that rise with an inflation index, so it receives inflation and pays fixed, turning an unknown liability into a known one. That trade is the core of liability-driven investment and the reason a large share of pension flow reaches a rates desk at all. Natural payers are scarcer: utilities and infrastructure operators whose regulated revenues are index-linked, and governments issuing index-linked bonds. The fixed rate is worth reading in its own right, because it is the breakeven, the average annual inflation that would make both legs settle at the same number. Anyone who thinks inflation will beat it can receive inflation as a view rather than as a hedge.</p>
 <blockquote>
 <p>The same breakeven can be read off the bond market, as the gap between a nominal gilt yield and the real yield on an index-linked gilt of the same maturity. It is not a pure forecast: it also carries an inflation risk premium, and in the UK a persistent demand from pension schemes to receive inflation with few natural payers opposite them.</p>
 </blockquote>
 <h3>4. Lag and seasonality</h3>
-<p>A swap cannot reference the index for the month it matures in, because that figure does not exist yet. Convention applies a lag — two months on a standard UK RPI swap — so a trade maturing in November settles on the September index, which the ONS published in October. Part of the payoff is already a public number before the trade ends. Seasonality is the second wrinkle: prices follow a repeating pattern within the calendar year, so the level of the index depends on which month is being read. Where a swap starts and matures in the same calendar month the seasonal component largely cancels, because both ends of the index ratio sit at the same point of the cycle; on a short-dated or broken-dated trade it does not, and the curve has to be fitted with an explicit seasonal adjustment.</p>
+<p>A swap cannot reference the index for the month it matures in, because that figure does not exist yet. Convention applies a lag (two months on a standard UK RPI swap) so a trade maturing in November settles on the September index, which the ONS published in October. Part of the payoff is already a public number before the trade ends. Seasonality is the second wrinkle: prices follow a repeating pattern within the calendar year, so the level of the index depends on which month is being read. Where a swap starts and matures in the same calendar month the seasonal component largely cancels, because both ends of the index ratio sit at the same point of the cycle; on a short-dated or broken-dated trade it does not, and the curve has to be fitted with an explicit seasonal adjustment.</p>
 <blockquote>
-<p>UK pension increases are usually capped and floored rather than uncapped — "LPI (0,5)" rises with RPI but by no more than 5% and no less than 0% in a year. A plain inflation swap does not reproduce that shape; matching it needs inflation caps and floors on top.</p>
+<p>UK pension increases are usually capped and floored rather than uncapped ,  "LPI (0,5)" rises with RPI but by no more than 5% and no less than 0% in a year. A plain inflation swap does not reproduce that shape; matching it needs inflation caps and floors on top.</p>
 </blockquote>
 <h3>5. Risks to watch</h3>
-<p>The swap hedges one named index, and a liability linked to a different one leaves basis risk: a scheme paying CPI-linked benefits while receiving RPI on its swaps is exposed to the wedge between the two, and that wedge is not fixed — from February 2030 UK RPI is to be calculated on the CPIH methodology, which is expected to close most of it. A zero-coupon swap also pays nothing for years while being marked to market throughout, so a hedge with no cash flow until 2040 still consumes collateral today. And the lag cuts both ways: in the closing months of a trade there is very little inflation risk left to hedge, because the figure that settles it has already been published.</p>
+<p>The swap hedges one named index, and a liability linked to a different one leaves basis risk: a scheme paying CPI-linked benefits while receiving RPI on its swaps is exposed to the wedge between the two, and that wedge is not fixed, from February 2030 UK RPI is to be calculated on the CPIH methodology, which is expected to close most of it. A zero-coupon swap also pays nothing for years while being marked to market throughout, so a hedge with no cash flow until 2040 still consumes collateral today. And the lag cuts both ways: in the closing months of a trade there is very little inflation risk left to hedge, because the figure that settles it has already been published.</p>
 <blockquote>
 <p>In autumn 2022 UK schemes running leveraged liability hedges faced collateral calls large enough that the Bank of England intervened in the gilt market. Nothing about the hedges had failed; they simply needed cash long before they were due to pay anything.</p>
 </blockquote>
@@ -91,27 +91,27 @@
 <li>The inflation leg owes 570 ÷ 400 − 1 = 42.5% of £50m, or £21.25m.</li>
 <li>The fixed leg owes (1.032)^10 − 1 = 37.02% of £50m, or £18.51m, so the scheme receives the £2.74m difference.</li>
 </ul>
-<p><strong>Realised inflation ran at about 3.6% a year against the 3.20% breakeven the market priced at the outset, and the swap paid the scheme the gap. Had it run at exactly 3.20% the index would have finished at 548.1 and the two legs would have cancelled — one payment, at the very end, or none at all.</strong></p>
+<p><strong>Realised inflation ran at about 3.6% a year against the 3.20% breakeven the market priced at the outset, and the swap paid the scheme the gap. Had it run at exactly 3.20% the index would have finished at 548.1 and the two legs would have cancelled: one payment, at the very end, or none at all.</strong></p>
 <h2>Key terms</h2>
 <ul>
-<li><strong><a href="/otc/glossary/zero-coupon-inflation-swap/">Zero-coupon inflation swap</a></strong> — The standard form, which exchanges nothing until maturity and then settles the whole compounded difference in one payment.</li>
-<li><strong><a href="/otc/glossary/index-ratio/">Index ratio</a></strong> — The final reference index divided by the initial one, which less one is what the inflation leg pays.</li>
-<li><strong><a href="/otc/glossary/breakeven-inflation/">Breakeven inflation</a></strong> — The fixed rate that makes both legs settle at the same amount, and so the market’s implied average inflation for that maturity.</li>
-<li><strong><a href="/otc/glossary/publication-lag/">Publication lag</a></strong> — The fixed number of months between the index month a payment references and the payment date itself — two months on a standard UK RPI swap.</li>
-<li><strong><a href="/otc/glossary/seasonality/">Seasonality</a></strong> — The repeating within-year pattern in a price index, which largely cancels over whole years but must be modelled on short-dated and broken-dated trades.</li>
-<li><strong><a href="/otc/glossary/year-on-year-inflation-swap/">Year-on-year inflation swap</a></strong> — The periodic alternative, exchanging each year’s change in the index against a fixed rate on every payment date.</li>
+<li><strong><a href="/otc/glossary/zero-coupon-inflation-swap/">Zero-coupon inflation swap</a></strong>: The standard form, which exchanges nothing until maturity and then settles the whole compounded difference in one payment.</li>
+<li><strong><a href="/otc/glossary/index-ratio/">Index ratio</a></strong>: The final reference index divided by the initial one, which less one is what the inflation leg pays.</li>
+<li><strong><a href="/otc/glossary/breakeven-inflation/">Breakeven inflation</a></strong>: The fixed rate that makes both legs settle at the same amount, and so the market’s implied average inflation for that maturity.</li>
+<li><strong><a href="/otc/glossary/publication-lag/">Publication lag</a></strong>: The fixed number of months between the index month a payment references and the payment date itself: two months on a standard UK RPI swap.</li>
+<li><strong><a href="/otc/glossary/seasonality/">Seasonality</a></strong>: The repeating within-year pattern in a price index, which largely cancels over whole years but must be modelled on short-dated and broken-dated trades.</li>
+<li><strong><a href="/otc/glossary/year-on-year-inflation-swap/">Year-on-year inflation swap</a></strong>: The periodic alternative, exchanging each year’s change in the index against a fixed rate on every payment date.</li>
 </ul>
 <p><a href="/otc/glossary/">Every key term, A to Z</a></p>
 <h2>In practice</h2>
 <p>UK defined benefit schemes and the liability-driven investment managers who run their hedges are the dominant receivers of inflation, because the benefits they owe are indexed by statute or by scheme rules. Opposite them sit utilities, rail and social housing operators whose revenues are index-linked by regulation or contract, and dealers warehousing what is left of the imbalance. Macro funds trade breakevens outright when they think the market’s implied inflation is wrong.</p>
 <h2>Read next</h2>
 <ul>
-<li><a href="/otc/product/irs/">Interest Rate Swap</a> — Trade fixed for floating payments</li>
-<li><a href="/otc/product/capfloor/">Cap and Floor</a> — Set a ceiling or floor on a floating rate</li>
-<li><a href="/otc/product/cmswap/">Commodity Swap</a> — Fixed price for floating market price</li>
+<li><a href="/otc/product/irs/">Interest Rate Swap</a>: Trade fixed for floating payments</li>
+<li><a href="/otc/product/capfloor/">Cap and Floor</a>: Set a ceiling or floor on a floating rate</li>
+<li><a href="/otc/product/cmswap/">Commodity Swap</a>: Fixed price for floating market price</li>
 </ul>
 <p>The app adds a twelve-question bank for Inflation Swap, drawn differently every sitting, and a review queue for whatever you miss.</p>
-<p>The one-time unlock adds 3 further sections on Inflation Swap — Breakeven and the risk premium, Lags and seasonality, Zero-coupon against year-on-year — and 12 more questions to its bank.</p>
+<p>The one-time purchase adds 3 further sections on Inflation Swap, Breakeven and the risk premium, Lags and seasonality, Zero-coupon against year-on-year, and 12 more questions to its bank.</p>
 <p><a href="/get/otc-learn/">Get OTC Learn on Google Play</a></p>
 <p>Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
 <script type="application/ld+json">
@@ -121,7 +121,7 @@
     "@type": "TechArticle",
     "headline": "Inflation Swap",
     "description": "Swap a fixed rate for realised inflation",
-    "abstract": "The one product here whose underlying is a government statistic rather than a market price. One party pays a fixed rate agreed today, the other pays whatever a published price index — UK RPI, euro HICP excluding tobacco, US CPI — actually turns out to have done. That fixed rate is therefore a price for inflation itself, and the standard version settles the whole thing in a single payment at maturity rather than netting period by period, which makes it behave quite unlike the swaps that come before it.",
+    "abstract": "The one product here whose underlying is a government statistic rather than a market price. One party pays a fixed rate agreed today, the other pays whatever a published price index (UK RPI, euro HICP excluding tobacco, US CPI) actually turns out to have done. That fixed rate is therefore a price for inflation itself, and the standard version settles the whole thing in a single payment at maturity rather than netting period by period, which makes it behave quite unlike the swaps that come before it.",
     "articleSection": "Interest Rate",
     "inLanguage": "en",
     "isAccessibleForFree": true,
@@ -148,7 +148,7 @@
   {
     "@context": "https://schema.org",
     "@type": "DefinedTermSet",
-    "name": "Inflation Swap — key terms",
+    "name": "Inflation Swap, key terms",
     "url": "/otc/product/infswap/",
     "inLanguage": "en",
     "hasDefinedTerm": [
@@ -173,7 +173,7 @@
       {
         "@type": "DefinedTerm",
         "name": "Publication lag",
-        "description": "The fixed number of months between the index month a payment references and the payment date itself — two months on a standard UK RPI swap.",
+        "description": "The fixed number of months between the index month a payment references and the payment date itself, two months on a standard UK RPI swap.",
         "inDefinedTermSet": "/otc/category/ir/"
       },
       {
@@ -220,7 +220,7 @@
 </main>
 <section class="ytband" aria-label="GroundLearn on YouTube">
   <div class="wrap"><div class="ytb">
-    <div><p class="k">GroundLearn on YouTube</p><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
+    <div><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
     <p class="btns"><a class="btn btn-solid" href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">Subscribe on YouTube</a><a class="btn btn-line" href="/videos/">See all videos</a></p>
   </div></div>
 </section>
