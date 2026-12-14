@@ -25,7 +25,6 @@
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
-<style>.kk{display:inline-block;font:700 13px/1 var(--sans);letter-spacing:.02em;padding:6px 9px;margin:2px 3px 2px 0;border-radius:7px;background:var(--ink);color:var(--bg);box-shadow:0 2px 0 rgba(0,0,0,.25)}.kk.k2{background:#E8B54A;color:#16201B}.kv{font:700 16px/1.6 var(--sans);color:var(--ink);margin-right:4px}.ks{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:16px}.ks td{padding:10px 8px;border-top:1px solid var(--line);vertical-align:middle}.ks tr:first-child td{border-top:0}.ks td:first-child{width:52%}.ks .n{color:var(--body)}.ks .n.r{color:var(--clay-ink,var(--clay));font-weight:700}.pn{display:flex;justify-content:space-between;gap:12px;margin:26px 0 8px;font:600 15px/1.4 var(--sans)}.pn a{color:var(--clay-ink,var(--clay))}@media (max-width:560px){.ks td:first-child{width:auto}.ks tr{display:block;border-top:1px solid var(--line)}.ks tr:first-child{border-top:0}.ks td{display:block;border:0;padding:6px 0}}</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -51,7 +50,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/ba-ii-plus/">BA II Plus</a> / Loan amortisation</p>
-<p class="meta">By GroundLearn · Updated 9 December 2026</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 9 December 2026</span></p>
 
 <h1>BA II Plus loan amortization: interest and principal for any year</h1>
 <p class="lede">Mortgage payments, interest and principal splits, and outstanding balances.</p>
@@ -59,12 +58,12 @@
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>The keys</h2>
-<div class="tblwrap"><table class="ks"><tbody><tr><td><span class="kv">set up the loan in TVM</span></td><td class="n">N, I/Y, PV and FV, then [CPT] [PMT].</td></tr><tr><td><span class="kk k2">2ND</span><span class="kk">AMORT</span></td><td class="n">Opens the amortisation worksheet.</td></tr><tr><td><span class="kv">P1</span><span class="kk">ENTER</span><span class="kk">↓</span><span class="kv">P2</span><span class="kk">ENTER</span><span class="kk">↓</span></td><td class="n">The range of payments to report.</td></tr><tr><td><span class="kk">↓</span><span class="kk">↓</span></td><td class="n">Scroll through BAL, PRN and INT for that range.</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="ks"><tbody><tr><td><span class="kv">set up the loan in TVM</span></td><td class="n"><code>N, I/Y, PV and FV, then [CPT] [PMT].</code></td></tr><tr><td><kbd class="kk k2">2ND</kbd><kbd class="kk">AMORT</kbd></td><td class="n"><code>Opens the amortisation worksheet.</code></td></tr><tr><td><span class="kv">P1</span><kbd class="kk">ENTER</kbd><kbd class="kk">↓</kbd><span class="kv">P2</span><kbd class="kk">ENTER</kbd><kbd class="kk">↓</kbd></td><td class="n"><code>The range of payments to report.</code></td></tr><tr><td><kbd class="kk">↓</kbd><kbd class="kk">↓</kbd></td><td class="n"><code>Scroll through BAL, PRN and INT for that range.</code></td></tr></tbody></table></div>
 </section>
 <section class="blk">
 <h2>Worked example</h2>
 <p>A 100,000 loan over 30 years with monthly payments at 6% a year. Interest paid in year 1?</p>
-<div class="tblwrap"><table class="ks"><tbody><tr><td><span class="kk k2">2ND</span><span class="kk">CLR TVM</span></td><td class="n">Start clean, with P/Y = 1.</td></tr><tr><td><span class="kv">360</span><span class="kk">N</span><span class="kv">0.5</span><span class="kk">I/Y</span><span class="kv">100000</span><span class="kk">PV</span><span class="kv">0</span><span class="kk">FV</span></td><td class="n">Monthly rate 6% ÷ 12 = 0.5%.</td></tr><tr><td><span class="kk">CPT</span><span class="kk">PMT</span></td><td class="n r">PMT = −599.55.</td></tr><tr><td><span class="kk k2">2ND</span><span class="kk">AMORT</span><span class="kv">1</span><span class="kk">ENTER</span><span class="kk">↓</span><span class="kv">12</span><span class="kk">ENTER</span></td><td class="n">Payments 1 to 12.</td></tr><tr><td><span class="kk">↓</span><span class="kk">↓</span><span class="kk">↓</span></td><td class="n r">BAL = 98,771.99, PRN = −1,228.01, INT = −5,966.59.</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="ks"><tbody><tr><td><kbd class="kk k2">2ND</kbd><kbd class="kk">CLR TVM</kbd></td><td class="n"><code>Start clean, with P/Y = 1.</code></td></tr><tr><td><span class="kv">360</span><kbd class="kk">N</kbd><span class="kv">0.5</span><kbd class="kk">I/Y</kbd><span class="kv">100000</span><kbd class="kk">PV</kbd><span class="kv">0</span><kbd class="kk">FV</kbd></td><td class="n"><code>Monthly rate 6% ÷ 12 = 0.5%.</code></td></tr><tr><td><kbd class="kk">CPT</kbd><kbd class="kk">PMT</kbd></td><td class="n r"><code>PMT = −599.55.</code></td></tr><tr><td><kbd class="kk k2">2ND</kbd><kbd class="kk">AMORT</kbd><span class="kv">1</span><kbd class="kk">ENTER</kbd><kbd class="kk">↓</kbd><span class="kv">12</span><kbd class="kk">ENTER</kbd></td><td class="n"><code>Payments 1 to 12.</code></td></tr><tr><td><kbd class="kk">↓</kbd><kbd class="kk">↓</kbd><kbd class="kk">↓</kbd></td><td class="n r"><code>BAL = 98,771.99, PRN = −1,228.01, INT = −5,966.59.</code></td></tr></tbody></table></div>
 <div class="eq">Interest in year 1 = 5,966.59; principal repaid = 1,228.01</div>
 </section>
 <section class="blk">
@@ -77,19 +76,19 @@
 </section>
 <section class="blk">
 <h2>More BA II Plus keystrokes</h2>
-<ul class="rel"><li><a href="/ba-ii-plus/setup/">How to set up the BA II Plus for the CFA and FRM exams</a><span>Once, before you start practising — and again if the calculator is reset.</span></li><li><a href="/ba-ii-plus/tvm/">BA II Plus time value of money (TVM): keystrokes and a worked example</a><span>Annuities, loans, bond prices and retirement problems in every level.</span></li><li><a href="/ba-ii-plus/annuity-due-bgn/">BA II Plus annuity due: BGN mode keystrokes and the trap</a><span>Leases, rent, insurance premiums and retirement withdrawals that begin today.</span></li><li><a href="/ba-ii-plus/npv-irr/">BA II Plus NPV and IRR: cash flow worksheet keystrokes</a><span>Capital budgeting, private equity cash flows and money-weighted returns.</span></li><li><a href="/ba-ii-plus/effective-annual-rate/">BA II Plus effective annual rate: the ICONV worksheet</a><span>Comparing quoted rates with different compounding, and EAR questions.</span></li><li><a href="/ba-ii-plus/standard-deviation/">BA II Plus mean and standard deviation: the DATA and STAT worksheets</a><span>Sample statistics on returns in Quantitative Methods.</span></li><li><a href="/ba-ii-plus/bond-price/">BA II Plus bond price from yield: keystrokes and the semi-annual trap</a><span>Fixed income pricing at every level, using the TVM keys.</span></li></ul>
+<ul class="rel"><li><a href="/ba-ii-plus/setup/">How to set up the BA II Plus for the CFA and FRM exams</a><span>Once, before you start practising, and again if the calculator is reset.</span></li><li><a href="/ba-ii-plus/tvm/">BA II Plus time value of money (TVM): keystrokes and a worked example</a><span>Annuities, loans, bond prices and retirement problems in every level.</span></li><li><a href="/ba-ii-plus/annuity-due-bgn/">BA II Plus annuity due: BGN mode keystrokes and the trap</a><span>Leases, rent, insurance premiums and retirement withdrawals that begin today.</span></li><li><a href="/ba-ii-plus/npv-irr/">BA II Plus NPV and IRR: cash flow worksheet keystrokes</a><span>Capital budgeting, private equity cash flows and money-weighted returns.</span></li><li><a href="/ba-ii-plus/effective-annual-rate/">BA II Plus effective annual rate: the ICONV worksheet</a><span>Comparing quoted rates with different compounding, and EAR questions.</span></li><li><a href="/ba-ii-plus/standard-deviation/">BA II Plus mean and standard deviation: the DATA and STAT worksheets</a><span>Sample statistics on returns in Quantitative Methods.</span></li><li><a href="/ba-ii-plus/bond-price/">BA II Plus bond price from yield: keystrokes and the semi-annual trap</a><span>Fixed income pricing at every level, using the TVM keys.</span></li></ul>
 </section>
 <p class="note">BA II Plus is a trademark of Texas Instruments. GroundLearn is not affiliated with Texas Instruments, CFA Institute or GARP; the name is used only to say which calculator these keystrokes are for. Educational content only. Always check your exam body's current calculator policy.</p>
 <div class="cta">
 <h2>All eight walkthroughs, free in Cornerstone</h2>
 <p>Cornerstone keeps every keystroke guide on your phone, offline, next to snapshot cards and five-question sessions for CFA® and FRM® candidates. Free on Android, under Profile, calculator keystrokes.</p>
 <a class="btn btn-solid" href="https://cornerstone.groundlearn.com/">About Cornerstone</a><p style="margin:14px 0 0">Or get a free practice question every day on the <a href="https://whatsapp.com/channel/0029Vb9LcPUFXUudEZ6Hm61m" style="color:inherit;text-decoration:underline">Cornerstone WhatsApp channel</a>.</p></div>
-<p class="pn"><a href="/ba-ii-plus/effective-annual-rate/">← Nominal to effective rates</a><a href="/ba-ii-plus/">All keystrokes</a><a href="/ba-ii-plus/standard-deviation/">Mean and standard deviation →</a></p>
+<p class="pn"><a rel="prev" href="/ba-ii-plus/effective-annual-rate/">Nominal to effective rates</a><a href="/ba-ii-plus/">All keystrokes</a><a rel="next" href="/ba-ii-plus/standard-deviation/">Mean and standard deviation</a></p>
 </div>
 </main>
 <section class="ytband" aria-label="GroundLearn on YouTube">
   <div class="wrap"><div class="ytb">
-    <div><p class="k">GroundLearn on YouTube</p><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
+    <div><p class="h">Short worked examples for CFA®, FRM® and OTC derivatives, with the numbers on screen.</p></div>
     <p class="btns"><a class="btn btn-solid" href="https://www.youtube.com/@GroundLearn?sub_confirmation=1">Subscribe on YouTube</a><a class="btn btn-line" href="/videos/">See all videos</a></p>
   </div></div>
 </section>

@@ -3,17 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'">
 <meta name="robots" content="noindex">
 <title>Get LogiCubed | GroundLearn</title>
+<link rel="stylesheet" href="/site.css">
 <link rel="canonical" href="https://logicubed.groundlearn.com/">
 <style>
-:root{color-scheme:light dark}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;text-align:center;background:#F3EFE6;color:#16201B;font:400 17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-@media (prefers-color-scheme:dark){body{background:#101612;color:#F3EFE6}a{color:#F2A887}}
-main{max-width:360px} img.ic{width:88px;height:88px;border-radius:20px;margin:0 auto 12px;display:block}
-h1{font-size:26px;margin:0 0 6px} p{margin:0 0 16px} .b{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;margin:18px 0}
-.b img{display:block;height:48px;width:auto} .b a:last-child img{height:63px;margin:-8px 0} a{color:#8E3818;font-weight:600} .soon{margin:0}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:var(--space-lg);text-align:center}
+main{max-width:22.5rem}
+img.ic{width:88px;height:88px;border-radius:20px;margin:0 auto var(--space-sm);display:block}
+h1{font-size:1.75rem;margin:0 0 var(--space-xs)}
+p{margin:0 0 var(--space-md)}
+.b{display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-md);justify-content:center;align-items:center;margin:var(--space-md) 0}
+.b img{display:block;height:48px;width:auto}
+.b a:last-child img{height:63px;margin:calc(var(--space-xs) * -1) 0}
+a{font-weight:600}
+.soon{margin:0}
 </style>
 </head>
 <body>
