@@ -1,4 +1,4 @@
-/* On iPhone and iPad the browser game sends people to the App Store, so its Play buttons say so.
+/* On phones and tablets the browser game sends people to their app store, so its Play buttons say so.
    Crawlers and ?web=1 visitors keep the original text and links. */
 (function () {
   try {
@@ -6,8 +6,9 @@
     if (/bot|crawl|spider|slurp|mediapartners|google-|lighthouse|preview/i.test(ua)) return;
     if (window.sessionStorage && sessionStorage.getItem("curio-web") === "1") return;
     var ios = /iPhone|iPod|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-    if (!ios) return;
-    var STORE = "https://apps.apple.com/app/id6838385970";
+    var android = /Android/.test(ua);
+    if (!ios && !android) return;
+    var STORE = ios ? "https://apps.apple.com/app/id6838385970" : "https://play.google.com/store/apps/details?id=com.groundlearn.curio";
     document.querySelectorAll("a[data-play]").forEach(function (a) {
       if (a.hasAttribute("data-play-hide")) { (a.closest("li") || a).hidden = true; return; }
       a.href = STORE;
