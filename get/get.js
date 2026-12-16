@@ -8,7 +8,7 @@
   // ?src=<value> (e.g. in-app shares) becomes a Play install referrer, so Play
   // Console's acquisition report can attribute the install to that source.
   var src = /[?&]src=([^&#]*)/.exec(location.search);
-  // Only a Play Store link can carry one; Curio and LogiCubed point at their own sites.
+  // Only a Play Store link can carry one; LogiCubed points at its own site.
   if (play && /^https:\/\/play\.google\.com\//.test(play) && src && src[1]) {
     var value;
     try { value = decodeURIComponent(src[1].replace(/\+/g, " ")); } catch (e) { value = src[1]; }
