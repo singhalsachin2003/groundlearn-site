@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://groundlearn.com/curio/poster/">
+<meta name="description" content="Curio Island is on Android and iPhone: 50+ hands-on science and maths labs for kids aged 4 to 10+, in English and Hindi. Free to download.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Curio Island: now on Android and iPhone">
+<meta property="og:description" content="50+ hands-on science and maths labs for kids aged 4 to 10+, in English and Hindi. Free to download.">
+<meta property="og:url" content="https://groundlearn.com/curio/poster/">
+<meta property="og:image" content="https://curioisland.groundlearn.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b9fe0">
+<link rel="icon" type="image/svg+xml" href="/curio/img/icon.svg">
+<title>Curio Island: science and maths labs for kids</title>
+<style>
+@font-face{font-family:"Bricolage";src:url(assets/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:block}
+@font-face{font-family:"Lexend";src:url(assets/fonts/lexend.woff2) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"Baloo";src:url(assets/fonts/baloo-latin.woff2) format("woff2");font-weight:400 800;font-display:block}
+@font-face{font-family:"Baloo";src:url(assets/fonts/baloo-deva.woff2) format("woff2");font-weight:400 800;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;font-display:block}
+:root{--navy:#16234a;--sun:#ffb423;--sun-2:#ffd36b;--pink:#ff5fa2;--chem:#f39a00;--phy:#1b9fe0;--maths:#2fa865;--bio:#6c4fd6;
+--explorer:#ff7a59;--tinkerer:#6c4fd6;--inventor:#2fb37a;--W:1080px;--H:1527px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0e1733}
+body{font-family:"Lexend",system-ui,sans-serif;color:var(--navy);-webkit-font-smoothing:antialiased}
+body.print,body.wa{background:#fff}
+.fit{width:100%;overflow:hidden}
+.poster{position:relative;width:var(--W);height:var(--H);overflow:hidden;display:flex;flex-direction:column;
+ background:radial-gradient(1100px 700px at 78% 8%,#a5ecff 0%,rgba(165,236,255,0) 60%),linear-gradient(180deg,#1496e0 0%,#35b2ef 38%,#7fd8fb 72%,#bfeeff 100%);transform-origin:0 0}
+/* decoration */
+.deco{position:absolute;inset:0;pointer-events:none}
+.sun{position:absolute;right:-70px;top:-70px;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,#fff6c9 0 34%,rgba(255,236,150,.55) 35% 55%,rgba(255,236,150,0) 70%)}
+.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.9}
+.cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cloud.c1{left:-40px;top:420px;width:220px;height:62px}.cloud.c1::before{width:100px;height:100px;left:32px;top:-48px}.cloud.c1::after{width:70px;height:70px;left:118px;top:-30px}
+.cloud.c2{right:-30px;top:640px;width:200px;height:56px;opacity:.75}.cloud.c2::before{width:90px;height:90px;left:30px;top:-44px}.cloud.c2::after{width:64px;height:64px;left:106px;top:-26px}
+.spark{position:absolute;width:var(--s,34px);height:var(--s,34px);color:var(--c,#fff)}
+.spark svg{width:100%;height:100%;display:block}
+.dot{position:absolute;border-radius:50%;background:var(--c);width:var(--s);height:var(--s);opacity:.9}
+/* header */
+.head{position:relative;padding:46px 64px 0;display:flex;align-items:center;gap:30px}
+.appicon{width:150px;height:150px;border-radius:36px;border:7px solid #fff;box-shadow:0 10px 0 rgba(22,35,74,.9),0 22px 30px rgba(10,40,90,.3);flex:none;transform:rotate(-5deg);background:#1b9fe0}
+.appicon img{display:block;width:100%;height:100%;border-radius:29px}
+.titles{min-width:0}
+.new{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;font-weight:700;font-size:24px;letter-spacing:.06em;text-transform:uppercase;padding:9px 22px;border-radius:999px;margin-bottom:12px}
+.new i{width:12px;height:12px;border-radius:50%;background:var(--sun);display:block}
+h1{font-family:"Bricolage",sans-serif;font-weight:800;font-size:132px;line-height:.9;letter-spacing:-.025em;color:#fff;text-shadow:0 8px 0 var(--navy),0 14px 24px rgba(10,40,90,.35);white-space:nowrap}
+.sub{position:relative;margin:20px 64px 0;font-weight:700;font-size:33px;line-height:1.2;color:#fff;text-shadow:0 3px 0 rgba(22,35,74,.55);white-space:nowrap}
+.hindi{position:absolute;z-index:6;right:40px;top:3cqh;background:var(--sun);color:var(--navy);font-family:"Baloo",sans-serif;font-weight:800;font-size:40px;line-height:1;padding:10px 26px 14px;border-radius:999px;transform:rotate(3deg);box-shadow:0 7px 0 var(--navy);white-space:nowrap}
+/* hero */
+.hero{position:relative;flex:1;min-height:0;container-type:size}
+.phone{position:absolute;bottom:0;aspect-ratio:9/17.2;border-radius:6.5cqh;background:var(--navy);padding:1.3cqh;box-shadow:0 2cqh 0 rgba(22,35,74,.25),0 3cqh 5cqh rgba(10,40,90,.35)}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:5.4cqh}
+.phone.mid{height:94cqh;left:50%;transform:translateX(-50%);z-index:3;bottom:2cqh}
+.phone.l{height:82cqh;left:calc(50% - 39cqh);transform:translateX(-50%) rotate(-8deg);z-index:2;bottom:4cqh}
+.phone.r{height:82cqh;left:calc(50% + 39cqh);transform:translateX(-50%) rotate(8deg);z-index:2;bottom:4cqh}
+.sheru{position:absolute;left:8px;bottom:-1cqh;height:76cqh;z-index:5;filter:drop-shadow(0 12px 0 rgba(22,35,74,.18))}
+.sheru img{height:100%;display:block}
+.bubble{position:absolute;left:44px;top:6cqh;z-index:6;background:#fff;border:5px solid var(--navy);border-radius:30px;padding:12px 24px 14px;font-family:"Baloo",sans-serif;font-weight:800;font-size:36px;line-height:1.05;transform:rotate(-4deg);box-shadow:0 7px 0 var(--navy)}
+.bubble::after{content:"";position:absolute;left:62px;bottom:-26px;width:26px;height:26px;background:#fff;border-right:5px solid var(--navy);border-bottom:5px solid var(--navy);transform:rotate(45deg) skew(8deg,8deg)}
+.tag{position:absolute;z-index:6;color:#fff;font-weight:800;font-size:30px;padding:10px 24px 13px;border-radius:20px;box-shadow:0 6px 0 rgba(22,35,74,.9);white-space:nowrap;border:4px solid var(--navy)}
+.tag.a{right:46px;top:24cqh;background:var(--chem);transform:rotate(6deg)}
+.tag.b{right:30px;top:47cqh;background:var(--phy);transform:rotate(-5deg)}
+.tag.c{right:62px;top:70cqh;background:var(--bio);transform:rotate(4deg)}
+.tag.d{left:40px;top:44cqh;background:var(--pink);transform:rotate(-6deg);display:none}
+/* subjects */
+.subjects{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:54px 56px 0}
+.sub-card{background:#fff;border-radius:26px;padding:12px 6px 14px;text-align:center;box-shadow:0 7px 0 var(--navy);border:4px solid var(--navy);position:relative}
+.sub-card .ic{width:76px;height:76px;border-radius:50%;margin:-50px auto 8px;background:var(--c);border:4px solid var(--navy);display:grid;place-items:center}
+.sub-card .ic svg{width:46px;height:46px}
+.sub-card b{display:block;font-family:"Bricolage",sans-serif;font-weight:800;font-size:29px;line-height:1.05;color:var(--navy)}
+.sub-card span{display:block;margin-top:5px;font-weight:500;font-size:19px;line-height:1.2;color:#33406a}
+/* ages */
+.ages{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:24px 56px 0}
+.age{display:flex;align-items:center;gap:14px;background:var(--c);color:#fff;border:4px solid var(--navy);border-radius:999px;padding:10px 22px 10px 12px;box-shadow:0 6px 0 var(--navy)}
+.age em{font-style:normal;font-family:"Bricolage",sans-serif;font-weight:800;font-size:38px;line-height:1;background:#fff;color:var(--navy);border-radius:999px;padding:9px 16px 11px;flex:none}
+.age b{font-weight:800;font-size:26px;line-height:1.05;text-shadow:0 2px 0 rgba(22,35,74,.35)}
+.age small{display:block;font-weight:600;font-size:17px;line-height:1.1;margin-top:3px;opacity:.95}
+/* facts */
+.facts{position:relative;margin:22px 56px 0;background:var(--navy);color:#fff;border-radius:999px;display:flex;justify-content:space-between;align-items:center;padding:13px 32px 15px;font-weight:700;font-size:26px;white-space:nowrap}
+.facts i{width:10px;height:10px;border-radius:50%;background:var(--sun);display:block;flex:none}
+.facts span{display:flex;align-items:center;gap:0}
+.facts .hi{font-family:"Baloo",sans-serif;font-weight:700}
+/* call to action */
+.cta{position:relative;margin:22px 56px 0;background:#fff;border:5px solid var(--navy);border-radius:44px;box-shadow:0 10px 0 var(--navy);display:flex;align-items:center;gap:30px;padding:22px 32px 20px 24px}
+.qr{flex:none;width:232px;text-align:center}
+.qrbox{background:#fff;border:5px solid var(--navy);border-radius:26px;padding:13px;width:232px;height:232px}
+.qrbox img{display:block;width:100%;height:100%}
+.qr p{margin-top:10px;font-family:"Baloo",sans-serif;font-weight:800;font-size:34px;line-height:1;color:var(--navy)}
+.get{flex:1;min-width:0}
+.get h2{font-family:"Bricolage",sans-serif;font-weight:800;font-size:54px;line-height:.98;letter-spacing:-.02em;color:var(--navy)}
+.get h2 em{font-style:normal;color:#fff;background:var(--maths);padding:0 16px 4px;border-radius:16px;display:inline-block;transform:rotate(-2deg);border:4px solid var(--navy)}
+.get .lead{margin-top:12px;font-weight:600;font-size:24px;line-height:1.25;color:#33406a}
+.tap{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:18px;background:var(--sun);color:var(--navy);border:5px solid var(--navy);border-radius:999px;box-shadow:0 8px 0 var(--navy);font-weight:800;font-size:36px;line-height:1;padding:20px 28px 22px;text-decoration:none;white-space:nowrap}
+.tap svg{width:38px;height:38px;flex:none}
+.stores{display:flex;gap:18px;align-items:center;margin-top:24px}
+.stores a{display:block;line-height:0}
+.stores img{display:block;height:68px;width:auto}
+.stores .gp{height:98px;margin:-15px -8px -15px -8px}
+.urlline{margin-top:14px;font-weight:700;font-size:25px;color:var(--navy)}
+.urlline b{background:var(--sun-2);padding:2px 10px 4px;border-radius:10px}
+.foot{position:relative;padding:20px 56px 24px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;color:var(--navy);font-weight:600;font-size:19px;line-height:1.3}
+.foot b{font-weight:800}
+.foot small{display:block;font-size:14px;font-weight:500;opacity:.85;max-width:470px}
+.foot .by{font-family:"Bricolage",sans-serif;font-weight:800;font-size:26px;white-space:nowrap}
+/* mode switches */
+.only-print,.only-wa,.only-web{display:none!important}
+body.print .only-print{display:flex!important}
+body.wa .only-wa{display:flex!important}
+body.web .only-web{display:flex!important}
+body.print .only-print.blk,body.wa .only-wa.blk,body.web .only-web.blk{display:block!important}
+body.wa .foot,body.wa .get .lead{display:none!important}
+body.wa .cta{margin-bottom:26px}
+@media print{@page{size:210mm 297mm;margin:0}}
+</style>
+</head>
+<body class="web">
+<div class="fit" id="fit"><main class="poster" id="poster">
+
+<div class="deco" aria-hidden="true">
+  <div class="sun"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div>
+  <span class="spark" style="left:800px;top:52px;--s:40px;--c:#fff"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg></span>
+  <span class="spark" style="left:36px;top:236px;--s:30px;--c:#ffd36b"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg></span>
+  <span class="spark" style="right:300px;top:268px;--s:36px;--c:#fff"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg></span>
+  <span class="dot" style="left:520px;top:30px;--s:18px;--c:var(--pink)"></span>
+  <span class="dot" style="right:420px;top:350px;--s:22px;--c:var(--sun)"></span>
+  <span class="dot" style="left:300px;top:340px;--s:16px;--c:#fff"></span>
+  <span class="dot" style="right:50px;top:330px;--s:14px;--c:var(--pink)"></span>
+</div>
+
+<header class="head">
+  <div class="appicon"><img src="assets/img/icon.svg" alt="Curio Island app icon"></div>
+  <div class="titles">
+    <div class="new"><i></i>Now on Android and iPhone</div>
+    <h1>Curio Island</h1>
+  </div>
+</header>
+<p class="sub">Science and maths adventures for kids aged 4 to 10+</p>
+
+<section class="hero" aria-label="Screens from the game">
+  <div class="hindi" lang="hi">खेलो · सीखो · खोजो</div>
+  <div class="bubble">Come and explore!</div>
+  <div class="tag a">H₂O</div>
+  <div class="tag b">Blast off!</div>
+  <div class="tag c">Mix colours</div>
+  <div class="phone l"><img src="assets/img/colour.webp" alt="Mixing paint in Colour Studio"></div>
+  <div class="phone r"><img src="assets/img/body.webp" alt="Steering a blood cell through the body"></div>
+  <div class="phone mid"><img src="assets/img/hub.webp" alt="The Curio Island hub with a lab on every corner"></div>
+  <div class="sheru"><img src="assets/img/sheru-cheer.svg" alt="Sheru the lion, your guide"></div>
+</section>
+
+<section class="subjects" aria-label="What kids explore">
+  <div class="sub-card" style="--c:var(--pink)"><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5"><circle cx="24" cy="26" r="14"/><circle cx="40" cy="26" r="14"/><circle cx="32" cy="41" r="14"/></svg></div><b>Colour</b><span>Mix paint and light</span></div>
+  <div class="sub-card" style="--c:var(--chem)"><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M25 8h14M28 8v18L14 50q-3 7 4 7h28q7 0 4-7L36 26V8"/><path d="M20 42h24" stroke-width="4"/></svg></div><b>Chemistry</b><span>Build real molecules</span></div>
+  <div class="sub-card" style="--c:var(--phy)"><div class="ic"><svg viewBox="0 0 64 64"><path fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round" d="M37 6L16 36h14l-4 22 22-32H34z"/></svg></div><b>Physics</b><span>Rockets and circuits</span></div>
+  <div class="sub-card" style="--c:var(--maths)"><div class="ic"><svg viewBox="0 0 64 64"><text x="32" y="47" text-anchor="middle" font-family="Bricolage,sans-serif" font-weight="800" font-size="46" fill="#fff">π</text></svg></div><b>Maths</b><span>Share ladoos fairly</span></div>
+  <div class="sub-card" style="--c:var(--bio)"><div class="ic"><svg viewBox="0 0 64 64"><path fill="#fff" d="M10 54C8 26 26 8 56 8c0 30-16 48-46 46z"/><path d="M14 50L42 22" stroke="#6c4fd6" stroke-width="4" stroke-linecap="round"/></svg></div><b>Biology</b><span>Plants and the body</span></div>
+</section>
+
+<div class="facts"><span>50+ labs</span><i></i><span>English + <span class="hi" lang="hi">&nbsp;हिंदी</span></span><i></i><span>Free to download</span><i></i><span>No sign-up</span></div>
+
+<section class="cta" aria-label="Get the app">
+  <div class="qr">
+    <div class="qrbox"><img src="assets/img/qr-poster-web.svg" alt="QR code: scan to get Curio Island"></div>
+    <p>Scan me!</p>
+  </div>
+  <div class="get">
+    <h2>Get it <em>free</em> today</h2>
+    <p class="lead only-print blk">Scan the code with your phone camera. It opens the right store for you.</p>
+    <p class="lead only-wa blk">Tap the link in this message. It opens the right store for your phone.</p>
+    <p class="lead only-web blk">Tap the button. It opens the right store for your phone.</p>
+    <a class="tap only-web" href="https://groundlearn.com/get/curio-island/?src=poster-web">Tap here to get the app <svg viewBox="0 0 24 24" fill="none" stroke="#16234a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="tap only-wa" role="presentation">Tap the link below <svg viewBox="0 0 24 24" fill="none" stroke="#16234a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg></div>
+    <div class="stores">
+      <a href="https://play.google.com/store/apps/details?id=com.groundlearn.curio&amp;referrer=utm_source%3Dposter%26utm_medium%3Dweb"><img class="gp" src="assets/img/googleplay.png" alt="Get it on Google Play"></a>
+      <a href="https://apps.apple.com/app/id6838385970"><img src="assets/img/appstore.svg" alt="Download on the App Store"></a>
+    </div>
+    <div class="urlline only-print blk">or visit <b>groundlearn.com/get/curio-island</b></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <small>No accounts, no chat. Ads are child-safe, shown only at breaks, and one small purchase removes them. Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</small>
+  <div class="by">GroundLearn</div>
+</footer>
+
+</main></div>
+<script src="poster.js"></script>
+</body>
+</html>
