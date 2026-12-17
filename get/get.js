@@ -12,8 +12,11 @@
   if (play && /^https:\/\/play\.google\.com\//.test(play) && src && src[1]) {
     var value;
     try { value = decodeURIComponent(src[1].replace(/\+/g, " ")); } catch (e) { value = src[1]; }
+    // ?src=web-<page> comes from a link on groundlearn.com: report it as web traffic from that page.
+    var medium = "app", campaign = "";
+    if (/^web-/.test(value)) { campaign = value.slice(4); value = "groundlearn"; medium = "web"; }
     play += (play.indexOf("?") < 0 ? "?" : "&") + "referrer=" +
-      encodeURIComponent("utm_source=" + value + "&utm_medium=app");
+      encodeURIComponent("utm_source=" + value + "&utm_medium=" + medium + (campaign ? "&utm_campaign=" + campaign : ""));
   }
   var to = ios ? d.ios : android ? (play || d.site + "#android") : d.site;
   if (to) location.replace(to);

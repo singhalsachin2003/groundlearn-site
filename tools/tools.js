@@ -7,9 +7,36 @@
   var money = function (x) { return (x < 0 ? "−$" : "$") + fmt(Math.abs(x), 0); };
   var signed = function (x, d) { return (x < 0 ? "−" : x > 0 ? "+" : "") + fmt(Math.abs(x), d); };
   var set = function (id, text) { var el = $(id); if (!el) return; if (el.textContent !== text) { el.textContent = text; if (el.classList.contains("flash") || el.closest(".stat")) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); } } };
+  // Inputs can come from the address (?v-pos=1000000&v-vol=2), so a result can be shared as a link.
+  var qs = {};
+  location.search.replace(/^\?/, "").split("&").forEach(function (p) {
+    if (!p) return;
+    var kv = p.split("=");
+    try { qs[decodeURIComponent(kv[0])] = decodeURIComponent((kv[1] || "").replace(/\+/g, " ")); } catch (e) { /* ignore a malformed pair */ }
+  });
+  var fromUrl = function (el, v) {
+    if (el.tagName === "SELECT") { for (var i = 0; i < el.options.length; i++) if (el.options[i].value === v) { el.value = v; return; } return; }
+    if (isFinite(parseFloat(v))) el.value = v;
+  };
+  var share = function (ids) {
+    var box = document.querySelector(".fields");
+    if (!box || $("share-link")) return;
+    var query = function () { return ids.filter(function (id) { return $(id); }).map(function (id) { return encodeURIComponent(id) + "=" + encodeURIComponent($(id).value); }).join("&"); };
+    var p = document.createElement("p"); p.className = "share";
+    p.innerHTML = '<button type="button" class="btn btn-line" id="share-link">Copy a link to these numbers</button> <span id="share-note" role="status" aria-live="polite"></span>';
+    box.parentNode.insertBefore(p, box.nextSibling);
+    var refresh = function () { if (history.replaceState) history.replaceState(null, "", location.pathname + "?" + query()); };
+    ids.forEach(function (id) { var el = $(id); if (el) { el.addEventListener("input", refresh); el.addEventListener("change", refresh); } });
+    $("share-link").addEventListener("click", function () {
+      var url = location.origin + location.pathname + "?" + query(), note = $("share-note");
+      var done = function (ok) { note.textContent = ok ? "Link copied." : "Copy this from the address bar."; setTimeout(function () { note.textContent = ""; }, 2500); if (!ok) refresh(); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(false); }); else done(false);
+    });
+  };
   var bind = function (ids, fn) {
-    ids.forEach(function (id) { var el = $(id); if (el) { el.addEventListener("input", fn); el.addEventListener("change", fn); } });
+    ids.forEach(function (id) { var el = $(id); if (el) { if (qs[id] != null) fromUrl(el, qs[id]); el.addEventListener("input", fn); el.addEventListener("change", fn); } });
     fn();
+    share(ids);
   };
   var fail = function (box, msg) { var el = $(box); if (el) { el.textContent = msg; el.hidden = !msg; } };
 

@@ -165,3 +165,14 @@
     .bw .bar { animation: gl-grow linear both; animation-timeline: view(); animation-range: entry 10% entry 100%; }
   }
 }
+
+/* Two buttons in the dark call-to-action box: the outline one reads on ink, and they stack with a gap on phones. */
+.cta .btn-line { border-color: var(--color-paper); color: var(--color-paper); }
+.cta .btn-line:hover { border-color: var(--color-paper); color: var(--color-paper); background: rgb(255 255 255 / 0.12); }
+.cta .btn + .btn { margin-left: var(--space-sm); }
+@media (max-width: 40rem) { .cta .btn + .btn { margin: var(--space-sm) 0 0; } }
+
+/* "Copy a link" under the calculator inputs. */
+.share { margin: var(--space-md) 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
+.share .btn { min-height: 44px; }
+#share-note { color: var(--color-muted); font-size: 0.9375rem; }

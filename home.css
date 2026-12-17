@@ -4,7 +4,6 @@
 /* Hallmark · dropped "Free to read", "The apps", "How we teach", "On YouTube", "Featured", "Follow along", "About" · 54 names them; each section's h2 is already a plain sentence */
 /* Hallmark · reworded "Cornerstone →" to "Cornerstone" · 63 names it (also the other glued arrows in the app picker, panel and "Visit the … site" links) */
 /* Hallmark · reworded "italic accent on 'one small step'" to "no emphasis" · 38iii names it; the h1 is one weight, one colour */
-@import url("tokens.css");
 
 /* Header: the get-the-apps picker is a <details> that opens a panel. */
 .getpick { position: relative; }
@@ -52,7 +51,7 @@ section { padding: var(--space-2xl) 0; }
 .a4 .in { padding: var(--space-xl) var(--space-xl) var(--space-lg); display: flex; flex-direction: column; }
 .a4 .id { display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md); }
 .a4 .id img { width: 56px; height: 56px; border-radius: 14px; }
-.a4 h3 { font-size: clamp(1.75rem, 1.5vw + 1.25rem, 2.375rem); color: var(--app-heading); }
+.a4 h2 { font-size: clamp(1.75rem, 1.5vw + 1.25rem, 2.375rem); color: var(--app-heading); }
 .a4 .for { font: 600 0.9375rem/1.3 var(--font-body); margin: var(--space-2xs) 0 0; color: var(--accent); }
 .a4 p { margin: 0 0 var(--space-md); max-width: 46ch; }
 .a4 ul { margin: 0 0 var(--space-md); padding: 0; list-style: none; }
@@ -75,7 +74,7 @@ section { padding: var(--space-2xl) 0; }
 .a4 .shot img:nth-child(2) { margin-top: var(--space-xl); }
 .a4.otc { background: var(--app-otc); color: var(--app-otc-text); --accent: var(--app-otc-accent); }
 .a4.curio { background: var(--app-curio); color: var(--app-curio-text); --accent: var(--app-curio-ink); }
-.a4.curio .for, .a4.curio h3 { color: var(--app-curio-ink); }
+.a4.curio .for, .a4.curio h2 { color: var(--app-curio-ink); }
 .a4.curio .soon, .a4.curio li { border-color: color-mix(in oklab, var(--app-curio-ink) 45%, transparent); }
 .a4.lc { background: var(--app-logicubed); color: var(--app-logicubed-text); --accent: var(--app-logicubed-accent); }
 .a4:nth-child(even) .shot { order: -1; }

@@ -2,8 +2,76 @@
 /* Hallmark · waive 49b · guard: .crumbs and .meta wrap to two lines at 320px and nothing clips (render sweep, 320 and 375) · reason: breadcrumbs carry full page names */
 /* Hallmark · reworded "dashes in prose" to "commas, colons, hyphens and 'to' in ranges" · 19 names it; every changed line is in the handoff log
 /* Hallmark · dropped "eyebrow .k on the YouTube band" · 54 names it; the band keeps its sentence as the heading */
-@import url("tokens.css");
-@import url("base.css");
+/* tokens.css and base.css are inlined here so the page needs one stylesheet round trip, not three in a chain. Keep them in step. */
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(95.3% 0.013 87); --color-paper-2: oklch(97.6% 0.009 87); --color-paper-3: oklch(92.4% 0.018 88);
+  --color-ink: oklch(23.2% 0.017 163); --color-ink-2: oklch(35.9% 0.018 162); --color-muted: oklch(47% 0.016 159);
+  --color-rule: oklch(86% 0.021 89);
+  --color-accent: oklch(53.8% 0.142 38); --color-accent-ink: oklch(45.5% 0.125 39); --color-focus: oklch(53.8% 0.19 38);
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif; --font-body: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 6px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.015em; --display-weight: 600;
+  /* GroundLearn roles. Brand values read from the site's old :root (site.css and the home page). */
+  --color-clay-soft: oklch(91.6% 0.025 50); --color-night: oklch(23.2% 0.017 163); --color-on-night: oklch(95.3% 0.013 87); --color-on-night-2: oklch(76.1% 0.017 157);
+  --color-night-rule: oklch(34.4% 0.024 157); --color-field: oklch(23.2% 0.017 163);
+  /* The four apps keep their own colours: ground and accent. */
+  --app-cornerstone: oklch(22.5% 0.039 266); --app-cornerstone-accent: oklch(79.9% 0.108 85); --app-cornerstone-text: oklch(78% 0.02 266);
+  --app-otc: oklch(20.1% 0.01 89); --app-otc-accent: oklch(75.1% 0.095 250); --app-otc-text: oklch(76% 0.01 89);
+  --app-curio: oklch(66.7% 0.141 238); --app-curio-accent: oklch(82.1% 0.164 77); --app-curio-text: oklch(23.2% 0.017 163);
+  --app-logicubed: oklch(39% 0.17 277); --app-logicubed-accent: oklch(91% 0.1 85); --app-logicubed-text: oklch(92% 0.03 277);
+  /* App cards keep one look in light and dark: fixed heading, QR ground and Curio ink. */
+  --app-heading: oklch(95.3% 0.013 87); --app-curio-ink: oklch(23.2% 0.017 163); --app-qr: oklch(98% 0.006 87); --app-qr-ink: oklch(23.2% 0.017 163);
+  --color-ok: oklch(57.1% 0.108 161); --color-press-glass: oklch(95.3% 0.013 87);
+  /* Legacy names the pages still use, now aliases of the roles above. */
+  --bg: var(--color-paper); --surface: var(--color-paper-2); --ink: var(--color-ink); --body: var(--color-ink-2); --muted: var(--color-muted); --line: var(--color-rule);
+  --clay: var(--color-accent); --clay-ink: var(--color-accent-ink); --clay-soft: var(--color-clay-soft); --night: var(--color-night); --on-night: var(--color-on-night); --on-night-sub: var(--color-on-night-2);
+  --serif: var(--font-display); --sans: var(--font-body);
+}
+
+/* Dark mode, derived (the site already had one). */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: oklch(19.2% 0.012 156); --color-paper-2: oklch(23.7% 0.017 156); --color-paper-3: oklch(28% 0.02 156);
+    --color-ink: oklch(95.3% 0.013 87); --color-ink-2: oklch(84.4% 0.011 150); --color-muted: oklch(72% 0.018 157);
+    --color-rule: oklch(34.4% 0.024 157);
+    --color-accent: oklch(72.1% 0.124 44); --color-accent-ink: oklch(79.5% 0.099 45); --color-focus: oklch(79.5% 0.12 45);
+    --color-clay-soft: oklch(25.6% 0.023 52); --color-night: oklch(16.6% 0.01 159);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
 
 @font-face{font-family:"Source Serif 4";src:url(/serif-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Source Serif 4";src:url(/serif-600.woff2) format("woff2");font-weight:600 700;font-display:swap}
