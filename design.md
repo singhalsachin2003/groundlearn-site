@@ -26,7 +26,9 @@ Per-app grounds (`--app-cornerstone`, `--app-otc`, `--app-curio`, `--app-logicub
 - Secondary: hairline outline, ink text, same pill and height.
 
 ## Motion
-- Character: still. One chip rotation on the home page; under reduced motion everything ends at once.
+- Character: calm, with purpose. The home page moves in three ways only: the four phones rise in and drift, each app stage eases in once and counts its number up, and each app's looping film plays while it is on screen. Films are silent, 6 to 8 seconds, built from the app's own screens in its own colours, and end on the frame they start on.
+- Films: made in HyperFrames, 4:5, shipped as one H.264 MP4 under 300 KB plus a WebP poster in `/loops/`. `preload="none"`, played only while visible, never more than the stage in view.
+- Under `prefers-reduced-motion` (or without JavaScript) nothing moves: posters instead of films, final numbers, no reveals. Reference pages stay still.
 
 ## Exports
 `tokens.css` in this project. Tailwind, DTCG or shadcn blocks are added here on request, per `export-formats.md`.
