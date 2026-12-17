@@ -6,7 +6,7 @@
   var fmt = function (x, d) { return x.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }); };
   var money = function (x) { return (x < 0 ? "−$" : "$") + fmt(Math.abs(x), 0); };
   var signed = function (x, d) { return (x < 0 ? "−" : x > 0 ? "+" : "") + fmt(Math.abs(x), d); };
-  var set = function (id, text) { var el = $(id); if (el) el.textContent = text; };
+  var set = function (id, text) { var el = $(id); if (!el) return; if (el.textContent !== text) { el.textContent = text; if (el.classList.contains("flash") || el.closest(".stat")) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); } } };
   var bind = function (ids, fn) {
     ids.forEach(function (id) { var el = $(id); if (el) { el.addEventListener("input", fn); el.addEventListener("change", fn); } });
     fn();
