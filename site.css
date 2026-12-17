@@ -160,3 +160,7 @@ main p a, main li a { overflow-wrap: break-word; word-break: break-word; }
     .bar { animation: gl-bar linear both; animation-timeline: scroll(root block); animation-range: 0 90px; }
   }
 }
+
+/* Looping hero film on hub pages: poster until it scrolls into view, still under reduced motion. */
+.film { margin: var(--space-6, 28px) 0 var(--space-7, 36px); border: 1px solid var(--color-rule, #d9d2bd); border-radius: 14px; overflow: hidden; background: var(--color-paper-3, #e9e3d2); aspect-ratio: 16 / 9; }
+.film video { display: block; width: 100%; height: 100%; object-fit: cover; }
