@@ -28,7 +28,31 @@
 <script>document.documentElement.className+=" js"</script>
 <link rel="stylesheet" href="/site.css">
 <!-- Change the number when home.css changes, or returning visitors get the new page with the old styles for 10 minutes. -->
-<link rel="stylesheet" href="/home.css?v=2">
+<link rel="stylesheet" href="/home.css?v=3">
+<style>
+/* In the page, not in home.css, so a browser that has saved an older home.css can never show the
+   strip as plain text. Hex colours, so an older Safari draws it too. */
+/* The flashing strip for the readiness check, across the top of the Cornerstone card. One flash every 1.2 seconds: under the accessibility
+   limit of three a second. It holds still under the pointer or keyboard focus, and for anyone
+   whose device asks for reduced motion. The colours are fixed, because it is gold in both themes. */
+.ready-band { --rb-gold: #ddb868; --rb-ink: #16233b; --rb-red: #9b3b34;
+  display: flex; align-items: center; justify-content: space-between; grid-column: 1 / -1; gap: var(--space-md) var(--space-xl); padding: var(--space-md) var(--space-xl); background: var(--rb-gold); color: var(--rb-ink); text-decoration: none; }
+.ready-band:hover { color: var(--rb-ink); text-decoration: none; }
+.ready-band:focus-visible { outline: 3px solid var(--rb-ink); outline-offset: -6px; }
+.ready-copy { max-width: 46rem; }
+.ready-title { display: block; font: 600 clamp(1.375rem, 1.5vw + 0.75rem, 1.875rem)/1.15 var(--font-display); }
+.ready-sub { display: block; margin-top: var(--space-xs); font-size: 1.0625rem; line-height: 1.45; }
+.ready-new { display: inline-block; vertical-align: middle; margin-right: 0.3em; padding: 0.35em 0.8em; border-radius: 999px; background: var(--rb-red); color: #faf8f5; font: 700 1rem/1 var(--font-body); }
+.ready-go { flex: none; display: inline-flex; align-items: center; min-height: 56px; padding: 0 var(--space-lg); border-radius: 999px; background: var(--rb-ink); color: #faf8f5; font: 700 1.125rem/1.1 var(--font-body); }
+@media (max-width: 48rem) { .ready-band { flex-direction: column; align-items: flex-start; padding: var(--space-lg); } }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ready-flash { 0%, 100% { background-color: var(--rb-gold); } 50% { background-color: #fff1c4; } }
+  @keyframes ready-blink { 0%, 55% { opacity: 1; } 65%, 90% { opacity: 0; } 100% { opacity: 1; } }
+  .ready-band { animation: ready-flash 1.2s ease-in-out infinite; }
+  .ready-new { animation: ready-blink 1.2s linear infinite; }
+  .ready-band:hover, .ready-band:focus-visible, .ready-band:hover .ready-new, .ready-band:focus-visible .ready-new { animation: none; }
+}
+</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -58,13 +82,6 @@
     </nav>
   </div>
 </header>
-<a class="ready-band" href="https://cornerstone.groundlearn.com/ready/">
-  <span class="ready-copy">
-    <span class="ready-title"><span class="ready-new">New</span> Are you ready for CFA® or FRM®?</span>
-    <span class="ready-sub">Find out in 15 minutes: your eligibility, the right exam for you, and a study plan. Free, no sign-up to see your result.</span>
-  </span>
-  <span class="ready-go">Take the free check</span>
-</a>
 
 <main id="main">
 <div class="hero">
@@ -94,6 +111,13 @@
 <div class="wrap">
 <div class="apps4">
 <article class="a4 cs" id="cornerstone">
+<a class="ready-band" href="https://cornerstone.groundlearn.com/ready/">
+  <span class="ready-copy">
+    <span class="ready-title"><span class="ready-new">New</span> Are you ready for CFA® or FRM®?</span>
+    <span class="ready-sub">Find out in 15 minutes. Free, no sign-up to see your result.</span>
+  </span>
+  <span class="ready-go">Take the free check</span>
+</a>
 <div class="in">
 <div class="id"><img src="/cs-icon.png" width="56" height="56" alt="Cornerstone app icon"><div><h2>Cornerstone</h2><p class="for">CFA&reg; and FRM&reg; candidates</p></div></div>
 <p class="blurb">Snapshot cards, five-question sessions and a review queue.</p>
