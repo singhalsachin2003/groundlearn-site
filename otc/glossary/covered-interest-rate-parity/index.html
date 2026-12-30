@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Covered interest rate parity: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points,…">
+<title>Covered interest rate parity: formula and example | GroundLearn</title>
+<meta name="description" content="The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points…">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/covered-interest-rate-parity/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Covered interest rate parity: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points,…">
+<meta property="og:title" content="Covered interest rate parity: formula and example | GroundLearn">
+<meta property="og:description" content="The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points…">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/covered-interest-rate-parity/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Covered interest rate parity", "description": "The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points,…", "url": "https://groundlearn.com/otc/glossary/covered-interest-rate-parity/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Covered interest rate parity", "item": "https://groundlearn.com/otc/glossary/covered-interest-rate-parity/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Covered interest rate parity", "description": "The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points, leaving no room for an extra spread.", "url": "https://groundlearn.com/otc/glossary/covered-interest-rate-parity/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Covered interest rate parity", "item": "https://groundlearn.com/otc/glossary/covered-interest-rate-parity/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Covered interest rate parity</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Covered interest rate parity</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The no-arbitrage relationship implying that the interest rate differential between two currencies should already be fully reflected in forward points, leaving no room for an extra spread.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>There are two ways to end up with dollars to repay in a year. You can borrow dollars. Or you can borrow yen, swap them into dollars at spot, and agree a forward today to swap back. The exchange rate risk is covered, so both should cost the same.</p><p>That gives the parity formula. Before 2008 it held closely between major currencies. Since then banks have had less balance sheet to close the gap, and a persistent difference remains: the cross-currency basis.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>USD/JPY spot is 150.00, the one-year dollar rate is 5% and the yen rate is 1%.</p><div class="eq">Forward = 150.00 × 1.01 ÷ 1.05 = 144.29</div><p>Now suppose the market forward is 143.50. Borrowing yen at 1% and swapping into dollars costs 150.00 × 1.01 ÷ 143.50 − 1 = 5.57%. That is about 57 basis points more than borrowing dollars directly, which is the premium paid for dollars through the FX market.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>“Covered” means the forward removes the currency risk. Uncovered parity is a theory about future spot rates, and it often fails.</li>
+<li>The forward is not a forecast of spot.</li>
+<li>A gap from parity is not free money. Using it takes balance sheet, capital and credit lines.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/xccy/">Cross-Currency Swap</a><span>Exchange principal and interest across two currencies</span></li></ul>

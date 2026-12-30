@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Caplet: meaning in OTC derivatives | GroundLearn</title>
+<title>Caplet: payoff formula and worked example | GroundLearn</title>
 <meta name="description" content="One option within a cap, covering a single reset period of the underlying schedule.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/caplet/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Caplet: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Caplet: payoff formula and worked example | GroundLearn">
 <meta property="og:description" content="One option within a cap, covering a single reset period of the underlying schedule.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/caplet/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Caplet</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Caplet</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>One option within a cap, covering a single reset period of the underlying schedule.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>An interest rate cap protects a floating-rate borrower over several years. It is really a row of separate options, one for each interest period, and each one is a caplet. It pays when that period’s rate is above the strike, and nothing when it is below.</p><p>Each caplet is priced on its own and the cap is the sum. The mirror image, which pays when the rate falls below the strike, is a floorlet.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A borrower holds a caplet with a 4.50% strike on $20m. The three-month rate for the period sets at 5.20%, and the period has 91 days on ACT/360.</p><div class="eq">Payoff = $20m × (5.20% − 4.50%) × 91/360 = $35,389</div><p>That offsets the extra interest on the loan, so the borrower’s cost for the quarter stays at 4.50% plus the premium. If the rate had set at 4.20%, the caplet would pay nothing and the borrower would enjoy the lower rate.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Remember the day count fraction. The rate gap is a yearly figure.</li>
+<li>Payment normally comes at the end of the period, not on the day the rate is set.</li>
+<li>A cap is not a swaption. Each caplet is exercised separately, while a swaption is one decision on a whole swap.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/capfloor/">Cap and Floor</a><span>Set a ceiling or floor on a floating rate</span></li></ul>

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Backwardation: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="A curve where nearby prices exceed distant ones, which makes rolling a long position cost money.">
+<title>Backwardation: meaning, roll yield and worked example | GroundLearn</title>
+<meta name="description" content="A futures or forward curve where nearby prices are higher than distant ones, so that rolling a long position earns money.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/backwardation/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Backwardation: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="A curve where nearby prices exceed distant ones, which makes rolling a long position cost money.">
+<meta property="og:title" content="Backwardation: meaning, roll yield and worked example | GroundLearn">
+<meta property="og:description" content="A futures or forward curve where nearby prices are higher than distant ones, so that rolling a long position earns money.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/backwardation/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Backwardation", "description": "A curve where nearby prices exceed distant ones, which makes rolling a long position cost money.", "url": "https://groundlearn.com/otc/glossary/backwardation/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Backwardation", "item": "https://groundlearn.com/otc/glossary/backwardation/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Backwardation", "description": "A futures or forward curve where nearby prices are higher than distant ones, so that rolling a long position earns money.", "url": "https://groundlearn.com/otc/glossary/backwardation/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Backwardation", "item": "https://groundlearn.com/otc/glossary/backwardation/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,22 +50,41 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Backwardation</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Backwardation</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
-<p>A curve where nearby prices exceed distant ones, which makes rolling a long position cost money.</p>
+<p>A futures or forward curve where nearby prices are higher than distant ones, so that rolling a long position earns money.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>In backwardation the curve slopes downwards: oil for delivery now costs more than oil for delivery in six months. It usually signals tight supply. Buyers pay extra to have the goods in hand, and that benefit is called the convenience yield.</p><p>A holder of long futures gains from the slope. They sell the expiring contract at the higher price, buy the next one at a lower price, and that contract rises towards spot as it approaches expiry.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>The front contract is $80.00 and the next month is $79.20. A fund rolls 10 contracts of 1,000 barrels. If spot and the shape of the curve do not change:</p><div class="eq">Monthly roll gain = 0.80 × 10,000 barrels = $8,000</div><p>On a contract price of 79.20 that is 1.01% a month. A producer who sells futures as a hedge is on the other side and gives up the same amount.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Backwardation helps a rolled long position and costs a rolled short one.</li>
+<li>It does not mean the market expects prices to fall. It often means that supply is short today.</li>
+<li>The gain is not guaranteed. A fall in spot, or a move into contango, can outweigh it, as Metallgesellschaft found in 1993.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/metallges/">Metallgesellschaft, 1993</a><span>The right hedge, on the wrong clock</span></li><li><a href="/otc/product/sumitomo/">Sumitomo copper, 1996</a><span>One trader, a grip on world copper, and ten years of hidden losses</span></li></ul>
 </section>
 <section class="blk">
 <h2>Related terms</h2>
-<ul class="rel"><li><a href="/otc/glossary/stack-and-roll/">Stack and roll</a><span>Holding the whole hedge in nearby contracts and rolling it forward, because distant months are not liquid enough.</span></li><li><a href="/otc/glossary/contango/">Contango</a><span>The opposite shape, where distant prices exceed nearby ones, and a long roll earns rather than costs.</span></li><li><a href="/otc/glossary/maturity-mismatch/">Maturity mismatch</a><span>A hedge whose settlement dates differ from the exposure’s, leaving a funding gap even when the economics offset.</span></li><li><a href="/otc/glossary/roll-yield/">Roll yield</a><span>The gain or loss from replacing an expiring contract with a later one, which accumulates every month.</span></li><li><a href="/otc/glossary/liquidation-decision/">Liquidation decision</a><span>The choice to close a hedge, which converts an unrealised offset into a realised loss.</span></li><li><a href="/otc/glossary/dominant-position/">Dominant position</a><span>A holding of futures and deliverable stock large enough to influence the price and spreads of a market.</span></li><li><a href="/otc/glossary/squeeze/">Squeeze</a><span>Holders of short positions forced to buy or pay to roll because deliverable supply is controlled by others.</span></li><li><a href="/otc/glossary/off-book-account/">Off-book account</a><span>A trading account kept outside the firm’s official records, where losses can be hidden.</span></li><li><a href="/otc/glossary/lending-rule/">Lending rule</a><span>An exchange requirement that a dominant holder lend metal to the market at a capped premium.</span></li><li><a href="/otc/glossary/key-person-risk/">Key-person risk</a><span>Dependence on one individual whose absence, error or misconduct the organisation cannot absorb.</span></li></ul>
+<ul class="rel"><li><a href="/otc/glossary/stack-and-roll/">Stack and roll</a><span>Holding the whole hedge in nearby contracts and rolling it forward, because distant months are not liquid enough.</span></li><li><a href="/otc/glossary/contango/">Contango</a><span>The opposite shape, where distant prices exceed nearby ones, and a long roll costs rather than earns.</span></li><li><a href="/otc/glossary/maturity-mismatch/">Maturity mismatch</a><span>A hedge whose settlement dates differ from the exposure’s, leaving a funding gap even when the economics offset.</span></li><li><a href="/otc/glossary/roll-yield/">Roll yield</a><span>The gain or loss from replacing an expiring contract with a later one, which accumulates every month.</span></li><li><a href="/otc/glossary/liquidation-decision/">Liquidation decision</a><span>The choice to close a hedge, which converts an unrealised offset into a realised loss.</span></li><li><a href="/otc/glossary/dominant-position/">Dominant position</a><span>A holding of futures and deliverable stock large enough to influence the price and spreads of a market.</span></li><li><a href="/otc/glossary/squeeze/">Squeeze</a><span>Holders of short positions forced to buy or pay to roll because deliverable supply is controlled by others.</span></li><li><a href="/otc/glossary/off-book-account/">Off-book account</a><span>A trading account kept outside the firm’s official records, where losses can be hidden.</span></li><li><a href="/otc/glossary/lending-rule/">Lending rule</a><span>An exchange requirement that a dominant holder lend metal to the market at a capped premium.</span></li><li><a href="/otc/glossary/key-person-risk/">Key-person risk</a><span>Dependence on one individual whose absence, error or misconduct the organisation cannot absorb.</span></li></ul>
 </section>
 <p class="note">Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
 <div class="cta">

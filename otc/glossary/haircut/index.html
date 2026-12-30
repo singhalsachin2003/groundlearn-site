@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Haircut: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="The portion of the exposure that must be covered by collateral, which fixes how much leverage the trade carries.">
+<title>Haircut in finance: meaning, leverage and example | GroundLearn</title>
+<meta name="description" content="The percentage taken off the market value of collateral when deciding how much to lend against it.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/haircut/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Haircut: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="The portion of the exposure that must be covered by collateral, which fixes how much leverage the trade carries.">
+<meta property="og:title" content="Haircut in finance: meaning, leverage and example | GroundLearn">
+<meta property="og:description" content="The percentage taken off the market value of collateral when deciding how much to lend against it.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/haircut/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Haircut", "description": "The portion of the exposure that must be covered by collateral, which fixes how much leverage the trade carries.", "url": "https://groundlearn.com/otc/glossary/haircut/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Haircut", "item": "https://groundlearn.com/otc/glossary/haircut/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Haircut", "description": "The percentage taken off the market value of collateral when deciding how much to lend against it.", "url": "https://groundlearn.com/otc/glossary/haircut/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Haircut", "item": "https://groundlearn.com/otc/glossary/haircut/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Haircut</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Haircut</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
-<p>The portion of the exposure that must be covered by collateral, which fixes how much leverage the trade carries.</p>
+<p>The percentage taken off the market value of collateral when deciding how much to lend against it.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A lender who takes a bond as security does not lend its full value, because the price could fall before it can be sold. The haircut is that safety margin. It is larger for assets that are volatile, long-dated or hard to sell.</p><p>The haircut also sets how much the borrower can gear up. The borrower has to fund the haircut with its own money, so the highest possible leverage is one divided by the haircut.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A fund finances £10m of gilts in repo.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Haircut</th><th>Cash lent</th><th>Own money</th><th>Maximum leverage</th></tr></thead><tbody><tr><td>2%</td><td>£9.8m</td><td>£0.2m</td><td>50 times</td></tr><tr><td>5%</td><td>£9.5m</td><td>£0.5m</td><td>20 times</td></tr></tbody></table></div><p>If the lender raises the haircut from 2% to 5%, the fund must find £300,000 at once, even though the price of the gilts has not moved.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>A haircut protects the lender, and variation margin covers daily price moves. Most trades use both.</li>
+<li>Haircuts tend to rise when markets fall, which forces sales at the worst time.</li>
+<li>A 2% haircut and 102% initial margin are close but not the same: 100 ÷ 102 is a haircut of 1.96%.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/trs/">Total Return Swap</a><span>Rent the full return of an asset</span></li><li><a href="/otc/product/collateral/">Collateral and the CSA</a><span>The cash and bonds that back an OTC exposure</span></li><li><a href="/otc/product/mfglobal/">MF Global, 2011</a><span>A broker’s bet on euro bonds, and its clients’ missing money</span></li></ul>

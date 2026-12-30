@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Volga: meaning in OTC derivatives | GroundLearn</title>
+<title>Volga (vomma): the option Greek explained, with an example | GroundLearn</title>
 <meta name="description" content="The sensitivity of vega to volatility itself, the convexity of the volatility exposure.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/volga/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Volga: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Volga (vomma): the option Greek explained, with an example | GroundLearn">
 <meta property="og:description" content="The sensitivity of vega to volatility itself, the convexity of the volatility exposure.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/volga/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Volga</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Volga</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The sensitivity of vega to volatility itself, the convexity of the volatility exposure.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Vega says how much an option gains when implied volatility rises by one point. For some options vega itself grows as volatility rises, so the second point is worth more than the first. Volga measures that. It is also called vomma or vega convexity.</p><p>Options far from the money have the most volga. When volatility is low they are almost worthless and barely react. When it rises, they suddenly matter.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Compare two six-month calls on a share at 100, with zero interest rates:</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Strike</th><th>Vega at 20% volatility</th><th>Vega at 25% volatility</th></tr></thead><tbody><tr><td>100</td><td>0.281</td><td>0.281</td></tr><tr><td>130</td><td>0.057</td><td>0.107</td></tr></tbody></table></div><p>The at-the-money vega hardly moves. The 130 strike’s vega rises by 86%. A trader who sells 130 calls and hedges the vega at 20% finds the hedge far too small by the time volatility is 25%.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Being long volga is good when volatility moves a lot in either direction, like being long gamma for price moves.</li>
+<li>At-the-money options have almost none, so they cannot hedge it. Traders use strangles or butterflies.</li>
+<li>Volga is one reason options at the far strikes trade above a flat-volatility price.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/vega/">Vega and the Volatility Surface</a><span>What a book loses when volatility reprices</span></li></ul>

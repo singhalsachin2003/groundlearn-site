@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Payer swaption: meaning in OTC derivatives | GroundLearn</title>
+<title>Payer swaption: payoff and worked example | GroundLearn</title>
 <meta name="description" content="The right to enter a swap paying fixed and receiving floating, which gains value as rates rise.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/payer-swaption/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Payer swaption: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Payer swaption: payoff and worked example | GroundLearn">
 <meta property="og:description" content="The right to enter a swap paying fixed and receiving floating, which gains value as rates rise.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/payer-swaption/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Payer swaption</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Payer swaption</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The right to enter a swap paying fixed and receiving floating, which gains value as rates rise.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A payer swaption is an option to enter a swap and pay the fixed rate. If market rates end up above the strike, the holder can pay less than everyone else, which is worth money. If they end below, the holder walks away and loses only the premium.</p><p>Companies that plan to borrow use it as insurance against higher rates. The name describes the holder’s side of the swap: the payer pays fixed.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A company buys a one-year option on a five-year swap, with a strike of 4.00% on £50m. At expiry the five-year swap rate is 4.60%.</p><div class="eq">Value = (4.60% − 4.00%) × 4.378 × £50m = £1,313,331</div><p>Here 4.378 is the annuity: the value today of £1 a year for five years, discounted at 4.60%. If the swap rate had been 3.70%, the option would expire worthless.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>A payer swaption gains when rates rise, so it behaves like a put on a bond.</li>
+<li>“1y5y” means a one-year option on a five-year swap that starts in one year.</li>
+<li>The payoff uses the annuity. Multiplying the rate gap by five years overstates it.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/swaption/">Swaption</a><span>An option on an interest rate swap</span></li></ul>

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Zero-cost collar: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="A risk reversal sized so the premium received on the sold option roughly offsets the premium paid on the bought one, for no net premium.">
+<title>Zero-cost collar: how it works, with an FX example | GroundLearn</title>
+<meta name="description" content="A bought option paid for by selling another at a different strike, sized so that the two premiums cancel out.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/zero-cost-collar/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Zero-cost collar: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="A risk reversal sized so the premium received on the sold option roughly offsets the premium paid on the bought one, for no net premium.">
+<meta property="og:title" content="Zero-cost collar: how it works, with an FX example | GroundLearn">
+<meta property="og:description" content="A bought option paid for by selling another at a different strike, sized so that the two premiums cancel out.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/zero-cost-collar/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Zero-cost collar", "description": "A risk reversal sized so the premium received on the sold option roughly offsets the premium paid on the bought one, for no net premium.", "url": "https://groundlearn.com/otc/glossary/zero-cost-collar/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Zero-cost collar", "item": "https://groundlearn.com/otc/glossary/zero-cost-collar/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Zero-cost collar", "description": "A bought option paid for by selling another at a different strike, sized so that the two premiums cancel out.", "url": "https://groundlearn.com/otc/glossary/zero-cost-collar/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Zero-cost collar", "item": "https://groundlearn.com/otc/glossary/zero-cost-collar/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Zero-cost collar</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Zero-cost collar</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
-<p>A risk reversal sized so the premium received on the sold option roughly offsets the premium paid on the bought one, for no net premium.</p>
+<p>A bought option paid for by selling another at a different strike, sized so that the two premiums cancel out.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Options protect against a bad move, but the premium puts many companies off. A collar pays for the protection by selling another option. The company gives up gains beyond one level in return for protection beyond another. When the two premiums match, there is nothing to pay at the start.</p><p>The result is a range. Inside it, the company deals at the market rate. Outside it, the rate is capped or floored.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A European exporter will receive $10m in six months and will sell the dollars for euros. A higher EUR/USD rate hurts it. It buys a euro call at 1.13 and sells a euro put at 1.07.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>EUR/USD at expiry</th><th>Rate used</th><th>Euros received</th></tr></thead><tbody><tr><td>1.20</td><td>1.13</td><td>€8,849,558</td></tr><tr><td>1.10</td><td>1.10</td><td>€9,090,909</td></tr><tr><td>1.02</td><td>1.07</td><td>€9,345,794</td></tr></tbody></table></div><p>At 1.20 the collar saves €516,224. At 1.02 it costs €458,127 of gains that an unhedged exporter would have kept.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Zero cost means no premium at the start. The cost is the upside given up.</li>
+<li>The sold option can create margin calls or use up a credit line.</li>
+<li>The two strikes are rarely the same distance from the forward, because volatility skew makes one side dearer.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/fxrr/">Risk Reversal</a><span>Sell an option to fund the one you actually want</span></li></ul>

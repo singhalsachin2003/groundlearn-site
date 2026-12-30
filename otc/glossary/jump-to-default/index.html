@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Jump to default: meaning in OTC derivatives | GroundLearn</title>
+<title>Jump to default (JTD): formula and worked example | GroundLearn</title>
 <meta name="description" content="The immediate profit or loss if the reference entity defaults now, rather than widens.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/jump-to-default/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Jump to default: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Jump to default (JTD): formula and worked example | GroundLearn">
 <meta property="og:description" content="The immediate profit or loss if the reference entity defaults now, rather than widens.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/jump-to-default/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Jump to default</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Jump to default</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The immediate profit or loss if the reference entity defaults now, rather than widens.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Most credit risk measures assume that spreads move a little each day. Sometimes a company simply fails. Jump to default measures the profit or loss if that happened right now, before spreads have time to widen.</p><p>For a protection seller it is the payout, less any loss already booked. The bank capital rules known as FRTB have a separate charge for it, because spread measures such as CS01 miss it.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A desk has sold $10m of protection. The trade is already marked at a loss of $200,000, and recovery is assumed to be 40%.</p><div class="eq">JTD = −$10m × (1 − 40%) + $200,000 = −$5,800,000</div><p>The $6m payout replaces the $200,000 loss already in the books, so the new loss is $5.8m. The CS01 might be only $4,500, which gives no hint of a loss that size.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Take off the profit or loss already booked, or it is counted twice.</li>
+<li>Two positions can have equal and opposite CS01 and still have a large net JTD.</li>
+<li>Short-dated protection has a small CS01 but the full JTD.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/cs01/">CS01 and Jump to Default</a><span>Spread risk and default risk are not the same number</span></li></ul>

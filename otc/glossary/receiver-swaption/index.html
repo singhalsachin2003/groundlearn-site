@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Receiver swaption: meaning in OTC derivatives | GroundLearn</title>
+<title>Receiver swaption: payoff and worked example | GroundLearn</title>
 <meta name="description" content="The right to enter a swap receiving fixed and paying floating, which gains value as rates fall.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/receiver-swaption/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Receiver swaption: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Receiver swaption: payoff and worked example | GroundLearn">
 <meta property="og:description" content="The right to enter a swap receiving fixed and paying floating, which gains value as rates fall.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/receiver-swaption/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Receiver swaption</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Receiver swaption</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The right to enter a swap receiving fixed and paying floating, which gains value as rates fall.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A receiver swaption is an option to enter a swap and receive the fixed rate. It pays off when rates fall, because the holder can still receive the higher strike rate. If rates rise, the holder lets it lapse and loses the premium.</p><p>Pension funds and insurers buy them, because the value of their promises grows when rates fall. Issuers of callable bonds hold something very similar: the right to stop paying a high coupon.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>An insurer buys a one-year option on a five-year swap, with a strike of 3.00% on €40m. At expiry the five-year swap rate is 2.40%.</p><div class="eq">Value = (3.00% − 2.40%) × 4.659 × €40m = €1,118,216</div><p>The 4.659 is the five-year annuity at 2.40%. If the swap rate were 3.40% instead, the option would be worth nothing.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>A receiver swaption gains when rates fall, so it behaves like a call on a bond.</li>
+<li>Buying a payer and selling a receiver at the same strike gives a forward-starting swap. That is put-call parity for swaptions.</li>
+<li>Check how it settles. Cash settlement and physical settlement into a swap can give different amounts.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/swaption/">Swaption</a><span>An option on an interest rate swap</span></li></ul>

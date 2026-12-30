@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Variation margin: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="The daily cash settlement of a derivative’s mark-to-market, owed whatever the physical position is worth.">
+<title>Variation margin: how it works, with an example | GroundLearn</title>
+<meta name="description" content="The regular, usually daily, payment that settles or collateralises the change in a derivative’s market value.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/variation-margin/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Variation margin: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="The daily cash settlement of a derivative’s mark-to-market, owed whatever the physical position is worth.">
+<meta property="og:title" content="Variation margin: how it works, with an example | GroundLearn">
+<meta property="og:description" content="The regular, usually daily, payment that settles or collateralises the change in a derivative’s market value.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/variation-margin/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Variation margin", "description": "The daily cash settlement of a derivative’s mark-to-market, owed whatever the physical position is worth.", "url": "https://groundlearn.com/otc/glossary/variation-margin/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Variation margin", "item": "https://groundlearn.com/otc/glossary/variation-margin/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Variation margin", "description": "The regular, usually daily, payment that settles or collateralises the change in a derivative’s market value.", "url": "https://groundlearn.com/otc/glossary/variation-margin/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Variation margin", "item": "https://groundlearn.com/otc/glossary/variation-margin/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Variation margin</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Variation margin</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
-<p>The daily cash settlement of a derivative’s mark-to-market, owed whatever the physical position is worth.</p>
+<p>The regular, usually daily, payment that settles or collateralises the change in a derivative’s market value.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Variation margin keeps a derivative’s gains and losses from building up. Each day the trade is valued, and the side that lost ground pays the other. If a counterparty fails, the most that is at risk is the move since the last payment.</p><p>Initial margin does a different job. It is an extra buffer to cover losses while a failed counterparty’s trades are being closed out.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A company has a cleared swap. The table shows its value at the end of each day, and what the company pays or receives:</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Day</th><th>Swap value</th><th>Cash flow that day</th></tr></thead><tbody><tr><td>1</td><td>−£1.2m</td><td>pays £1.2m</td></tr><tr><td>2</td><td>−£0.7m</td><td>receives £0.5m</td></tr><tr><td>3</td><td>£0.3m</td><td>receives £1.0m</td></tr></tbody></table></div><p>The three payments add up to +£0.3m, the final value of the swap. The company was never sure of that on day one, when it needed £1.2m in cash.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Variation margin follows the change in value since the last call, not the total value.</li>
+<li>A hedge can be sound and still drain cash. That was the problem at Metallgesellschaft in 1993 and for UK pension funds in 2022.</li>
+<li>Under the uncleared margin rules it applies to a much wider group of firms than initial margin does.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/nickel/">The LME nickel squeeze, 2022</a><span>A hedge that could not be delivered into</span></li></ul>

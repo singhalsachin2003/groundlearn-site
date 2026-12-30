@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Cost of carry: meaning in OTC derivatives | GroundLearn</title>
+<title>Cost of carry: formula and worked example | GroundLearn</title>
 <meta name="description" content="The storage, insurance and financing cost of holding a commodity until delivery, which shapes the forward price.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/cost-of-carry/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Cost of carry: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Cost of carry: formula and worked example | GroundLearn">
 <meta property="og:description" content="The storage, insurance and financing cost of holding a commodity until delivery, which shapes the forward price.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/cost-of-carry/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Cost of carry</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Cost of carry</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The storage, insurance and financing cost of holding a commodity until delivery, which shapes the forward price.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Someone who must deliver a commodity in six months can buy it today and store it. That costs money: interest on the purchase, plus storage and insurance. The forward price has to cover those costs, or nobody would hold the goods.</p><p>Holding some goods also brings a benefit, the convenience yield, because a refinery with crude in its tanks can keep running. Income such as dividends or coupons works the same way for financial assets. Benefits are taken off the carry.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A metal trades at $1,000 a tonne. Financing costs 5% a year and storage 1%. For six months, with simple interest:</p><div class="eq">Forward = 1,000 × (1 + (5% + 1%) × 0.5) = $1,030</div><p>If the market forward is only $1,010, the gap implies a convenience yield y, where 1,010 = 1,000 × (1 + (6% − y) × 0.5). That gives y = 4% a year.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Add the costs of holding and subtract the benefits. A dividend lowers the forward price.</li>
+<li>The formula sets an upper limit for commodities. When stocks are short, nobody can borrow the goods to push the price back up to it.</li>
+<li>Match the rate to the period: six months of a 6% annual cost is 3%.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/cmfwd/">Commodity Forward</a><span>Agree a price today for delivery later</span></li><li><a href="/otc/product/cryptobasis/">Cash and Carry Basis</a><span>Buy the asset, sell the future, collect the difference</span></li></ul>

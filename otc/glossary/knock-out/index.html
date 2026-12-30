@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Knock-out: meaning in OTC derivatives | GroundLearn</title>
+<title>Knock-out option: how the barrier works, with an example | GroundLearn</title>
 <meta name="description" content="A barrier option that ceases to exist if the underlying reaches the barrier level.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/knock-out/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Knock-out: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Knock-out option: how the barrier works, with an example | GroundLearn">
 <meta property="og:description" content="A barrier option that ceases to exist if the underlying reaches the barrier level.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/knock-out/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Knock-out</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Knock-out</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>A barrier option that ceases to exist if the underlying reaches the barrier level.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A knock-out option is a normal option with a tripwire. If the price of the underlying touches the barrier during its life, the option disappears, even if it would have paid off at expiry. Because it can vanish, it costs less than the ordinary version.</p><p>Barriers can sit above the current price (up-and-out) or below it (down-and-out). A knock-in is the opposite: it only comes to life when the barrier is touched.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take an up-and-out call with a strike of 100 and a barrier of 120. The spot price today is 100.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Price at expiry</th><th>Touched 120?</th><th>Payoff</th></tr></thead><tbody><tr><td>115</td><td>No</td><td>15</td></tr><tr><td>115</td><td>Yes</td><td>0</td></tr><tr><td>90</td><td>No</td><td>0</td></tr></tbody></table></div><p>The first two rows end at the same price, but only the first pays. The path matters, not just the finish. A knock-in with the same terms would pay 0, 15 and 0, and the two together equal an ordinary call.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Knock-out plus knock-in equals the ordinary option, if strike, barrier and expiry match and there is no rebate.</li>
+<li>Read how the barrier is watched. Continuous monitoring knocks out more often than a daily close.</li>
+<li>A hedge that knocks out leaves you unhedged just when the market has moved a long way.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/barrier/">Barrier Option</a><span>A vanilla that switches on or off at a level</span></li></ul>

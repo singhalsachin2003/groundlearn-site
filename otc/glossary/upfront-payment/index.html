@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Upfront payment: meaning in OTC derivatives | GroundLearn</title>
+<title>CDS upfront payment: formula and worked example | GroundLearn</title>
 <meta name="description" content="The lump sum exchanged at inception that reconciles the fixed coupon with the level the name actually trades at.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/upfront-payment/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Upfront payment: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="CDS upfront payment: formula and worked example | GroundLearn">
 <meta property="og:description" content="The lump sum exchanged at inception that reconciles the fixed coupon with the level the name actually trades at.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/upfront-payment/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Upfront payment</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Upfront payment</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The lump sum exchanged at inception that reconciles the fixed coupon with the level the name actually trades at.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Since 2009, standard credit default swaps have paid a fixed coupon, usually 100 or 500 basis points a year, whatever the name’s real spread. The upfront payment settles the difference on day one. It makes contracts on the same name easy to net and to close out.</p><p>If the market spread is above the coupon, the buyer is paying too little each year and so pays an amount upfront. If the spread is below the coupon, the seller pays the buyer.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A name trades at 180 basis points with a 100 basis point coupon. The risky annuity is 4.5 and the notional is $10m.</p><div class="eq">Upfront = (1.80% − 1.00%) × 4.5 × $10m = $360,000</div><p>The buyer pays that at the start, which is 3.6% of the notional, and then 1% a year. On top of this, the seller pays the buyer the coupon that has built up since the last payment date, because the buyer will pay the next coupon in full.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Check the direction: a spread above the coupon means the buyer pays.</li>
+<li>The upfront is a present value, so it uses the risky annuity, not the number of years.</li>
+<li>Buying a contract at an upfront does not make it dearer. It only moves the timing of the cost.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/cds/">Credit Default Swap</a><span>Insurance against a borrower defaulting</span></li></ul>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Vanna: meaning in OTC derivatives | GroundLearn</title>
+<title>Vanna: the option Greek explained, with an example | GroundLearn</title>
 <meta name="description" content="The cross sensitivity: how vega moves with the underlying, or delta with volatility.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/vanna/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Vanna: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Vanna: the option Greek explained, with an example | GroundLearn">
 <meta property="og:description" content="The cross sensitivity: how vega moves with the underlying, or delta with volatility.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/vanna/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Vanna</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Vanna</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The cross sensitivity: how vega moves with the underlying, or delta with volatility.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Delta tells you how much of the underlying to hold as a hedge. But delta itself changes when volatility changes, and vanna measures by how much. The same number also says how vega changes when the underlying moves, because the two effects are mathematically equal.</p><p>It matters most for options away from the money. When a market falls and volatility jumps at the same time, vanna means that both hedges are wrong at once.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take a six-month call with a strike of 110 on a share at 100, with zero interest rates.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Volatility</th><th>Delta</th></tr></thead><tbody><tr><td>20%</td><td>0.2732</td></tr><tr><td>21%</td><td>0.2852</td></tr></tbody></table></div><p>One volatility point adds about 0.012 to delta. A desk that is long 100,000 of these calls and hedged with shares would need to sell about 1,197 more shares, although the share price has not moved. Seen from the other side, if the share rises from 100 to 101, vega goes from 0.235 to 0.247 per point.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Vanna is positive for a long call above the forward price, and negative for one well below it.</li>
+<li>It is near zero for at-the-money options and largest some way out on either side.</li>
+<li>Risk reversals carry a lot of vanna, which is why desks use them to hedge it.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/vega/">Vega and the Volatility Surface</a><span>What a book loses when volatility reprices</span></li></ul>

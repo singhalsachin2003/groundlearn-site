@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>OIS discounting: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the…">
+<title>OIS discounting: why it replaced LIBOR, with an example | GroundLearn</title>
+<meta name="description" content="Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the property a…">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/ois-discounting/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="OIS discounting: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the…">
+<meta property="og:title" content="OIS discounting: why it replaced LIBOR, with an example | GroundLearn">
+<meta property="og:description" content="Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the property a…">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/ois-discounting/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "OIS discounting", "description": "Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the…", "url": "https://groundlearn.com/otc/glossary/ois-discounting/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "OIS discounting", "item": "https://groundlearn.com/otc/glossary/ois-discounting/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "OIS discounting", "description": "Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the property a discount curve needs.", "url": "https://groundlearn.com/otc/glossary/ois-discounting/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "OIS discounting", "item": "https://groundlearn.com/otc/glossary/ois-discounting/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / OIS discounting</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>OIS discounting</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>Discounting off a curve built from overnight index swaps, adopted after 2008 because an overnight rate carries negligible term credit risk, the property a discount curve needs.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>The value of a future payment depends on the rate used to discount it. For a trade backed by cash collateral, the right rate is the one earned on that collateral, which is normally an overnight rate. The curve for that comes from overnight index swaps, or OIS.</p><p>Before 2008, dealers discounted at LIBOR and the difference was tiny. When the gap between LIBOR and OIS jumped during the crisis, the old method gave the wrong value for collateralised trades. Major clearing houses moved to OIS, and later to SOFR and €STR.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A payment of £1,000,000 is due in two years. Compare a 4.00% overnight rate with a 4.50% bank funding rate:</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Discount rate</th><th>Value today</th></tr></thead><tbody><tr><td>4.00% (OIS)</td><td>£924,556</td></tr><tr><td>4.50%</td><td>£915,730</td></tr><tr><td>Difference</td><td>£8,826</td></tr></tbody></table></div><p>Two dealers using different curves would disagree by that much on a single payment, and would argue about collateral every day.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Discounting and forecasting are separate steps. A swap can take its payments from one curve and its discount factors from another.</li>
+<li>OIS suits trades with full cash collateral. Without collateral, funding cost matters too, which is where FVA comes in.</li>
+<li>The collateral currency matters: euro cash collateral points to a €STR-based curve.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/marking/">Valuation and Marking</a><span>What a trade is worth, and which curve says so</span></li></ul>

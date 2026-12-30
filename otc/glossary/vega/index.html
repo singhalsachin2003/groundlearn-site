@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Vega: meaning in OTC derivatives | GroundLearn</title>
+<title>Vega: the option Greek explained, with an example | GroundLearn</title>
 <meta name="description" content="How much the option’s value moves when implied volatility changes by one point.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/vega/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Vega: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Vega: the option Greek explained, with an example | GroundLearn">
 <meta property="og:description" content="How much the option’s value moves when implied volatility changes by one point.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/vega/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Vega</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Vega</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>How much the option’s value moves when implied volatility changes by one point.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>An option is worth more when the market expects bigger moves, because the holder shares in the gains and not in the losses. Vega puts a number on it: the change in the option’s value for a one-point rise in implied volatility, such as from 20% to 21%.</p><p>Vega is largest at the money and for long-dated options. Buyers of calls and puts are both long vega, and sellers are short.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A one-year at-the-money call on a share at 100, with 20% volatility and zero interest rates, is worth 7.966. At 21% it is worth 8.362.</p><div class="eq">Vega = 8.362 − 7.966 = 0.397 per point</div><p>On 10,000 options that is about 3,970 for each volatility point. If implied volatility drops by five points after an earnings report, the holder loses about 19,848, even if the share price has not moved.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Vega is for implied volatility. Realised volatility reaches the option through gamma.</li>
+<li>Vega is quoted per point (1%), not per 100%. The raw formula has to be divided by 100.</li>
+<li>Adding vegas across expiries can mislead, because short-dated volatility moves much more than long-dated.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/eqopt/">OTC Equity Option</a><span>A custom, bilaterally negotiated option</span></li><li><a href="/otc/product/vega/">Vega and the Volatility Surface</a><span>What a book loses when volatility reprices</span></li></ul>

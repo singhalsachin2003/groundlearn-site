@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Day count convention: meaning in OTC derivatives | GroundLearn</title>
+<title>Day count conventions: ACT/360, ACT/365, 30/360 | GroundLearn</title>
 <meta name="description" content="The rule converting an annual rate into the fraction actually owed for a period, such as ACT/360.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/day-count-convention/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Day count convention: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Day count conventions: ACT/360, ACT/365, 30/360 | GroundLearn">
 <meta property="og:description" content="The rule converting an annual rate into the fraction actually owed for a period, such as ACT/360.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/day-count-convention/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Day count convention</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Day count convention</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The rule converting an annual rate into the fraction actually owed for a period, such as ACT/360.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>An interest rate is quoted per year, but payments cover part of a year. The day count convention says how to turn the dates into a fraction. The top of the fraction counts the days in the period, and the bottom is the length of the year.</p><p>Dollar and euro money markets use ACT/360, sterling uses ACT/365, and many corporate bonds use 30/360, which treats every month as 30 days.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take $10m at 5% from 15 January to 15 July 2027. That is 181 actual days, or six 30-day months.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Convention</th><th>Fraction</th><th>Interest</th></tr></thead><tbody><tr><td>ACT/360</td><td>181/360</td><td>$251,388.89</td></tr><tr><td>ACT/365</td><td>181/365</td><td>$247,945.21</td></tr><tr><td>30/360</td><td>180/360</td><td>$250,000.00</td></tr></tbody></table></div><p>The same rate gives payments that differ by up to $3,443.68.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>The two legs of one swap often use different conventions. Check each leg.</li>
+<li>5% on ACT/360 is really 5.07% on ACT/365, because 365 ÷ 360 is 1.0139.</li>
+<li>Count the first day or the last day, but not both.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/irs/">Interest Rate Swap</a><span>Trade fixed for floating payments</span></li></ul>

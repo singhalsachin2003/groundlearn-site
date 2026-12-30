@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Key rate DV01: meaning in OTC derivatives | GroundLearn</title>
+<title>Key rate DV01: meaning, curve risk and worked example | GroundLearn</title>
 <meta name="description" content="Risk reported bucket by bucket along the curve, rather than as one parallel-shift number.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/key-rate-dv01/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Key rate DV01: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Key rate DV01: meaning, curve risk and worked example | GroundLearn">
 <meta property="og:description" content="Risk reported bucket by bucket along the curve, rather than as one parallel-shift number.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/key-rate-dv01/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Key rate DV01</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Key rate DV01</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>Risk reported bucket by bucket along the curve, rather than as one parallel-shift number.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A single DV01 says what happens if every yield moves by the same amount. Real curves twist: short rates can fall while long rates rise. Key rate DV01 splits the risk by maturity, showing the effect of a one basis point move at each point while the others stay still.</p><p>The key rate figures add up to roughly the total DV01. Desks use them to choose hedges, matching the two-year risk with a two-year swap and the ten-year risk with a ten-year swap.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A swap book has these losses for a one basis point rise at each point:</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Point</th><th>Key rate DV01</th><th>Curve move</th><th>Loss</th></tr></thead><tbody><tr><td>2-year</td><td>£4,000</td><td>−10 bp</td><td>−£40,000</td></tr><tr><td>5-year</td><td>−£9,000</td><td>0 bp</td><td>£0</td></tr><tr><td>10-year</td><td>£5,000</td><td>+10 bp</td><td>£50,000</td></tr><tr><td>Total</td><td>£0</td><td></td><td>£10,000</td></tr></tbody></table></div><p>Total DV01 is zero, so the book looks hedged. Yet when the curve steepens by 20 basis points it loses £10,000.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>A total DV01 of zero does not mean there is no rate risk. It only covers parallel moves.</li>
+<li>Agree the sign first. Here a positive number is a loss when rates rise.</li>
+<li>The choice of points matters. Risk at seven years is shared between the five-year and ten-year points.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/dv01/">DV01 and Rate Risk</a><span>What one basis point is worth</span></li></ul>
