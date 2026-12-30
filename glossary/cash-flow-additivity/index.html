@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Cash flow additivity: definition, formula and exam angle | GroundLearn</title>
-<meta name="description" content="Cash flow additivity explained for CFA candidates: The principle that the value of a set of cash flows equals the sum of the values of its parts, so two…">
+<title>Cash Flow Additivity Principle: Meaning and Examples | GroundLearn</title>
+<meta name="description" content="The cash flow additivity principle explained, with two worked examples: comparing two sets of cash flows, and finding an implied forward rate.">
 <link rel="canonical" href="https://groundlearn.com/glossary/cash-flow-additivity/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -15,8 +14,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Cash flow additivity: definition, formula and exam angle | GroundLearn">
-<meta property="og:description" content="Cash flow additivity explained for CFA candidates: The principle that the value of a set of cash flows equals the sum of the values of its parts, so two…">
+<meta property="og:title" content="Cash Flow Additivity Principle: Meaning and Examples | GroundLearn">
+<meta property="og:description" content="The cash flow additivity principle explained, with two worked examples: comparing two sets of cash flows, and finding an implied forward rate.">
 <meta property="og:url" content="https://groundlearn.com/glossary/cash-flow-additivity/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,6 +25,7 @@
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,6 +50,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Cash flow additivity</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Cash flow additivity</h1>
 <p class="lede">A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -59,6 +60,21 @@
 <h2>What it means</h2>
 <p>The principle that the value of a set of cash flows equals the sum of the values of its parts, so two ways of reaching the same future cash flow must cost the same today.</p>
 <div class="eq">(1 + S₂)² = (1 + S₁)(1 + F₁,₁)</div>
+</section>
+<section class="blk">
+<h2>Example 1: comparing two sets of cash flows</h2>
+<p>Choice A pays 100 in one year and 100 in two years. Choice B pays nothing in one year and 215 in two years. The discount rate is 10%.</p>
+<p>Take A away from B, one date at a time. That leaves −100 in year one and +115 in year two. The present value of the difference is −100 ÷ 1.10 + 115 ÷ 1.21 = +4.13, so B is worth 4.13 more.</p>
+<p>Valuing each one separately gives the same answer: B is worth 177.69 and A is worth 173.55. The two gaps agree, to rounding, because present values add up.</p>
+</section>
+<section class="blk">
+<h2>Example 2: an implied forward rate</h2>
+<p>The one-year spot rate is 4% and the two-year spot rate is 5%. Investing 100 for two years gives 100 × 1.05² = 110.25. Investing for one year and then reinvesting must give the same amount, or there would be a free profit.</p>
+<p>So 104 × (1 + F) = 110.25, and the forward rate F is 6.01%.</p>
+</section>
+<section class="blk">
+<h2>Where else it is used</h2>
+<ul class="tick"><li><strong>Forward exchange rates:</strong> investing at home must match converting, investing abroad and converting back.</li><li><strong>Options:</strong> a mix of shares and borrowing with the same payoff as the option must cost the same as the option.</li><li><strong>Bonds:</strong> a coupon bond is worth the sum of its coupons and principal, each valued at its own spot rate.</li></ul>
 </section>
 <section class="blk">
 <h2>The exam angle</h2>
