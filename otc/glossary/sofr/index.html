@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>SOFR: meaning in OTC derivatives | GroundLearn</title>
+<title>SOFR: how it is compounded, with a worked example | GroundLearn</title>
 <meta name="description" content="The Secured Overnight Financing Rate, an overnight rate derived from US Treasury repo transactions and published by the New York Fed.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/sofr/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="SOFR: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="SOFR: how it is compounded, with a worked example | GroundLearn">
 <meta property="og:description" content="The Secured Overnight Financing Rate, an overnight rate derived from US Treasury repo transactions and published by the New York Fed.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/sofr/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / SOFR</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>SOFR</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The Secured Overnight Financing Rate, an overnight rate derived from US Treasury repo transactions and published by the New York Fed.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>SOFR measures the cost of borrowing cash overnight against US Treasuries. It replaced dollar LIBOR, whose main settings ended in June 2023. SOFR comes from actual repo trades, more than a trillion dollars a day, rather than from banks’ estimates.</p><p>Because it is an overnight rate, a three-month payment is found by compounding each day’s rate over the period. The final figure is known only at the end, so this is called compounding in arrears.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>Take a five-day period. SOFR is 5.30% on Thursday, 5.32% on Friday (which covers three days, to Monday) and 5.31% on Monday.</p><div class="eq">(1 + 5.30%/360) × (1 + 5.32% × 3/360) × (1 + 5.31%/360) − 1 = 0.07382%</div><p>As an annual rate that is 5.315%. On $50m, the interest for the five days is $36,910.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Friday’s rate applies for three days. Forgetting the weekend is a common slip.</li>
+<li>SOFR is secured and almost free of credit risk. LIBOR was not, so a fixed spread was added when old contracts moved across.</li>
+<li>Term SOFR is a separate rate, set at the start of the period.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/basisswap/">Basis Swap</a><span>Swap one floating index for another</span></li></ul>

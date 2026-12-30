@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Potential future exposure: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="The add-on for possible growth in exposure, scaled by a multiplier that credits excess collateral.">
+<title>Potential future exposure (PFE): formula and example | GroundLearn</title>
+<meta name="description" content="A high-percentile estimate of how much a counterparty could owe you at a future date. In SA-CCR it is the add-on to current exposure.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/potential-future-exposure/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Potential future exposure: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="The add-on for possible growth in exposure, scaled by a multiplier that credits excess collateral.">
+<meta property="og:title" content="Potential future exposure (PFE): formula and example | GroundLearn">
+<meta property="og:description" content="A high-percentile estimate of how much a counterparty could owe you at a future date. In SA-CCR it is the add-on to current exposure.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/potential-future-exposure/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Potential future exposure", "description": "The add-on for possible growth in exposure, scaled by a multiplier that credits excess collateral.", "url": "https://groundlearn.com/otc/glossary/potential-future-exposure/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Potential future exposure", "item": "https://groundlearn.com/otc/glossary/potential-future-exposure/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Potential future exposure", "description": "A high-percentile estimate of how much a counterparty could owe you at a future date. In SA-CCR it is the add-on to current exposure.", "url": "https://groundlearn.com/otc/glossary/potential-future-exposure/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Potential future exposure", "item": "https://groundlearn.com/otc/glossary/potential-future-exposure/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Potential future exposure</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Potential future exposure</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
-<p>The add-on for possible growth in exposure, scaled by a multiplier that credits excess collateral.</p>
+<p>A high-percentile estimate of how much a counterparty could owe you at a future date. In SA-CCR it is the add-on to current exposure.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A swap may be worth nothing to you today and a great deal in two years. If the counterparty fails then, that value is what you lose. Potential future exposure estimates how large it could get, at a chosen confidence level such as 95%.</p><p>Banks use it to set credit limits. In the SA-CCR capital rules, PFE has a narrower meaning: an add-on to today’s replacement cost, set by formula.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A trade is worth £2m today. Its value in one year is assumed to follow a normal distribution with a mean of £2m and a standard deviation of £5m. At 95%, the multiplier is 1.645.</p><div class="eq">PFE = £2m + 1.645 × £5m = £10.2m</div><p>Expected exposure is lower, at about £3.2m. It is the average of the outcomes where the trade is worth something to you, with the others counted as zero. That is the figure used to price CVA.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>PFE looks at gains, not losses. You are exposed when the trade is in your favour.</li>
+<li>It is a percentile, not a maximum. At 95%, one case in twenty is worse.</li>
+<li>For an interest rate swap it rises and then falls, because fewer payments remain. For a cross-currency swap it keeps growing until the final exchange.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/saccr/">SA-CCR and CVA Capital</a><span>The capital a bank holds against its counterparties</span></li></ul>

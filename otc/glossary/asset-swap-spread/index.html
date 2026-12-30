@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Asset swap spread: meaning in OTC derivatives | GroundLearn</title>
+<title>Asset swap spread: formula and worked example | GroundLearn</title>
 <meta name="description" content="The running spread over the floating benchmark the package pays, and the cash market’s measure of the issuer’s credit risk.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/asset-swap-spread/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Asset swap spread: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Asset swap spread: formula and worked example | GroundLearn">
 <meta property="og:description" content="The running spread over the floating benchmark the package pays, and the cash market’s measure of the issuer’s credit risk.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/asset-swap-spread/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Asset swap spread</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Asset swap spread</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The running spread over the floating benchmark the package pays, and the cash market’s measure of the issuer’s credit risk.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>An asset swap joins a fixed-rate bond with an interest rate swap. The investor passes the bond’s coupons to a dealer and receives a floating rate plus a spread. What is left is mainly the issuer’s credit risk, and the spread is the pay for taking it.</p><p>In a par asset swap, the investor pays 100 for the package whatever the bond costs. If the bond trades below 100, the difference is paid back through a higher spread.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A five-year bond has a 4.00% annual coupon and trades at 96. The five-year swap rate is 3.50%, and the swap annuity is 4.515.</p><div class="eq">Spread = (4.00% − 3.50%) + (100 − 96)% ÷ 4.515 = 1.39%</div><p>So the investor earns the floating rate plus about 139 basis points: 50 from the coupon and 89 from the discount.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>If the bond defaults, the swap carries on. The investor still owes the fixed payments and bears its mark-to-market.</li>
+<li>It differs from the Z-spread, which is added to the discount curve instead of paid as a coupon. The two move apart when a bond is far from par.</li>
+<li>Spread the price discount over the annuity, not over the number of years.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/assetswap/">Asset Swap</a><span>Turn a fixed-rate bond into a floating one</span></li></ul>

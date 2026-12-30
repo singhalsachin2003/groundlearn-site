@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>CS01: meaning in OTC derivatives | GroundLearn</title>
+<title>CS01: formula, worked example and hedging | GroundLearn</title>
 <meta name="description" content="The change in value for a one basis point widening in the credit spread.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/cs01/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="CS01: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="CS01: formula, worked example and hedging | GroundLearn">
 <meta property="og:description" content="The change in value for a one basis point widening in the credit spread.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/cs01/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / CS01</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>CS01</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>The change in value for a one basis point widening in the credit spread.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>CS01 does for credit spreads what DV01 does for interest rates. It is the change in value when the spread widens by one basis point. A protection buyer gains when spreads widen, and a protection seller loses.</p><p>For a CDS near its coupon it is close to notional × risky annuity × 0.0001. The risky annuity is the present value of paying one unit a year until maturity or default, whichever comes first.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>An investor buys $10m of five-year protection with a risky annuity of 4.5.</p><div class="eq">CS01 = $10,000,000 × 4.5 × 0.0001 = $4,500 per basis point</div><p>If the spread widens by 20 basis points, the position gains about 20 × 4,500 = $90,000. For a large move the true gain is a little smaller, because the risky annuity shrinks as default becomes more likely.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>CS01 covers small spread moves. It says nothing about the loss on a sudden default, which is jump-to-default risk.</li>
+<li>Matching CS01 across different maturities leaves default risk open, because the notionals differ.</li>
+<li>State the sign convention. Some desks quote the seller’s loss as a positive number.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/cs01/">CS01 and Jump to Default</a><span>Spread risk and default risk are not the same number</span></li></ul>

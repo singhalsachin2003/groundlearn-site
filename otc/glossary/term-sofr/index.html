@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Term SOFR: meaning in OTC derivatives | GroundLearn</title>
+<title>Term SOFR: how it differs from SOFR, with an example | GroundLearn</title>
 <meta name="description" content="A forward-looking rate for a period such as three months, derived from SOFR derivatives and therefore known at the start of the period.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/term-sofr/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Term SOFR: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Term SOFR: how it differs from SOFR, with an example | GroundLearn">
 <meta property="og:description" content="A forward-looking rate for a period such as three months, derived from SOFR derivatives and therefore known at the start of the period.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/term-sofr/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Term SOFR</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Term SOFR</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>A forward-looking rate for a period such as three months, derived from SOFR derivatives and therefore known at the start of the period.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>Many borrowers want to know their interest bill at the start of a period, not at the end. Term SOFR gives them that. CME Group publishes it for one, three, six and twelve months, using the prices of SOFR futures to estimate the average overnight rate over the period.</p><p>It is mostly used in business loans. The US industry group that led the move away from LIBOR advised against using it widely in derivatives, so most swaps between dealers use SOFR compounded in arrears.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>A company borrows $50m for a 92-day quarter, with three-month Term SOFR at 5.30%.</p><div class="eq">Interest = $50m × 5.30% × 92/360 = $677,222</div><p>The amount is fixed on day one. If overnight rates are cut and the compounded average turns out to be 5.10%, a loan in arrears would cost $651,667, which is $25,556 less. If rates rise, Term SOFR is the cheaper of the two.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Term SOFR is a market estimate of future overnight rates, not a rate at which anyone lends for three months.</li>
+<li>Hedging a Term SOFR loan with a standard SOFR swap leaves a small mismatch, called basis risk.</li>
+<li>It carries no bank credit risk, so it is not a like-for-like copy of three-month LIBOR.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/basisswap/">Basis Swap</a><span>Swap one floating index for another</span></li></ul>

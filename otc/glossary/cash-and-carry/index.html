@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Cash and carry: meaning in OTC derivatives | GroundLearn</title>
+<title>Cash and carry trade: how it works, with an example | GroundLearn</title>
 <meta name="description" content="Buying the underlying and selling the future against it to capture the basis until expiry.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/cash-and-carry/">
 <meta name="theme-color" content="#16201B">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Cash and carry: meaning in OTC derivatives | GroundLearn">
+<meta property="og:title" content="Cash and carry trade: how it works, with an example | GroundLearn">
 <meta property="og:description" content="Buying the underlying and selling the future against it to capture the basis until expiry.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/cash-and-carry/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
@@ -50,15 +50,34 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Cash and carry</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Cash and carry</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
 <p>Buying the underlying and selling the future against it to capture the basis until expiry.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>If a future is priced above the cost of buying the asset and holding it, a trader can lock in the difference. They borrow cash, buy the asset, sell the future, and deliver the asset at expiry. The price of the asset in between no longer matters.</p><p>The trade is judged by its implied repo rate: the return earned by buying the asset and selling the future. If that is above the trader’s funding cost, the trade pays.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>An asset trades at 100 and its three-month future at 102. Funding costs 5% a year and there is no income.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Step</th><th>Per unit</th></tr></thead><tbody><tr><td>Sell at the futures price</td><td>102.00</td></tr><tr><td>Pay for the asset today</td><td>−100.00</td></tr><tr><td>Three months of funding</td><td>−1.25</td></tr><tr><td>Locked-in profit</td><td>0.75</td></tr></tbody></table></div><p>On 10,000 units that is 7,500. The implied repo rate is 2 ÷ 100 × 4 = 8% a year, against 5% paid for funding.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>The profit is locked in only at expiry. Before then the future is margined daily, and a rising price means cash calls.</li>
+<li>Storage, custody and bid-offer costs all come out of the basis.</li>
+<li>The reverse trade, selling the asset and buying the future, needs the asset to be available to borrow.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/cryptobasis/">Cash and Carry Basis</a><span>Buy the asset, sell the future, collect the difference</span></li></ul>

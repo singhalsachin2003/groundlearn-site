@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Contango: meaning in OTC derivatives | GroundLearn</title>
-<meta name="description" content="The opposite shape, where distant prices exceed nearby ones, and a long roll earns rather than costs.">
+<title>Contango: meaning, roll cost and worked example | GroundLearn</title>
+<meta name="description" content="A futures or forward curve where distant prices are higher than nearby ones, so that rolling a long position costs money.">
 <link rel="canonical" href="https://groundlearn.com/otc/glossary/contango/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Contango: meaning in OTC derivatives | GroundLearn">
-<meta property="og:description" content="The opposite shape, where distant prices exceed nearby ones, and a long roll earns rather than costs.">
+<meta property="og:title" content="Contango: meaning, roll cost and worked example | GroundLearn">
+<meta property="og:description" content="A futures or forward curve where distant prices are higher than nearby ones, so that rolling a long position costs money.">
 <meta property="og:url" content="https://groundlearn.com/otc/glossary/contango/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Contango", "description": "The opposite shape, where distant prices exceed nearby ones, and a long roll earns rather than costs.", "url": "https://groundlearn.com/otc/glossary/contango/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Contango", "item": "https://groundlearn.com/otc/glossary/contango/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "DefinedTerm", "name": "Contango", "description": "A futures or forward curve where distant prices are higher than nearby ones, so that rolling a long position costs money.", "url": "https://groundlearn.com/otc/glossary/contango/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "OTC derivatives glossary", "url": "https://groundlearn.com/otc/glossary/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GroundLearn", "item": "https://groundlearn.com/"}, {"@type": "ListItem", "position": 2, "name": "OTC derivatives", "item": "https://groundlearn.com/otc/"}, {"@type": "ListItem", "position": 3, "name": "Glossary", "item": "https://groundlearn.com/otc/glossary/"}, {"@type": "ListItem", "position": 4, "name": "Contango", "item": "https://groundlearn.com/otc/glossary/contango/"}]}]}
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
@@ -50,22 +50,41 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/otc/">OTC derivatives</a> / <a href="/otc/glossary/">Glossary</a> / Contango</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Contango</h1>
-<p class="lede">An OTC derivatives term, defined in plain English and linked to the products where it comes up.</p>
+<p class="lede">An OTC derivatives term in plain English, with a worked example and the mistakes to avoid.</p>
 </div></div>
 <div class="wrap" style="max-width:860px">
 <section class="blk">
 <h2>What it means</h2>
-<p>The opposite shape, where distant prices exceed nearby ones, and a long roll earns rather than costs.</p>
+<p>A futures or forward curve where distant prices are higher than nearby ones, so that rolling a long position costs money.</p>
 </section>
+<!-- expanded -->
+<section class="blk">
+<h2>How it works</h2>
+<p>A curve in contango slopes upwards: the longer the delivery date, the higher the price. For a commodity that is easy to store, the usual reason is the cost of holding it, because a seller who delivers later has paid for storage, insurance and financing in the meantime.</p><p>The slope matters most to anyone who holds futures without wanting delivery. To stay invested they sell the expiring contract and buy a dearer one, which then drifts down towards spot as it nears expiry.</p>
+</section>
+<section class="blk">
+<h2>A worked example</h2>
+<p>The front oil contract trades at $70.00 and the next month at $70.60. An investor holds 10 contracts of 1,000 barrels and rolls every month. If spot and the shape of the curve do not change, each new contract falls from 70.60 to 70.00 while it is held:</p><div class="eq">Monthly roll cost = 0.60 × 10,000 barrels = $6,000</div><p>That is 0.86% a month, or about 10.3% a year, lost with no move in the oil price.</p>
+</section>
+<section class="blk">
+<h2>Common mistakes</h2>
+<ul class="tick">
+<li>Contango costs a long position that is rolled, and helps a short one. Backwardation does the reverse.</li>
+<li>The loss does not appear on the day of the roll. It builds up as the new contract converges to spot.</li>
+<li>Contango is not a forecast that prices will rise. It mostly reflects carrying costs.</li>
+</ul>
+</section>
+<!-- /expanded -->
 <section class="blk">
 <h2>Where it comes up</h2>
 <ul class="rel"><li><a href="/otc/product/metallges/">Metallgesellschaft, 1993</a><span>The right hedge, on the wrong clock</span></li></ul>
 </section>
 <section class="blk">
 <h2>Related terms</h2>
-<ul class="rel"><li><a href="/otc/glossary/stack-and-roll/">Stack and roll</a><span>Holding the whole hedge in nearby contracts and rolling it forward, because distant months are not liquid enough.</span></li><li><a href="/otc/glossary/backwardation/">Backwardation</a><span>A curve where nearby prices exceed distant ones, which makes rolling a long position cost money.</span></li><li><a href="/otc/glossary/maturity-mismatch/">Maturity mismatch</a><span>A hedge whose settlement dates differ from the exposure’s, leaving a funding gap even when the economics offset.</span></li><li><a href="/otc/glossary/roll-yield/">Roll yield</a><span>The gain or loss from replacing an expiring contract with a later one, which accumulates every month.</span></li><li><a href="/otc/glossary/liquidation-decision/">Liquidation decision</a><span>The choice to close a hedge, which converts an unrealised offset into a realised loss.</span></li></ul>
+<ul class="rel"><li><a href="/otc/glossary/stack-and-roll/">Stack and roll</a><span>Holding the whole hedge in nearby contracts and rolling it forward, because distant months are not liquid enough.</span></li><li><a href="/otc/glossary/backwardation/">Backwardation</a><span>A curve where nearby prices exceed distant ones, which makes rolling a long position earn money.</span></li><li><a href="/otc/glossary/maturity-mismatch/">Maturity mismatch</a><span>A hedge whose settlement dates differ from the exposure’s, leaving a funding gap even when the economics offset.</span></li><li><a href="/otc/glossary/roll-yield/">Roll yield</a><span>The gain or loss from replacing an expiring contract with a later one, which accumulates every month.</span></li><li><a href="/otc/glossary/liquidation-decision/">Liquidation decision</a><span>The choice to close a hedge, which converts an unrealised offset into a realised loss.</span></li></ul>
 </section>
 <p class="note">Educational content only. Nothing here is financial advice, an offer to trade, or a recommendation to buy or sell any instrument.</p>
 <div class="cta">
