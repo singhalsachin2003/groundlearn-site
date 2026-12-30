@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Capital market line (CML): definition | GroundLearn</title>
-<meta name="description" content="Capital market line explained for CFA candidates: The capital allocation line that runs from the risk-free asset to the market portfolio, the steepest…">
+<title>Capital Market Line (CML): Formula, Example and CML vs SML | GroundLearn</title>
+<meta name="description" content="The capital market line runs from the risk-free rate through the market portfolio. The CML formula, a worked example, and how it differs from the SML and CAL.">
 <link rel="canonical" href="https://groundlearn.com/glossary/capital-market-line/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -15,8 +14,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Capital market line (CML): definition | GroundLearn">
-<meta property="og:description" content="Capital market line explained for CFA candidates: The capital allocation line that runs from the risk-free asset to the market portfolio, the steepest…">
+<meta property="og:title" content="Capital Market Line (CML): Formula, Example and CML vs SML | GroundLearn">
+<meta property="og:description" content="The capital market line runs from the risk-free rate through the market portfolio. The CML formula, a worked example, and how it differs from the SML and CAL.">
 <meta property="og:url" content="https://groundlearn.com/glossary/capital-market-line/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,6 +25,7 @@
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,6 +50,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Capital market line</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Capital market line (CML)</h1>
 <p class="lede">Also called CML. A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -59,6 +60,17 @@
 <h2>What it means</h2>
 <p>The capital allocation line that runs from the risk-free asset to the market portfolio, the steepest available. Every efficient combination of the risk-free asset and risky assets lies on it.</p>
 <div class="eq">E(Rₚ) = R_f + [(E(R_m) − R_f) ÷ σ_m] × σₚ</div>
+</section>
+<section class="blk">
+<h2>Worked example</h2>
+<p>The risk-free rate is 3%, and the market has an expected return of 9% and a standard deviation of 15%. The slope of the CML is (9% − 3%) ÷ 15% = 0.40.</p>
+<p>An efficient portfolio with a standard deviation of 10% should therefore return 3% + 0.40 × 10% = 7%. It holds 10 ÷ 15, or two thirds, in the market portfolio and one third in the risk-free asset.</p>
+<p>A single share with the same 10% standard deviation would not be priced this way. Part of its risk can be diversified away, so its required return depends on its beta, through the SML.</p>
+</section>
+<section class="blk">
+<h2>CAL, CML and SML compared</h2>
+<div class="tblwrap"><table class="dt fit"><thead><tr><th></th><th>CAL</th><th>CML</th><th>SML</th></tr></thead><tbody><tr><td>Risky asset used</td><td>Any risky portfolio</td><td>The market portfolio</td><td>Any asset or portfolio</td></tr><tr><td>Risk on the x-axis</td><td>Standard deviation</td><td>Standard deviation</td><td>Beta</td></tr><tr><td>Slope</td><td>Sharpe ratio of that portfolio</td><td>Sharpe ratio of the market</td><td>Market risk premium</td></tr><tr><td>What lies on it</td><td>Mixes of that portfolio and the risk-free asset</td><td>Efficient portfolios only</td><td>Every fairly priced asset</td></tr></tbody></table></div>
+<p>The CML is one particular CAL: the one drawn through the market portfolio. The SML is a different picture, the graph of the <a href="/glossary/capm/">CAPM</a>.</p>
 </section>
 <section class="blk">
 <h2>The exam angle</h2>

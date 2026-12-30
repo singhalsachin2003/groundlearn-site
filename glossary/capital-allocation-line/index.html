@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' https:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https:; connect-src https:; frame-src https:; fenced-frame-src https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Capital allocation line (CAL): definition and exam angle | GroundLearn</title>
-<meta name="description" content="Capital allocation line explained for CFA candidates: The set of risk-return combinations available by mixing a risky portfolio with the risk-free asset.">
+<title>Capital Allocation Line (CAL): Formula, Slope, CAL vs CML | GroundLearn</title>
+<meta name="description" content="The capital allocation line shows every mix of a risky portfolio and the risk-free asset. The formula, what the slope means, a worked example, and CAL vs CML.">
 <link rel="canonical" href="https://groundlearn.com/glossary/capital-allocation-line/">
 <meta name="theme-color" content="#16201B">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
@@ -15,8 +14,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GroundLearn">
-<meta property="og:title" content="Capital allocation line (CAL): definition and exam angle | GroundLearn">
-<meta property="og:description" content="Capital allocation line explained for CFA candidates: The set of risk-return combinations available by mixing a risky portfolio with the risk-free asset.">
+<meta property="og:title" content="Capital Allocation Line (CAL): Formula, Slope, CAL vs CML | GroundLearn">
+<meta property="og:description" content="The capital allocation line shows every mix of a risky portfolio and the risk-free asset. The formula, what the slope means, a worked example, and CAL vs CML.">
 <meta property="og:url" content="https://groundlearn.com/glossary/capital-allocation-line/">
 <meta property="og:image" content="https://groundlearn.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,6 +25,7 @@
 </script>
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/learn.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4560268294594538" crossorigin="anonymous"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,6 +50,7 @@
 <main id="main">
 <div class="page"><div class="wrap">
 <p class="crumbs"><a href="/">GroundLearn</a> / <a href="/glossary/">Glossary</a> / Capital allocation line</p>
+<p class="meta"><span class="sp">By GroundLearn</span> <span class="sp">Updated 30 December 2026</span></p>
 
 <h1>Capital allocation line (CAL)</h1>
 <p class="lede">Also called CAL. A CFA term, defined in plain English with the distinction examiners test.</p>
@@ -58,6 +59,22 @@
 <section class="blk">
 <h2>What it means</h2>
 <p>The set of risk-return combinations available by mixing a risky portfolio with the risk-free asset.</p>
+</section>
+<section class="blk">
+<h2>The formula and the slope</h2>
+<div class="eq">E(R_c) = R_f + [(E(R_p) − R_f) ÷ σ_p] × σ_c</div>
+<p>R_c is the combined portfolio, R_p the risky portfolio and R_f the risk-free rate. The line starts at the risk-free rate, where risk is zero. Its slope, the part in square brackets, is the <a href="/glossary/sharpe-ratio/">Sharpe ratio</a>: the extra return you get for each extra unit of risk.</p>
+</section>
+<section class="blk">
+<h2>Worked example</h2>
+<p>A risky portfolio has an expected return of 11% and a standard deviation of 20%. The risk-free rate is 3%. The slope of the CAL is (11% − 3%) ÷ 20% = 0.40.</p>
+<p>Put 60% in the risky portfolio and 40% in the risk-free asset. The standard deviation is 0.60 × 20% = 12%, and the expected return is 3% + 0.40 × 12% = 7.8%. Checking it as a weighted average gives the same answer: 0.60 × 11% + 0.40 × 3% = 7.8%.</p>
+<p>An investor who borrows at the risk-free rate and puts 150% in the risky portfolio is further up the same line: 30% standard deviation and 15% expected return.</p>
+</section>
+<section class="blk">
+<h2>CAL, CML and SML compared</h2>
+<div class="tblwrap"><table class="dt fit"><thead><tr><th></th><th>CAL</th><th>CML</th><th>SML</th></tr></thead><tbody><tr><td>Risky asset used</td><td>Any risky portfolio</td><td>The market portfolio</td><td>Any asset or portfolio</td></tr><tr><td>Risk on the x-axis</td><td>Standard deviation</td><td>Standard deviation</td><td>Beta</td></tr><tr><td>Slope</td><td>Sharpe ratio of that portfolio</td><td>Sharpe ratio of the market</td><td>Market risk premium</td></tr><tr><td>What lies on it</td><td>Mixes of that portfolio and the risk-free asset</td><td>Efficient portfolios only</td><td>Every fairly priced asset</td></tr></tbody></table></div>
+<p>The CML is one particular CAL: the one drawn through the market portfolio. The SML is a different picture, the graph of the <a href="/glossary/capm/">CAPM</a>.</p>
 </section>
 <section class="blk">
 <h2>The exam angle</h2>
