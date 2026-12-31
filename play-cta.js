@@ -8,7 +8,7 @@
     var ios = /iPhone|iPod|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
     var android = /Android/.test(ua);
     if (!ios && !android) return;
-    var STORE = ios ? "https://apps.apple.com/app/id6838385970" : "https://play.google.com/store/apps/details?id=com.groundlearn.curio";
+    var STORE = ios ? "https://apps.apple.com/app/apple-store/id6838385970?pt=129851090&ct=website&mt=8" : "https://play.google.com/store/apps/details?id=com.groundlearn.curio&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dlaunch";
     document.querySelectorAll("a[data-play]").forEach(function (a) {
       if (a.hasAttribute("data-play-hide")) { (a.closest("li") || a).hidden = true; return; }
       a.href = STORE;
