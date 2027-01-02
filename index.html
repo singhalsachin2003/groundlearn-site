@@ -26,9 +26,16 @@
 {"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"GroundLearn","alternateName":["Ground Learn"],"url":"https://groundlearn.com/","logo":"https://groundlearn.com/mark-512.png","description":"An independent studio making study apps that teach hard subjects in small steps.","sameAs":["https://x.com/getgroundlearn","https://www.instagram.com/groundlearn/","https://www.youtube.com/@GroundLearn","https://x.com/getcornerstone","https://x.com/otclearn","https://www.youtube.com/@getcornerstone","https://www.youtube.com/@otclearn","https://play.google.com/store/apps/details?id=io.cornerstone.study","https://play.google.com/store/apps/details?id=com.otclearn.app","https://apps.apple.com/app/id6839031817","https://apps.apple.com/app/id6839031693","https://apps.apple.com/app/id6838385970","https://apps.apple.com/app/id6840308295","https://whatsapp.com/channel/0029Vb9LcPUFXUudEZ6Hm61m","https://whatsapp.com/channel/0029Vb9Pn6h9hXF2IeUaPU3K"]},{"@type":"WebSite","name":"GroundLearn","alternateName":["Ground Learn"],"url":"https://groundlearn.com/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"MobileApplication","name":"Cornerstone: Finance Exam Prep","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","url":"https://cornerstone.groundlearn.com/","installUrl":["https://apps.apple.com/app/id6839031817","https://play.google.com/store/apps/details?id=io.cornerstone.study"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}},{"@type":"ListItem","position":2,"item":{"@type":"MobileApplication","name":"OTC Learn","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","url":"https://otclearn.groundlearn.com/","installUrl":["https://apps.apple.com/app/id6839031693","https://play.google.com/store/apps/details?id=com.otclearn.app"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}},{"@type":"ListItem","position":3,"item":{"@type":"MobileApplication","name":"Curio Island: Science & Maths","operatingSystem":"Android, iOS","applicationCategory":"EducationalApplication","url":"https://curioisland.groundlearn.com/","installUrl":["https://play.google.com/store/apps/details?id=com.groundlearn.curio","https://apps.apple.com/app/id6838385970"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"typicalAgeRange":"4-"}},{"@type":"ListItem","position":4,"item":{"@type":"MobileApplication","name":"LogiCubed","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://logicubed.groundlearn.com/","installUrl":"https://apps.apple.com/app/id6840308295","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}]}]}
 </script>
 <script>document.documentElement.className+=" js"</script>
+<script>
+/* Use the 3D stage only where it will work and is wanted. Decided here, before the first paint, so the page does not jump later. */
+(function(){try{var c=navigator.connection||{},q=function(m){return matchMedia(m).matches};
+if(q("(prefers-reduced-motion: reduce)")||c.saveData||/2g/.test(c.effectiveType||"")||!window.ResizeObserver||!CSS.supports("height","1svh")||!q("(min-height: 32rem)"))return;
+if(!document.createElement("canvas").getContext("webgl2",{failIfMajorPerformanceCaveat:true}))return;
+document.documentElement.className+=" s3d"}catch(e){}})();
+</script>
 <link rel="stylesheet" href="/site.css">
 <!-- Change the number when home.css changes, or returning visitors get the new page with the old styles for 10 minutes. -->
-<link rel="stylesheet" href="/home.css?v=3">
+<link rel="stylesheet" href="/home.css?v=4">
 <style>
 /* In the page, not in home.css, so a browser that has saved an older home.css can never show the
    strip as plain text. Hex colours, so an older Safari draws it too. */
@@ -85,8 +92,10 @@
 
 <main id="main">
 <div class="hero">
+<div class="pin">
+<canvas class="stage" aria-hidden="true"></canvas>
 <div class="wrap">
-<div>
+<div class="copy">
 <h1>Hard subjects, one small step at a time.</h1>
 <p class="lede">Four study apps that bring back what you miss.</p>
 <div class="btns">
@@ -99,11 +108,18 @@
 <li>No account needed</li>
 </ul>
 </div>
+<div class="caps">
+<div class="cap"><p class="cap-id"><img src="/cs-icon.png" width="56" height="56" alt="">Cornerstone</p><p class="cap-line">38 topic areas for CFA&reg; and FRM&reg; candidates, in five-question sessions.</p><a class="btn btn-solid" href="#cornerstone">See Cornerstone</a></div>
+<div class="cap"><p class="cap-id"><img src="/curio/img/icon.png" width="56" height="56" alt="">Curio Island</p><p class="cap-line">50+ hands-on science and maths labs for kids aged 4 to 10+.</p><a class="btn btn-solid" href="#curio-island">See Curio Island</a></div>
+<div class="cap"><p class="cap-id"><img src="/otc-icon.png" width="56" height="56" alt="">OTC Learn</p><p class="cap-line">82 derivatives products and case studies, from swaps to exotics.</p><a class="btn btn-solid" href="#otc-learn">See OTC Learn</a></div>
+<div class="cap"><p class="cap-id"><img src="/logicubed/icon.png" width="56" height="56" alt="">LogiCubed</p><p class="cap-line">29 reasoning chapters, taught as scenes you can touch.</p><a class="btn btn-solid" href="#logicubed">See LogiCubed</a></div>
+</div>
 <div class="phones" aria-hidden="true">
 <div class="phone a"><img src="/otc-home.webp" width="600" height="1333" alt="OTC Learn app home screen" loading="eager"></div>
 <div class="phone b"><img src="/cs-home.webp" width="600" height="1067" alt="Cornerstone app home screen" loading="eager"></div>
 <div class="phone c"><img src="/curio/img/1-hub.webp" width="540" height="1080" alt="Curio Island hub" loading="eager"></div>
 <div class="phone d"><img src="/logicubed/home.webp" width="540" height="1146" alt="LogiCubed app home screen" loading="eager"></div>
+</div>
 </div>
 </div>
 </div>
@@ -243,6 +259,18 @@
 <script defer src="/play-cta.js"></script>
 <script defer src="/motion.js"></script>
 <script defer src="/get-picker.js"></script>
+<script type="module">
+/* Loads the 3D stage once the page itself has loaded. If anything goes wrong, the plain hero comes back. */
+const root = document.documentElement;
+if (root.classList.contains("s3d")) {
+  const fail = () => root.classList.remove("s3d", "s3d-on");
+  const go = () => import("/hero3d.js?v=1").then((m) => m.start({
+    hero: document.querySelector(".hero"), canvas: document.querySelector(".stage"),
+    onReady: () => root.classList.add("s3d-on"), onFail: fail,
+  })).catch(fail);
+  if (document.readyState === "complete") go(); else addEventListener("load", go, { once: true });
+}
+</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
 </body>
 </html>

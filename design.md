@@ -26,7 +26,9 @@ Per-app grounds (`--app-cornerstone`, `--app-otc`, `--app-curio`, `--app-logicub
 - Secondary: hairline outline, ink text, same pill and height.
 
 ## Motion
-- Character: calm, with purpose. The home page moves in three ways only: the four phones rise in and drift, each app stage eases in once and counts its number up, and each app's looping film plays while it is on screen. Films are silent, 6 to 8 seconds, built from the app's own screens in its own colours, and end on the frame they start on.
+- Character: calm, with purpose. The home page moves in three ways only: the 3D stage at the top follows the scroll (below), each app stage eases in once and counts its number up, and each app's looping film plays while it is on screen. Films are silent, 6 to 8 seconds, built from the app's own screens in its own colours, and end on the frame they start on.
+- 3D stage: four steps, one per app, each with the app's phone and one object (study cards, an island with a flask, linked rings, the cube). Scrolling walks the camera up them; nothing moves on its own after the first rise. It uses the browser's own scroll, draws only while something changes, and loads after the page. Source in `scripts/hero3d/`, built to `/hero3d.js`. Home page only.
+- Without WebGL, with data saver, or if the stage fails, the plain hero stays: the four phones in a row, rising in and drifting.
 - Films: made in HyperFrames, 4:5, shipped as one H.264 MP4 under 300 KB plus a WebP poster in `/loops/`. `preload="none"`, played only while visible, never more than the stage in view.
 - Under `prefers-reduced-motion` (or without JavaScript) nothing moves: posters instead of films, final numbers, no reveals. Reference pages stay still.
 

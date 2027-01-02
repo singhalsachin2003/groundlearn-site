@@ -154,3 +154,45 @@ footer .legal p { margin: 0 0 var(--space-sm); max-width: 62em; line-height: 1.5
   .js .phone { animation: none; }
   .js .a4 { opacity: 1; transform: none; transition: none; }
 }
+
+/* The 3D stage. Without .s3d (no JavaScript, no WebGL, reduced motion, data saver) none of this applies and the hero above is unchanged. */
+.stage, .caps { display: none; }
+.s3d .hero { --bar: 69px; height: 320svh; padding: 0; }
+.s3d .pin { position: sticky; top: var(--bar); height: calc(100svh - var(--bar)); overflow: clip; }
+.s3d .stage { display: block; position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity var(--dur-long) var(--ease-out); pointer-events: none; }
+.s3d-on .stage { opacity: 1; }
+/* The scene fades out at its foot, and on wide screens before it reaches the words. */
+.s3d .stage { -webkit-mask-image: linear-gradient(#000 86%, transparent); mask-image: linear-gradient(#000 86%, transparent); }
+.s3d .hero .wrap { position: relative; height: 100%; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 0; padding-top: var(--space-lg); }
+.s3d .copy, .s3d .caps { grid-area: 1 / 1; }
+.s3d .caps { display: grid; width: 100%; align-self: start; pointer-events: none; }
+.s3d .cap { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: center; opacity: 0; visibility: hidden; transform: translateY(16px); transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-long) var(--ease-out), visibility 0s var(--dur-short); }
+.s3d .cap.on { opacity: 1; visibility: visible; transform: none; pointer-events: auto; transition-delay: 0s; }
+.cap-id { display: flex; align-items: center; gap: var(--space-sm); margin: 0 0 var(--space-sm); color: var(--color-ink); font: 600 clamp(2rem, 2.6vw + 1.1rem, 3.75rem)/1.05 var(--font-display); letter-spacing: -0.02em; }
+.cap-id img { width: 1em; height: 1em; border-radius: 24%; }
+.cap-line { margin: 0 0 var(--space-md); max-width: 26em; font: 400 clamp(1.125rem, 0.5vw + 1rem, 1.375rem)/1.45 var(--font-display); color: var(--color-ink-2); text-wrap: balance; }
+.s3d .phones { grid-area: 2 / 1; margin-top: var(--space-lg); transition: opacity var(--dur-short) var(--ease-out); }
+.js.s3d .phone { animation: none; }
+.s3d-on .phones { opacity: 0; visibility: hidden; }
+@media (min-width: 62rem) {
+  .s3d .stage { -webkit-mask-image: linear-gradient(#000 86%, transparent), linear-gradient(90deg, transparent 41%, #000 50%); mask-image: linear-gradient(#000 86%, transparent), linear-gradient(90deg, transparent 41%, #000 50%); -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .s3d .hero h1 { font-size: clamp(2.75rem, 2.2vw + 1.5rem, 4rem); }
+  .s3d .hero .wrap { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-rows: minmax(0, 1fr); align-items: center; justify-items: start; gap: var(--space-xl); padding-top: 0; text-align: left; }
+  .s3d .hero h1, .s3d .hero .lede { margin-inline: 0; }
+  .s3d .hero .btns, .s3d .facts { justify-content: flex-start; }
+  .s3d .caps { align-self: center; }
+  .s3d .cap { align-items: flex-start; }
+  .s3d .phones { grid-area: 1 / 2; margin: 0; }
+}
+@media (max-width: 61.99rem) {
+  .s3d .hero { height: 290svh; }
+  .s3d .hero h1 { font-size: clamp(2.125rem, 5vw + 0.9rem, 4rem); margin-bottom: var(--space-sm); }
+  .s3d .hero .lede { margin-bottom: var(--space-md); }
+  .s3d .facts { margin-top: var(--space-md); }
+}
+@media (max-width: 40rem) {
+  .s3d .hero .btn { width: auto; flex: 1 1 0; padding: 0 var(--space-sm); font-size: 0.9375rem; white-space: nowrap; }
+  .s3d .hero .btns { flex-wrap: nowrap; width: 100%; }
+  .s3d .cap .btn { flex: none; padding: 0 var(--space-lg); }
+  .s3d .facts { flex-wrap: nowrap; gap: var(--space-sm); font-size: clamp(0.6875rem, 3.1vw, 0.8125rem); white-space: nowrap; }
+}
